@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-11-26T02:13:34+01:00
+> Last update: 2026-11-28T20:11:22+01:00
 
 All times are local Paris time.
 
@@ -28,6 +28,8 @@ Recent focus — Agentic AI & RAG on AWS: Currently building production-grade ag
 
 - Job title: Data Scientist
 - Company: Physical AI Hackathon
+- Sessions:
+  - Physical AI Hackathon – From Simulation to Reality (1 December 2026, 09:00–17:30)
 
 ### Abhijit Dey
 
@@ -73,8 +75,6 @@ Adel Noureddine is a full professor of computer science at University Paris Nant
 
 - Job title: CTO
 - Company: Phagos
-- Sessions:
-  - TBA (1 December 2026, 11:00–11:25)
 
 ### Adèle Keane
 
@@ -99,11 +99,11 @@ Alongside engineering, she co-leads Capgemini's Essential Skills Mentorship Prog
 - Job title: API Architect
 - Company: Anna University
 - Sessions:
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
-  - Key Takeaways & Next Steps (1 December 2026, 17:00–17:25)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps - Key Takeaways & Next Steps (1 December 2026, 17:00–17:25)
 
 ### Akhara Sang
 
@@ -129,6 +129,8 @@ Alongside engineering, she co-leads Capgemini's Essential Skills Mentorship Prog
 ### Alban Denoyel
 
 - Job title: Co-founder and ex-CEO of Sketchfab
+- Sessions:
+  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Albane Bruyas
 
@@ -357,6 +359,7 @@ Analivia Brouwer leads sustainable AI and twin transition policy at national, Eu
 - Company: pleias
 - Sessions:
   - Open Weight is not enough for Sovereign AI (3 December 2026, 14:00–14:25)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Anaëlle Martin
 
@@ -448,10 +451,10 @@ With a background in UX and Business Design, Anna connects technology, sustainab
 
 ### Anna Hlédiková
 
-- Job title: CTO
+- Job title: Co-founder & CTO
 - Company: SurgeryAI
 - Sessions:
-  - TBA (1 December 2026, 15:00–15:25)
+  - Trust issues: LLMs, solvers and humans in regulated surgery scheduling (1 December 2026, 15:00–15:25)
 
 ### Anna Lerner
 
@@ -668,6 +671,8 @@ Ingénieur logiciel, Arthur Bied-Charreton travaille chez Proxmox Server Solutio
 
 - Job title: CTO
 - Company: Choreo Labs, formerly WSO2
+- Sessions:
+  - "Invaluable: Define Value. Align Execution. Deliver Outcomes" (2 December 2026, 11:00–11:10)
 
 Asanka is the CTO of Choreo Labs, formerly WSO2, where he leads the company’s technology strategy, focusing on cloud native architectures and the agentic enterprise. With over 20 years of experience in distributed systems, APIs, integration, and application security, his work connects architectural principles with real-world enterprise challenges. He introduced concepts such as Cell-Based Architecture, Platformless, and Digital Double, and his recent work focuses on trusted AI governance and architectural patterns for building agentic systems. He works closely with enterprise customers, partners, and industry analysts, advising on technology strategy and architecture. An active contributor to open source communities, including the Apache Software Foundation and CNCF, Asanka regularly speaks at global technology conferences, sharing his perspectives on software architecture and emerging technologies.
 
@@ -785,7 +790,7 @@ Head of Engineering for AI Core at Back Market (B Corp). Builds production AI an
 - Sessions:
   - From Concrete to Code : Bringing Modern APIs to the Energy Giants (3 December 2026, 15:00–15:25)
 
-### Aymeric Hoang
+### Aymeril Hoang
 
 - Company: EuroCommons, Caisse des Dépôts
 - Sessions:
@@ -875,7 +880,7 @@ A responsible digital technology lead since 2018 and a trainer, he advocates for
 - Company: INNO3
 - Sessions:
   - Introduction (1 December 2026, 11:00–11:05)
-  - Mise en dialogue / animation (1 December 2026, 15:40–15:55)
+  - AI and sectorial commons: mapping stakeholders and issues (1 December 2026, 15:00–15:55)
 
 CEO of inno³, a consulting firm specialized in the management of OS projects and intellectual property. Known for all his work on Open Source and Open Data, Benjamin Jean is currently CEO of inno³, an open innovation consulting firm focused on IP’s value and collaborative and open project management. He is also the cofounder of « Open Law*, Le droit ouvert », a french non-profit organization promoting activities to enhance the legal sector’s transformation through digital co-creation programs based on Open data, Open Source and Open Innovation principles. Strongly mobilized on opportunities presented by these open models in the digital transformation of careers and major industrial sectors, Benjamin Jean regularly intervenes as an expert at several related events and conferences. Indeed, besides his full-time job at inno3, he teaches Intellectual Property law at several universities, he is lecturer
 at Science Po, and works at Gilles Vercken Law firm. He wrote and translated several Open Source and Open Data Licenses or similar licenses as the INTILA​ 1 licence template (Interoperability Information Licence Agreement) for the European Commission.
@@ -902,6 +907,7 @@ President of GoS, measuring streaming’s real energy cost. Ex-Orange IPTV, Ex-d
 - Company: strategies.ai
 - Sessions:
   - Souveraineté de l’IA : qui gouverne les conditions de notre jugement ? (2 December 2026, 14:45–15:10)
+  - "Péril et riposte démocratiques à l'ère de l'intelligence artificielle" (2 December 2026, 16:00–16:10)
 
 ### Benoit Courty
 
@@ -927,6 +933,7 @@ Co-founder of Hubblo, a cooperative providing intelligence and guidance for tech
 - Company: LaSuite.coop
 - Sessions:
   - TBA (3 December 2026, 11:30–11:55)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Bertille Tierny
 
@@ -1029,7 +1036,7 @@ Camille Lawrence is a Senior Software Engineer at Apollo GraphQL, where she main
 - Job title: Principal Scientist
 - Company: Adobe
 - Sessions:
-  - AIOps: (near) Zero-Touch Production Rollout Fixes (2 December 2026, 14:30–14:55)
+  - AIOps: (near) Zero-Touch Production Rollout Fixes (2 December 2026, 14:00–14:25)
   - Running Secure Agents at Scale (3 December 2026, 14:30–14:55)
 
 Carlos Sanchez is a Principal Scientist at Adobe Experience Manager, specializing in software automation and agentic applications. Involved in Open Source for over 20 years, he is the author of the Jenkins Kubernetes plugin and a member of the Apache Software Foundation amongst other open source groups, contributing to several projects, such as Kubernetes, Jenkins or Apache Maven.
@@ -1087,7 +1094,10 @@ Caroline Darmon est Directrice RSE de Publicis en France, 2 ème groupe mondial 
 
 ### Cedric Pinson
 
-- Job title: Co-founder and ex-CTO of Sketchfab
+- Job title: Co-founder and ex-CTO
+- Company: Sketchfab
+- Sessions:
+  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Cellou Diallo
 
@@ -1107,6 +1117,8 @@ Caroline Darmon est Directrice RSE de Publicis en France, 2 ème groupe mondial 
 
 - Job title: Manager
 - Company: Open-Root
+- Sessions:
+  - Keynote "Louis Pouzin, l'un des pères de l'internet" (3 December 2026, 16:45–17:00)
 
 Biographe de Louis Pouzin : l'un des pères de l'Internet.
 
@@ -1121,6 +1133,8 @@ Biographe de Louis Pouzin : l'un des pères de l'Internet.
 
 - Job title: Country Manager France
 - Company: telli
+- Sessions:
+  - Keynote Le Baguette Index (3 December 2026, 10:45–11:00)
 
 Créateur du Baguette Index avec Louis-Marie Lorin.
 
@@ -1159,13 +1173,6 @@ At the same time, she is a sponsor in the context of the Lycées de la Réussite
 - Company: Accor
 - Sessions:
   - Content Factory: What It Actually Takes to Build One - with Accor & Vivatech (2 December 2026, 10:30–11:00)
-
-### Chouaieb Nemri
-
-- Job title: Generative AI Blackbelt
-- Company: Google
-- Sessions:
-  - Building Software in the AI Era (3 December 2026, 12:30–12:55)
 
 ### Chris Mazur
 
@@ -1220,6 +1227,8 @@ At the same time, she is a sponsor in the context of the Lycées de la Réussite
 ### Christophe Henner
 
 - Job title: Ex-Président de la Fondation Wikimedia
+- Sessions:
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Christophe Hirotani
 
@@ -1245,6 +1254,7 @@ Christiophe Lalevee is Apigee Customer Engineering Lead.
 - Job title: Lab IA artists
 - Company: Arte
 - Sessions:
+  - "Guérillia. Mener la bataille culturelle de l'intelligence artificielle" (1 December 2026, 16:00–16:10)
   - Guerillia: how can we take back power over artificial intelligence? (1 December 2026, 17:00–17:25)
 
 Christophe Payet est journaliste, auteur, producteur et éditeur. Conseiller éditorial à ARTE, il a co-créé l’émission PhantasIA, le magazine mensuel de la création IA. Christophe Payet est aussi fondateur du studio de production audiovisuelle Sonique. Ancien directeur du numérique de Radio Nova, il a auparavant travaillé à France Culture puis France Inter, aussi bien à l’antenne, à la production éditoriale, que dans les équipes nouveaux médias. Il a également cofondé la maison d’édition de littérature du réel Marchialy.
@@ -1273,22 +1283,13 @@ Cihan Dogan is a Senior Software Engineer on the payments team at Bally's Intral
 - Job title: Founder
 - Company: APIsFirst
 - Sessions:
-  - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
 
 Claire Barrett is director and founder of APIsFirst based in the UK, and co-founder of The API Collective. She has over 25 years' experience consulting to medium and large organisations with globally recognised brands, on justifying, executing and communicating technology and API-enabled change.
-
-### Claire Foulquier-Gazagnes
-
-- Job title: EU Commercial lead
-- Company: Reflection
-- Sessions:
-  - TBA (2 December 2026, 14:00–14:25)
-
-Claire Foulquier-Gazagnes is EU Commercial Lead at Reflection, an AI research lab making frontier open-weight models so intelligence is accessible for everyone to use, customize, and build on. She previously led the build-out of Current AI, a $400M public-private initiative funding open and multilingual development in AI, and spent eight years in strategic partnerships at Google. She started her career at Etalab, the French Prime Minister’s task force for open data, where she contributed to the release of terabytes of datasets. A former Tech Policy Fellow at UC Berkeley, she holds degrees from Sciences Po and HEC Paris.
 
 ### Claudia Alsdorf
 
@@ -1401,11 +1402,11 @@ Damien Wattez has a strong 25-year background in the digital sector, including t
 - Job title: Principal API Consultant
 - Company: adorsys
 - Sessions:
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
   - Beyond the Broker: What Event Gateways Are Really Trying to Solve (1 December 2026, 15:00–15:25)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
   - From API Guidelines to Governance Skills (2 December 2026, 11:50–12:15)
 
 Daniel has been part of the codecentric team since October 2016. Since the beginning of 2022 he works as Principal API Consultant at the Dortmund branch. Starting as a consultant with a focus on application lifecycle management, his focus shifted more and more towards APIs. In addition to numerous customer projects and his involvement in the open source world around APIs. He is also a frequent speaker at conferences.
@@ -1436,6 +1437,7 @@ Java Champion, CNCF Ambassador & TAG DevEX Co-Chair, Microsoft MVP, Developer Ad
 - Company: CrabNebula / Comply.Land / Tauri
 - Sessions:
   - Manufacturing European Software: From Regulation to Working Practice (3 December 2026, 10:15–10:40)
+  - "Manufacturing European Software" (3 December 2026, 10:40–10:50)
 
 ### Dau Phi Nguyen
 
@@ -1458,7 +1460,7 @@ Dau Phi Nguyen leads the Value Added Services strategy at Free – iliad Group, 
 - Job title: Green IT Consultant
 - Company: envite consulting GmbH
 - Sessions:
-  - Green Software roadmap including sweet spot heatmap (2 December 2026, 16:30–16:55)
+  - Green Software Landscape (2 December 2026, 16:30–16:55)
 
 David Kopp is a Green IT Consultant designing efficient software systems from conception to operation, with a focus on cloud, DevOps and Java. Involved in the Bundesverband Green Software and iSAQB GREEN software architecture training.
 
@@ -1468,6 +1470,7 @@ David Kopp is a Green IT Consultant designing efficient software systems from co
 - Company: Hugging Face
 - Sessions:
   - AI For Physics Discoveries (1 December 2026, 10:00–10:20)
+  - Émission Spéciale "Youtube et la Vulga Tech" (3 December 2026, 09:45–10:45)
 
 ### David Monteau
 
@@ -1531,8 +1534,8 @@ She is passionate about creating strong foundations for fast-moving teams - whet
 - Job title: Head of Developer Relations Engineering
 - Company: VictoriaMetrics
 - Sessions:
+  - Observability’s Sixth Sense: Detecting Anomalies in Metrics (2 December 2026, 14:30–14:55)
   - From Cloud Billing to GreenOps Telemetry: Making Sustainability Observable (2 December 2026, 15:30–15:55)
-  - Observability’s Sixth Sense: Detecting Anomalies in Metrics (2 December 2026, 15:30–15:55)
 
 Diana is a CNCF Ambassador and Operational Resilience TAG lead, she organizes Cloud Native Days Romania. Professionally, she is the Head of Developer Relations Engineering at VictoriaMetrics, where she works at the intersection of developer experience, observability, and open source community engagement.
 
@@ -1729,7 +1732,7 @@ Elie is an entrepreneur with 25+ years building and scaling B2B software in Fran
 - Job title: Deputy Executive Director
 - Company: European Citizen Action Service
 - Sessions:
-  - The European Techno-Democracy Coalition (3 December 2026, 15:55–16:20)
+  - The European Techno-Democracy Coalition (3 December 2026, 16:25–16:50)
 
 ### Elisabeth Eude
 
@@ -1813,12 +1816,21 @@ Emilie Briones is a Microsoft technology strategist, AI transformation leader, a
 
 Emily Watson-Breeze leads purchaser engagement in the UK for TCO Certified, the worldwide sustainability certification for IT products.
 
+### Emmanuel Baccelli
+
+- Job title: Senior Research Scientist & Research Director
+- Company: Inria
+- Sessions:
+  - Securely Reformable EdgeAI with Embedded Rust on Heterogeneous Low-Power Microcontrollers (1 December 2026, 11:00–11:25)
+
+Emmanuel Baccelli is a French computer scientist working for Inria. He is also professor at the Freie Universität Berlin since 2019. After working in the USA for AT&T Labs (Florham Park), then for Metro Optix Inc. in the Silicon Valley, Emmanuel joined Hitachi Europe as research engineer in 2003, and eventually received his Ph.D. from Ecole Polytechnique, Paris, France in 2006. Emmanuel’s main research interests involve Internet of Things, embedded software, cybersecurity, tiny machine learning and edgeAI, design and analysis of network protocols and distributed algorithms. In these domains, he has co-authored 150+ research articles, cited by thousands, published in IEEE/ACM conferences/journals. Emmanuel Baccelli also co-authored several IETF Internet protocol standards. Emmanuel Baccelli is a co-founder and coordinator of several open source software communities, developing the compact operating systems RIOT and Ariel OS.
+
 ### Emmanuel Orozco
 
 - Job title: DevRel
 - Company: Leroy Merlin
 - Sessions:
-  - How AI Agents work? (2 December 2026, 17:30–17:55)
+  - How AI Agents work? (2 December 2026, 17:00–17:25)
 
 ### Emmanuelle Olivié-Paul
 
@@ -1873,6 +1885,7 @@ His focus today is on making AI deployable where enterprise constraints are the 
 - Company: Kalray
 - Sessions:
   - Workshop EuroStack: "how to" shift demand: bundled offers, priorities, building the business case, joint procurement (2 December 2026, 11:20–12:45)
+  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Erik Wilde
 
@@ -1897,7 +1910,7 @@ With over 10 years of experience in the API field, I am passionate about helping
 - Job title: Chief of AI
 - Company: Cap Gemini
 - Sessions:
-  - Panel: l'IA au service de l’humain (1 December 2026, 17:00–17:25)
+  - A safe model does not make a safe product. (1 December 2026, 17:00–17:25)
 
 ### Etienne Viemont
 
@@ -2003,13 +2016,6 @@ Fabrizio Lazzaretti is a Senior Managing Consultant at Wavestone and CNCF Ambass
 - Sessions:
   - Your Cloud May be Sovereign. But Is Your Network? (3 December 2026, 16:05–16:20)
 
-### Felipe Huici
-
-- Job title: CEO & Co-Founder
-- Company: Unikraft
-- Sessions:
-  - Strongly Sandboxing AI Agents in the Millions (3 December 2026, 14:30–14:55)
-
 ### Florence Bellendir
 
 - Job title: Enterprise Process and AI Innovation Lead
@@ -2039,7 +2045,7 @@ Digital transformation leader passionate about technology to drive sustainable i
 - Company: BPCE
 - Sessions:
   - Qualité de la donnée et valeur métier : comment l’IA conditionne aujourd’hui le périmètre et le rôle du CDO ? (1 December 2026, 09:15–10:10)
-  - Building the Essential Commons of AI: From Models to Ontologies (1 December 2026, 15:00–15:20)
+  - AI and sectorial commons: mapping stakeholders and issues (1 December 2026, 15:00–15:55)
   - Open Source in a large corporation: Using, Contributing, Creating, (2 December 2026, 11:50–12:15)
   - IA agentique : L’Open Source peut-il changer la donne en Europe ? (2 December 2026, 17:00–17:40)
   - Transforming your data platform for AI integration: Open Core, Standards & Interoperability (3 December 2026, 09:45–10:10)
@@ -2092,6 +2098,13 @@ At Forward Partners, Franck Debane helps large organizations like Renault, Schne
 - Company: Transdev
 - Sessions:
   - Accès, stockage, partage : comment les CDO doivent répondre aux exigences réglementaires et de conformité sans freiner les usages ? (1 December 2026, 14:00–14:40)
+
+### Francois Xavier CAO
+
+- Job title: Co founder
+- Company: Bunny and cloud
+- Sessions:
+  - Managing context between humans and agents (1 December 2026, 11:30–11:55)
 
 ### Frank Kilcommins
 
@@ -2253,10 +2266,19 @@ Gary Vermeulen has been working with the Layer7 APIM Portfolio since early 2015.
 - Sessions:
   - VR teleop - real world vs. the model's imagined world (1 December 2026, 14:25–14:30)
 
+### Gautier LeBlanc
+
+- Job title: Senior Enterprise Sales Engineer
+- Company: Datadog
+- Sessions:
+  - Human review was your control layer. What replaces it? (3 December 2026, 10:15–10:40)
+
 ### Gaël Duval
 
 - Job title: Founder & CEO
 - Company: Murena
+- Sessions:
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 Créateur de Linux Mandrake
 
@@ -2281,13 +2303,6 @@ Gbadebo is a Developer Educator, Community Manager, and Software Engineer. He is
 Gbadebo has a solid background in software engineering and community building. His technical acumen is complemented by his ability to simplify complex concepts, making them accessible to developers of all skill levels. Gbadebo excels at translating intricate ideas into understandable content through his technical writings and blog posts.
 
 Gbadebo is an accomplished professional and seasoned speaker at various tech events.  He his strongly passionate about sharing knowledge, inspiring others, and actively does this through his speaking and community engagements.
-
-### Geoffray Nejiar
-
-- Job title: CEO
-- Company: The Forecasting company
-- Sessions:
-  - TBA (1 December 2026, 12:30–12:55)
 
 ### George Drayson
 
@@ -2318,15 +2333,9 @@ Georgina champions responsible computing and explores digital sovereignty. With 
 - Company: Plakar
 - Sessions:
   - Resilience as Code: Treat Recovery With the Same Rigor as Your Infrastructure (2 December 2026, 14:30–14:55)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 Gilles Chehade is a longtime OpenBSD developer and the CTO and co-founder of PlakarKorp, where he leads development of Plakar, an open-source data resilience platform built on a content-defined, encrypted, deduplicated storage engine.
-
-### Gilles Closset
-
-- Job title: Global AI Ecosystem Leader
-- Company: OVH
-- Sessions:
-  - From AI Models to AI Systems (2 December 2026, 11:20–11:45)
 
 ### Gilles Dubois
 
@@ -2350,6 +2359,7 @@ Head Développeur chez FactorFX, Gilles Dubois contribue au projet OCS Inventory
 - Company: Gov OSPO, Ministry of the Interior and Kingdom Relations
 - Sessions:
   - Digital Sovereignty and Open Source in EU governments (2 December 2026, 11:50–12:15)
+  - The Great Jira Exit: Building an alliance of 12+ enterprises (2 December 2026, 14:00–14:25)
 
 ### Gioacchino Mazzurco
 
@@ -2546,15 +2556,10 @@ Architecte Kafka
 - Sessions:
   - 2CRSI natively integrates Proxmox into its server lineup (3 December 2026, 12:00–12:25)
 
-### Heather Xiao
-
-- Job title: Founder and CEO
-- Company: Horizon Zero
-
-### Hector Gonzales
+### Hector Gonzalez
 
 - Job title: Co-Founder and CEO
-- Company: SpiNNcloud
+- Company: Sparxity
 - Sessions:
   - Panel : Breaking Chips and supercomputer monopoly (2 December 2026, 15:30–15:55)
 
@@ -2565,7 +2570,7 @@ Architecte Kafka
 - Sessions:
   - La seconde vie des équipements IT : un levier environnemental et économique (2 December 2026, 11:45–12:10)
 
-Head of End User Support at PartnerRe
+Hélène Lieutenant, Head of End User Support chez PartnerRe, pilote l’expérience IT des collaborateurs et le cycle de vie des équipements, avec une attention particulière portée à l’efficacité opérationnelle et à une IT plus durable.
 
 ### Henri Kunz
 
@@ -2604,6 +2609,7 @@ Senior Engineering Manager with a staff-level technical foundation and a craftsm
 - Company: IHES
 - Sessions:
   - Mathematics in the Age of AI (1 December 2026, 09:00–09:20)
+  - "De l’autre côté du tableau noir" (1 December 2026, 10:40–10:50)
 
 ### Hugo Guerrero
 
@@ -2707,7 +2713,14 @@ Isabelle Mauny is a technologist at heart. She worked at IBM, 42Crunch and Chore
 - Sessions:
   - TokenOps: Trends, Metrics and Best Practices for Navigating the Energy Constraints, Costs and Impacts of Agentic AI (3 December 2026, 15:10–15:30)
 
-Software engineer, researcher, community builder and policy shaper with 30 years in sustainability, seeking technical depth with heart.
+He is a PhD AI researcher at the Glasgow School of Computing Science. He is also a Software engineer, researcher, community builder and policy shaper with 30 years in sustainability, seeking technical depth with heart.
+
+### Ismail Barkani
+
+- Job title: SRE
+- Company: Criteo
+- Sessions:
+  - One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch (3 December 2026, 11:30–11:55)
 
 ### Italo Vietro
 
@@ -2809,8 +2822,6 @@ Jasper De Keukelaere is the technical lead for Imec’s Edge Lab, where he drive
 
 - Job title: CEO
 - Company: Systnaps
-- Sessions:
-  - Qualité et traçabilité des données : comment réduire l’empreinte de l’IA dès la source (3 December 2026, 14:25–14:50)
 
 Jawaher ALLALA, cofondatrice de SYSTNAPS et créatrice de Data Recycling®, met 25 ans d’expertise Data & IA au service d’un numérique sobre.
 
@@ -2868,6 +2879,8 @@ I have been thanked for my work around automation of processes allowing the comp
 - Sessions:
   - AI Edge for the AI Age: Streaming Data for Robots and Drones (1 December 2026, 11:30–11:55)
   - Secure Low-Latency Video & C2 (1 December 2026, 15:20–15:40)
+  - Opening et betisier (3 December 2026, 09:15–09:45)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 Technology and Free Software enthusiast with a wide scientific background.
 I am an entrepreneur, a CTO, Tech advisor, Startups board member and President of an Open Source NGO, working on VLC & FFmpeg.
@@ -2919,6 +2932,13 @@ Jean-François Bandet runs BO&MIE, a creative bakery brand founded in 2017 that 
 
 JP Dijcks, short for Jean-Pierre, is a Distinguished Product Manager for Oracle Autonomous AI JSON Database and related Oracle JSON technologies. He has spent much of his career helping customers modernize data platforms across data integration, governance, data warehousing, big data, cloud, and AI.
 
+### Jean-Pierre Lorre
+
+- Job title: Head of AI research
+- Company: Linagora
+- Sessions:
+  - Open weights are not open source: what ships with Luciole besides the weights (2 December 2026, 11:20–11:45)
+
 ### Jeanne Brétécher
 
 - Job title: Director
@@ -2931,7 +2951,7 @@ JP Dijcks, short for Jean-Pierre, is a Distinguished Product Manager for Oracle 
 - Job title: CEO
 - Company: WunderGraph
 - Sessions:
-  - Tokens are not compute: Getting more from LLMs by using them less (3 December 2026, 10:15–10:40)
+  - Tokens are not compute: Getting more from LLMs by using them less (3 December 2026, 09:15–09:40)
 
 ### Jeremy Parola
 
@@ -2979,6 +2999,11 @@ Jesús Vallejo leads the API department at CloudAPPi, combining his background a
 - Job title: Senior Go-to-Market Project Manager, Europe
 - Company: GSMA
 
+### Joao Justi
+
+- Job title: Founder & CTO
+- Company: Twin
+
 ### Joep Piscaer
 
 - Job title: Field CTO
@@ -2987,6 +3012,13 @@ Jesús Vallejo leads the API department at CloudAPPi, combining his background a
   - Platform Obesity, not Complexity, is killing our platforms (3 December 2026, 09:45–10:10)
 
 Joep works at the overlap of socio-technical design, technical story-telling and platform engineering technologies. Driven by empathy to reduce burnout caused by platform obesity/complexity and tech industry hype. Organizer of devopsdays Amsterdam, FastFlowConf NL. Field CTO at Portainer.io
+
+### Johan Rodenhuis
+
+- Job title: Strategic Sustainability Advisor IT
+- Company: Ministry of Economic Affairs and Climate Policy
+- Sessions:
+  - Green IT in Europe: How policy, transparency and procurement can shape a sustainable Tech future (3 December 2026, 14:00–14:40)
 
 ### John Bilay
 
@@ -3080,6 +3112,8 @@ José Carlos Chávez is a Security Software Engineer at Okta and an OWASP Coraza
 
 - Job title: Directrice
 - Company: La French Tech
+- Sessions:
+  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Julie Hunter
 
@@ -3138,6 +3172,13 @@ Julien is the Engineering Lead for the collaboration with AI Frontier Labs. He h
 - Job title: Conférencier & Brainstormer
 - Company: AI Zenith
 
+### Julien Mangeard
+
+- Job title: Co-Founder
+- Company: Plakar
+- Sessions:
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
+
 ### Julien Manteau
 
 - Job title: Principal Architect Public & Private Cloud
@@ -3189,7 +3230,7 @@ Founder of Elbatria Solutions, a consultancy that designs pragmatic tools to str
 
 ### Jérémy Pastouret
 
-- Job title: Co-founder and web developer
+- Job title: Co-founder and Web Developer
 - Company: Les e-novateurs
 - Sessions:
   - Une IA sobre qui doit tout prouver (3 December 2026, 16:20–16:45)
@@ -3240,7 +3281,7 @@ Kai Levin is a Cloud-Native Developer, Team Lead, and AI Community Lead at Erics
 - Job title: CTO & Co-Founder
 - Company: ITSharkz
 - Sessions:
-  - Your Business Runs on Documents AI Isn’t Allowed to Read. Unlock Them in 3 Steps. (1 December 2026, 16:30–16:55)
+  - Why AI Projects Get Blocked on Real Data, and How to Ship Them Safely (1 December 2026, 16:30–16:55)
 
 Kamil Kostrzewski is Co-Founder of ITSharkz, a Warsaw-based technology partner that provides dedicated engineering teams and AI automation with AI agents. Kamil works on engineer staffing and technical input for partner projects.
 
@@ -3320,7 +3361,7 @@ Kevin leads the EMEA team of Apigee Customer Engineers, they are responsible for
 - Job title: Senior Principal Developer Advocate
 - Company: IBM
 - Sessions:
-  - AIOps: (near) Zero-Touch Production Rollout Fixes (2 December 2026, 14:30–14:55)
+  - AIOps: (near) Zero-Touch Production Rollout Fixes (2 December 2026, 14:00–14:25)
   - Beyond Prototypes: Building Enterprise-scale Agentic Systems (3 December 2026, 15:00–15:25)
 
 Kevin Dubois is often featured as a (keynote) speaker at conferences worldwide, where he shares his passion and knowledge about developer experience, AI, open source, cloud native development and Java. He is also an author, java Champion, and an accomplished software architect and platform engineer. Kevin currently works as a Senior Principal Developer Advocate at IBM, and is also Technical Lead for the CNCF Developer Experience Technical Advisory Group and Agentic AI Foundation Ambassador.
@@ -3341,10 +3382,10 @@ When he’s not coding or speaking at conferences, you’ll likely find Kevin ex
 - Job title: Founder
 - Company: API Evangelist
 - Sessions:
-  - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
   - You Cannot Bolt Agent Readiness Onto Ungoverned APIs (2 December 2026, 11:50–12:15)
   - Agents Inherit Your Governance — Whether You Meant Them To or Not (2 December 2026, 17:00–17:25)
   - What Europe's Government APIs Look Like From the Outside-In (3 December 2026, 09:15–09:40)
@@ -3359,6 +3400,17 @@ Kin Lane is the founder and operator of API Evangelist. Kin has been in the tech
   - Agents on Edge: Agentic access with K8s on DGX Spark (3 December 2026, 09:45–10:10)
 
 Kishore Karthikeyan is an Architect at NVIDIA, leading the design of NVIDIA's AI-native Kubernetes platform and its broader Kubernetes ecosystem. His work spans the cloud native infrastructure stack, including workload identity with SPIFFE/SPIRE, sandboxed runtimes like Kata Containers, and secure GPU workload orchestration. He focuses on making isolation and identity work together so AI workloads can run securely at scale.
+
+### Koen Adolfs
+
+- Job title: Chief Information Office
+- Company: ABN AMRO
+- Sessions:
+  - Learning to Connect: Our collective path to agentic AI & AI integration (1 December 2026, 14:30–14:55)
+
+Koen Adolfs is a leading expert in digital transformation and innovation at ABN AMRO, where he helps shape the future of banking. With over a decade of experience driving API-first strategies and initiatives (for Web/App/Open Finance/AI Agents), Koen bridges the gap between business and IT to turn visionary ideas into practical solutions.
+
+In various roles, he has led key initiatives for Future Customer & Payments Domain (FCPD), Open Banking & Integration Technology, IT Security, and AI Integration. He is passionate about empowering developers and fostering agile innovation. Koen is a recognized thought leader in building modern, context-aware ecosystems through APIs and Model Context Protocol (MCP).
 
 ### Kristen Womack
 
@@ -3509,15 +3561,6 @@ My thing is audits (RGESN is my kink). It's only a trick to help implement susta
 
 - Job title: International Chess Grandmaster and Coach of 5x World Champion Magnus Carlsen
 
-### Laurent Grangeau
-
-- Job title: Solutions Architect
-- Company: Google
-- Sessions:
-  - Navigating the Agentic stack on Kubernetes: a layer-by-layer architectural guide (3 December 2026, 11:30–11:55)
-
-Laurent Grangeau is a Solutions Architect at Google. He is also the organiser of the Serverless Paris meetup, as well as co-organiser of the Kubernetes and Docker Paris meetups. He has developed in several languages, mainly object-oriented like Java or C#. For several years, he has been helping companies to adopt the Cloud, as well as DevOps principles. He has experience building microservices and distributed systems. He loves to automate things and run distributed applications at scale.
-
 ### Laurent Guerby
 
 - Job title: RSSI et Ingénieur Système et Réseaux
@@ -3567,13 +3610,6 @@ Laurent Nicolas-Guennoc is CMO of Converteo, a 500-person data/AI consulting fir
   - Develop Today, Deploy Tomorrow: An Interoperability Spec for AI Models (3 December 2026, 09:15–09:45)
 
 Long-time open source contributor with +10 years of experience developing initiatives and strategies for more effective development.
-
-### Laurie Soffiati
-
-- Job title: CEO
-- Company: Nabla
-- Sessions:
-  - TBA (1 December 2026, 14:30–14:55)
 
 ### Lena Shakurova
 
@@ -3690,6 +3726,8 @@ Technology Ethicist, working at the intersection of corporate and academia, with
 
 - Job title: CEO & Co-founder
 - Company: Bunka.ai
+- Sessions:
+  - Keynote Le Baguette Index (3 December 2026, 10:45–11:00)
 
 Créateur du Baguette Index avec Charles Lorin.
 
@@ -3759,13 +3797,6 @@ CTO at Bpifrance Digital, driving the technical vision and execution of 30+ fina
 - Job title: Ambassador
 - Company: AsyncAPI
 
-### Ludovic Peran
-
-- Job title: Technical Strategy
-- Company: OpenAI
-- Sessions:
-  - Panel: l'IA au service de l’humain (1 December 2026, 17:00–17:25)
-
 ### Ludovic Pourrat
 
 - Job title: API Architect & API Catalyst
@@ -3811,7 +3842,9 @@ Léa Richard has been addressing data compliance, privacy and AI governance chal
 - Job title: Co-Founder & CEO
 - Company: Calicarpa
 - Sessions:
+  - "Demain l'IA aux commandes" (1 December 2026, 16:00–16:10)
   - Panel : Vers des IA de recommandation démocratiques – Le projet Tournesol (1 December 2026, 16:30–16:55)
+  - Émission Spéciale "Youtube et la Vulga Tech" (3 December 2026, 09:45–10:45)
 
 My career is dedicated to designing robustly beneficial information systems.
 
@@ -3827,7 +3860,7 @@ I wear multiple hats to do my best to achieve this "fabulous endeavor":
 - Job title: Senior Product Engineer
 - Company: HelloFresh
 - Sessions:
-  - Spec Driven Development @ HelloFresh (3 December 2026, 14:00–14:25)
+  - Spec Driven Development (3 December 2026, 14:00–14:25)
 
 Madeeha operates at the intersection of technical chaos and operational elegance. Driven by a relentless instinct for efficiency, her philosophy is straightforward: if you are solving a complex problem twice, you missed the pattern the first time. She has built her career transforming dense, tangled software ecosystems into clean, modular blueprints that teams can leverage indefinitely.
 
@@ -3862,6 +3895,7 @@ Water and climate innovator shaped by water scarcity, now working with utilities
 - Company: episcope
 - Sessions:
   - Welcome and Opening Remarks (1 December 2026, 08:50–09:00)
+  - A safe model does not make a safe product. (1 December 2026, 17:00–17:25)
 
 ### Mariam Hakobyan
 
@@ -3921,12 +3955,12 @@ Marion de Robillard is CMO at PayFit, Europe's payroll and HR platform for SMBs.
 - Job title: API Consultant & APIOps Community lead
 - Company: Osaango Ltd
 - Sessions:
-  - Why API Management Isn't Enough (1 December 2026, 09:15–09:55)
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
-  - Key Takeaways & Next Steps (1 December 2026, 17:00–17:25)
+  - APIOps Opening: Why API Management Isn't Enough (1 December 2026, 09:30–09:55)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps - Key Takeaways & Next Steps (1 December 2026, 17:00–17:25)
 
 ### Mark Boyd
 
@@ -4055,11 +4089,14 @@ Matthias is a techie at heart with a background in APIs, AI, security and softwa
 - Sessions:
   - CIOs on the front line of digital sovereignty (2 December 2026, 12:05–12:45)
   - Panel :CIOs on the front line of Digital Sovereignty (2 December 2026, 12:15–12:45)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Matthieu Lambda
 
 - Job title: Rédacteur en chef
 - Company: Underscore_
+- Sessions:
+  - Émission Spéciale "Youtube et la Vulga Tech" (3 December 2026, 09:45–10:45)
 
 ### Matthieu Poulard
 
@@ -4126,6 +4163,11 @@ President of Numeum, the French digital industry association, since July 2026. H
   - Opening DRE et BIS (2 December 2026, 09:15–09:20)
   - Welcome and Opening Remarks (2 December 2026, 09:15–09:30)
   - Welcoming address (2 December 2026, 11:15–11:20)
+  - Opening et betisier (3 December 2026, 09:15–09:45)
+  - Dwich Quiz, le burger quizz à la French (3 December 2026, 11:30–12:00)
+  - Annonces (3 December 2026, 12:45–13:00)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
+  - Keynote "Louis Pouzin, l'un des pères de l'internet" (3 December 2026, 16:45–17:00)
 
 Mehdi Medjaoui is the founder of APIdays conferences series worldwide, that he started in 2012 in Paris. He is highly involved in the API community and API Industry, and is a current author, lecturer, consultant and investor in the API space. In 2011 he co-founded OAuth.io, a SaaS OAuth API middleware for OAuth integration and implementation used by 40,000+ developers, that had been acquired in December 2017. His research involves publishing the API Industry Landscape and the yearly State of Banking APIs.
 
@@ -4144,6 +4186,13 @@ Mehdi Medjaoui is the founder of APIdays conferences series worldwide, that he s
   - Trusting the “Green” in Tech: How ISO 14064 Third-Party Verification Combats Greenwashing (2 December 2026, 10:35–11:00)
 
 Founder and CEO of Carbonology® and Blackmores. Host of The ISO Show podcast. MRes researcher on ISO 14064-3 verification.
+
+### Meriem Berkane
+
+- Job title: Global CTO
+- Company: ADEO
+- Sessions:
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Meriem Toudjine
 
@@ -4170,6 +4219,13 @@ Founder and CEO of Carbonology® and Blackmores. Host of The ISO Show podcast. M
 - Company: Commanders Act
 - Sessions:
   - Panel EU Tech 300 (2 December 2026, 17:15–17:55)
+
+### Michael Meeks
+
+- Job title: CEO
+- Company: Collabora Office
+- Sessions:
+  - Escaping Microsoft Office: The Good, The Bad, and the Ugly (3 December 2026, 15:55–16:20)
 
 ### Michal Valko
 
@@ -4217,14 +4273,16 @@ AI & Cloud Cost Control Executive at CloudHealth.
 
 ### Miguel Quintero
 
-- Job title: Technical Trainer
-- Company: Postman
+- Job title: Systems Engineer
+- Company: adapt.com
 - Sessions:
-  - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
   - OpenAPI: The Answer Key for MCP Tool Calling (2 December 2026, 17:30–17:55)
+
+Sr. Software Engineer, Technical Trainer, Architect, API Platform, API Designer, APIOps, Open source, Developer Experience, DevSecOps | OpenAPI TSC | Systems Engineer at adapt.com
 
 ### Mikael Tissandier
 
@@ -4254,11 +4312,11 @@ contributed to the book, "Continuous API Management" (2020, 2018). His "RESTful 
 - Job title: Principal Integration Architect.
 - Company: adorsys GmbH + Co. KG
 - Sessions:
-  - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
-  - Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
-  - Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
-  - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
-  - Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
+  - APIOps - Real-World API & Integration Challenges (1 December 2026, 09:55–10:40)
+  - APIOps Group work: What's Blocking API & Integration Success? (1 December 2026, 11:00–12:15)
+  - APIOps Group work: Choosing How to Tackle the Challenges (1 December 2026, 12:15–13:00)
+  - APIOps - Group work: From API Challenges to Action Plans (1 December 2026, 14:15–16:00)
+  - APIOps Open Discussion: The Toughest API Questions We Still Face (1 December 2026, 16:30–16:55)
   - API Developer Experience as Strategic Lever (2 December 2026, 11:20–11:45)
 
 Due to her PhD in human-computer interaction, Miri's technical focus was originally on front-end development. Over time, however, she has discovered her enthusiasm for APIs. That is why she is currently working in API Consulting as an enabler specialising in API Experience & Operations. Miri pays particular attention to the continuous improvement and automation of processes. She also enjoys passing on her knowledge in trainings and workshops and loves giving talks.
@@ -4274,10 +4332,12 @@ Mofesola Babalola is a Site Reliability Engineering leader at Tempo Software, wh
 
 ### Mohamad Alhajar
 
-- Job title: CEO
-- Company: legml.ai
+- Job title: Founder & CEO
+- Company: leGML
 - Sessions:
   - Specialists Aren’t Born. They’re Fine-Tuned. (1 December 2026, 16:30–16:55)
+
+Mohamad Alhajar builds specialised language models for regulated sectors such as law, education and finance. His work includes pre-training and fine-tuning LLMs and turning them into AI products that teams can rely on.
 
 ### Mohamed Senhadji
 
@@ -4286,7 +4346,7 @@ Mofesola Babalola is a Site Reliability Engineering leader at Tempo Software, wh
 - Sessions:
   - PANEL 2 — LE FACTEUR HUMAIN DE LA TRANSFORMATION IA (1 December 2026, 12:00–12:30)
 
-### Mohammed M'Hamdi
+### Mohammed M'hamdi
 
 - Job title: CEO
 - Company: WorksPlatform
@@ -4308,7 +4368,7 @@ Terraform Associate (June 2025), and the CNCF’s Introduction to GitOp  course 
 - Job title: Movie Director
 - Company: Le Prompt Club
 - Sessions:
-  - De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo (2 December 2026, 17:00–17:25)
+  - De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo (2 December 2026, 17:30–17:55)
 
 ### Moritz Johner
 
@@ -4346,6 +4406,7 @@ Moritz is a platform architect, Open Source maintainer and contributor in the Ku
 - Job title: Senior Cloud Solution Architect
 - Company: Microsoft
 - Sessions:
+  - Agents Are Your New API Consumers: Designing APIs Agents Can Trust (3 December 2026, 12:00–12:25)
   - Your AI Agents Need Adult Supervision: Cloud-Native Patterns for Multi-Agent Systems (3 December 2026, 14:30–14:55)
 
 I’m a Cloud & AI enthusiast at Microsoft, and I love turning complicated technology into something people can actually understand, use and hopefully enjoy! 😊
@@ -4382,10 +4443,6 @@ Senior AI researcher studying open, sustainable and inclusive AI and digital inf
 
 - Job title: Founder & CEO
 - Company: Specmatic
-- Sessions:
-  - Beyond REST: Evolving Arazzo for Real-World Agentic Workflows (3 December 2026, 09:45–10:10)
-  - Can Harness Engineering make Smaller AI Models Viable? (3 December 2026, 12:00–12:25)
-  - AsyncAPI Ambassador Panel - Can AsyncAPI help AI Agents Speak Event-Driven? (3 December 2026, 14:30–15:25)
 
 Naresh Jain is an internationally recognised Technology & Product Development Expert. Naresh started his career building Neural Networks to classify satellite images for Indian Space Research Organisation (ISRO). Over the last 25 years, he has played a key role in streamlining the product engineering culture at many unicorns and fortune 500 companies (Jio, Google, Amazon, JP Morgan, Siemens Medical, GE Energy, Schlumberger, Shell, Dell, to name a few). Learn more about Naresh at https://nareshjain.com
 
@@ -4412,6 +4469,15 @@ The ESG vendors have multiplied their data sources, thanks largely to the use of
 
 Nate Holmes is a Director, Product Marketing at Acquia, where he leads go-to-market for Acquia’s marketing portfolio, helping teams build visibility and engagement online. With 14 years across content, product, and GTM marketing, he is focused on how content and AI actually work together, guided by one core belief: good marketing creates value for the audience, not just the business.
 Prior to Acquia, Nate helped build the Widen brand, scaling it to more than 800 brands and a million-plus users before its acquisition. He holds a B.S. in Business Administration from Marquette University and lives in Madison, WI.
+
+### Nathan Blatz
+
+- Job title: Partner
+- Company: Blatz Avocat
+- Sessions:
+  - Specialists Aren’t Born. They’re Fine-Tuned. (1 December 2026, 16:30–16:55)
+
+Nathan Blatz advises startups, founders and shareholders on structuring their ventures and preparing for fundraising rounds. His work includes equity transactions, shareholders' agreements and corporate governance.
 
 ### Nazarii Hrechanyk
 
@@ -4478,6 +4544,8 @@ Fondateur kairn.academy & The Green Compagnon
 
 - Job title: Founder
 - Company: Drysdale Ventures
+- Sessions:
+  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Nicolas Fantoni
 
@@ -4492,8 +4560,6 @@ Platform engineer at Imola Informatica, where he deals with software architectur
 
 - Job title: Team Lead Foundation Models & Gen AI Systems / Standortleiter
 - Company: Fraunhofer IAIS Dresden
-- Sessions:
-  - TBA (1 December 2026, 14:30–14:55)
 
 ### Nicolas Martignole
 
@@ -4509,13 +4575,16 @@ Nicolas is a Principal Engineer at Back Market, a leader in refurbished electron
 - Job title: CTO France
 - Company: Broadcom
 - Sessions:
-  - Is Your Platform Ready for AI? The Case for Platform Engineering 2.0 (2 December 2026, 14:00–14:25)
+  - Is Your Platform Ready for AI? The Case for Platform Engineering 2.0 (2 December 2026, 15:30–15:55)
 
 Nicolas Oueriemi is CTO at Broadcom France, where he guides large enterprises in building modern private cloud and platform strategies. Anchored by his background as a VMware architect in Professional Services, he brings a proven track record of designing and delivering mission-critical infrastructure for France’s most demanding organizations. Today, his focus lies at the intersection of private cloud, Kubernetes, and platform engineering – empowering teams with self-service, golden paths, and resilient Day-2 operations at enterprise scale.
 
 ### Nicolas Princen
 
-- Job title: Founder & ex-Ceo of Glose
+- Job title: Founder & ex-Ceo
+- Company: Glose
+- Sessions:
+  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Nicolas Rebierre
 
@@ -4675,8 +4744,6 @@ Over 20 years experience as a Software Developer and software architect on Micro
 
 - Job title: Chief strategy officer
 - Company: Sensedia
-- Sessions:
-  - Making sense of the application Frankenstack in AI times (3 December 2026, 15:55–16:20)
 
 ### Pascal Senn
 
@@ -4759,15 +4826,6 @@ Paul Stack is an infrastructure coder and has spoken at various events throughou
 - Sessions:
   - Safe to leave running: the engineering behind autonomous agents (1 December 2026, 14:00–14:25)
 
-### Paula Oses
-
-- Job title: AI Engineer
-- Company: IAG
-- Sessions:
-  - The Uncomfortable Truth About Enterprise AI: Tech Is Easy, Governance Is Hard (3 December 2026, 14:00–14:25)
-
-Paula Oses is a Senior AI Engineer at IAG, specializing in Generative AI, computer vision, and enterprise AI platforms. She works on building and governing AI solutions across multiple airline brands, focusing on secure adoption, compliance, and scalability. Her work bridges cutting-edge AI research and real-world production applications.
-
 ### Pavel Kornev
 
 - Job title: Principal Software Architect
@@ -4797,6 +4855,15 @@ Paula Oses is a Senior AI Engineer at IAG, specializing in Generative AI, comput
   - Penser un e-commerce durable à l’ère de l’IA : usages et impacts (2 December 2026, 17:20–17:45)
 
 Digital strategy & responsible e-commerce consultant, helping brands grow sustainably. Founder of E-CO collective and podcast host.
+
+### Petar Cvitanović
+
+- Job title: Software Engineer
+- Company: Unikraft
+- Sessions:
+  - Strongly Sandboxing AI Agents in the Millions (3 December 2026, 14:00–14:25)
+
+Petar is a Software Engineer at Unikraft, building Kubernetes integration for Unikraft as a runtime. Previously, he worked at Uber, co-founded Cyclops, a CNCF landscape project for custom developer platforms, and spoke at Go and CNCF meetups.
 
 ### Peter Thomas
 
@@ -4873,7 +4940,7 @@ As a project advisor for the Dutch National Coalition for Sustainable Digitalisa
 - Company: Pleias
 - Sessions:
   - They Said It Couldn't Be Done: Training SOTA LLMs On Fully Open Data (1 December 2026, 12:00–12:25)
-  - TBA (2 December 2026, 11:20–11:45)
+  - SYNTH: scaling synthetic data pipelines for European industry (2 December 2026, 11:20–11:45)
 
 Pierre-Carl Langlais est un chercheur en intelligence artificielle, co-fondateur de Pleias. Militant de longue date pour la science ouverte, Pierre-Carl est administrateur sur Wikipédia et a co-rédigé un rapport influent pour la Commission européenne sur l'édition en accès libre non commercial. Il a coordonné la publication du Common Corpus, le plus grand jeu de données ouvert disponible pour l'entraînement des modèles de langue.
 
@@ -4904,6 +4971,7 @@ Pierre-Elie Zipilivan is the co-founder and CEO of Plusmo Protect, providing cut
 - Company: France Travail
 - Sessions:
   - Digital sovereignty : less plans, more products (2 December 2026, 17:00–17:25)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Pierre-Yves Ritschard
 
@@ -4929,6 +4997,13 @@ Pini Reznik is a seasoned technology leader with extensive experience in the sof
   - Curl a GPU Into Your Cluster: Hybrid Kubernetes for AI Development (3 December 2026, 10:15–10:40)
 
 An active contributor to open source, content creator on Medium and YouTube, focusing on practical, scalable solutions in cloud-native environments. DevOps and Platform Engineering practitioner and advocate.
+
+### Pratheeksha JV
+
+- Job title: Co-founder , Blitzkrieg films, Media relations professor
+- Company: ISCOM Lille
+- Sessions:
+  - The Future Is Artificial. Culture Is Human. (3 December 2026, 12:30–12:55)
 
 ### Predrag Radenkovic
 
@@ -4970,8 +5045,8 @@ Quentin is a Solutions Consultant at New Relic, acting as the technical bridge b
 
 - Job title: CEO & Co-founder
 - Company: Meilisearch
-
-CEO & Founder at Meilisearch
+- Sessions:
+  - How to design an MCP for agents, avoid the pitfall of the API wrapper (1 December 2026, 12:00–12:25)
 
 ### Quentin Pleplé
 
@@ -4994,6 +5069,7 @@ Quentin Pleplé is CTO AI Modernisation at Theodo, where he builds agentic facto
 - Job title: Gouvernance des savoirs
 - Company: Neuvlands
 - Sessions:
+  - "Entreprises au bord de l'amnésie : Stratégie pour lutter contre l'érosion des savoirs à l'ère de l'IA et des ruptures" (2 December 2026, 16:00–16:10)
   - IA : Entreprises au bord de l'amnésie (2 December 2026, 16:30–16:55)
 
 ### Radhouane Jrad
@@ -5196,11 +5272,15 @@ Romain Jacob is an ETH Zurich researcher studying the environmental impact of di
 
 - Job title: Global CTO
 - Company: Decathlon
+- Sessions:
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Ronan Letoqueux
 
 - Job title: Réalisateur / Producteur
 - Company: Nerd Entertainment System
+- Sessions:
+  - Opening et betisier (3 December 2026, 09:15–09:45)
 
 Nota Bene, Heu?reka, Stardust, Monsieur Phi, Fouloscopie, Monsieur Bidouille, Science de Comptoir, SpeedGame, 3615 Usul, etc.
 
@@ -5209,13 +5289,13 @@ Nota Bene, Heu?reka, Stardust, Monsieur Phi, Fouloscopie, Monsieur Bidouille, Sc
 - Job title: CEO
 - Company: Gravitee
 - Sessions:
-  - TBA (3 December 2026, 09:15–09:40)
+  - Accountable by Design: The Missing Layer in Sovereign AI (3 December 2026, 10:15–10:40)
 
 Rory Blundell is the CEO of Gravitee, the AI agent management platform he has taken from an early-stage startup to a Series C company serving enterprise and government customers. He champions an agent accountability framework built on identity, role, authority, oversight and recourse, so that a named human stays in the lead of every AI agent an organization deploys.
 
 ### Rose Djagbre
 
-- Job title: Responsable Data Empreinte Carbone
+- Job title: Data-AI CSR manager
 - Company: Orange
 - Sessions:
   - Vérité ou hallucination ? Démystifions les idées reçues sur l’estimation de l’empreinte de l’IA ! (2 December 2026, 15:15–15:55)
@@ -5324,6 +5404,7 @@ Sacha van Geffen is CTO of Leafcloud, a European cloud reusing its servers’ he
 - Company: La Suite
 - Sessions:
   - La Suite de la Suite (3 December 2026, 12:00–12:25)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Samir Akarioh
 
@@ -5465,6 +5546,8 @@ Shawn Perritt is an award-winning international Brand Strategist, Creative Direc
 ### Shubham Sharma
 
 - Job title: #NoCode Youtuber | Founder of Notion Secrets
+- Sessions:
+  - Émission Spéciale "Youtube et la Vulga Tech" (3 December 2026, 09:45–10:45)
 
 ### Siham Boutayeb
 
@@ -5480,15 +5563,12 @@ Shawn Perritt is an award-winning international Brand Strategist, Creative Direc
 - Sessions:
   - Build Fast, Run Safe: Agentic ML from First Edit to Production (3 December 2026, 11:30–11:55)
 
-### Simon Elliott
+### Simon Chignard
 
-- Job title: Vice President, Global Expert Services
-- Company: Acquia
+- Job title: Open Source AI mission lead
+- Company: INRIA Foundation
 - Sessions:
-  - Architecting the Future: How AI Is Transforming Enterprise Drupal Delivery (1 December 2026, 12:30–12:55)
-
-Simon Elliott is Vice President, Global Expert Services at Acquia, where he leads the teams that help Acquia's customers get the most value from their digital platforms. He joined Acquia in 2014 as a Technical Account Manager and has since built and led its Technical Account Management and consultancy programs, first across EMEA and APJ and now globally.
-Simon has been an active member of the Drupal community since 2007. Before joining Acquia, he co-founded Bantalabs, a Drupal development and training company that ran open source training programs with universities in Senegal. He also designed one of France's first master's-level Drupal courses, at ESCEN in Bordeaux. He is based in Winchester, UK.
+  - AI and sectorial commons: mapping stakeholders and issues (1 December 2026, 15:00–15:55)
 
 ### Simon Frieder
 
@@ -5514,7 +5594,7 @@ Open to conversations about open source, feature flagging, observability, and wh
 
 ### Simon Shillaker
 
-- Job title: Environmental impact monitoring, Exoscale
+- Job title: Environmental Impact Monitoring
 - Company: Exoscale
 - Sessions:
   - The journey behind the world's first sustainability certification for cloud resources: From concept to application (2 December 2026, 14:00–14:25)
@@ -5579,13 +5659,22 @@ Stani joined the DC industry in 2020 as sustainability researcher examining the 
 - Sessions:
   - Anthropomorphism is an API: designing the human interface of AI agents (2 December 2026, 17:00–17:25)
 
+### Stanislav Glukhov
+
+- Job title: Staff SRE Lead
+- Company: Criteo
+- Sessions:
+  - One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch (3 December 2026, 11:30–11:55)
+
 ### Steeve Morin
 
 - Job title: ZML
 - Company: CEO
 - Sessions:
-  - TBA (1 December 2026, 15:30–15:55)
+  - zml/llmd: ultra fast inference on local and server (1 December 2026, 15:30–15:55)
   - Panel : Breaking Chips and supercomputer monopoly (2 December 2026, 15:30–15:55)
+  - Opening et betisier (3 December 2026, 09:15–09:45)
+  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ZML is building a next generation inference engine with total integrability, peak performance on a wide range of chips and exceptional developer experience, from edge to backend.
 
@@ -5644,6 +5733,7 @@ With a senior background in business and banking, Stéphane brings the operation
 - Job title: Principal Architect
 - Company: Cisco
 - Sessions:
+  - From OpenAPI to the MCP Description Specification (3 December 2026, 09:45–10:10)
   - Why MCP Needs an OpenAPI Moment (3 December 2026, 12:30–12:50)
 
 Principal Architect at Cisco, Stève specializes in API design, machine-readable contracts, developer experience, and governance. He is bringing these disciplines into the emerging MCP and AI agent ecosystem through mcpdesc.org, an open, community-driven initiative defining a machine-readable description format for MCP servers.
@@ -5668,21 +5758,20 @@ Principal Architect at Cisco, Stève specializes in API design, machine-readable
 - Company: GENCI
 - Sessions:
   - GENCI a public HPC/AI/QC infrastructure serving science and innovation in Europe (2 December 2026, 11:50–12:15)
-  - Panel : Breaking Chips and supercomputer monopoly (2 December 2026, 15:30–15:55)
 
 ### Stéphane Tranquillin
 
 - Job title: Movie Director
 - Company: Le Prompt Club
 - Sessions:
-  - De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo (2 December 2026, 17:00–17:25)
+  - De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo (2 December 2026, 17:30–17:55)
 
 ### Stéphie Herlin
 
 - Job title: Co-Founder
 - Company: KORA
 - Sessions:
-  - Panel: l'IA au service de l’humain (1 December 2026, 17:00–17:25)
+  - A safe model does not make a safe product. (1 December 2026, 17:00–17:25)
 
 Stéphie Herlin is a researcher on AI’s impact on children and co-founder of KORA (korabench.ai), an independent, open-source, non-profit initiative measuring the effects of generative AI on young people. She also works on AI literacy, helping teens understand these technologies and use them thoughtfully.
 
@@ -5723,15 +5812,6 @@ Usman is a Staff Developer Advocate at Grafana Labs from Nuremberg, Germany. He 
 - Sessions:
   - IT Visibility is the foundation of Digital Sovereignty (2 December 2026, 15:00–15:25)
 
-### Sébastien Charrier
-
-- Job title: CEO
-- Company: Bump.sh
-- Sessions:
-  - The problem isn't MCP. It's how we build MCP servers. (1 December 2026, 11:30–11:55)
-
-Sébastien Charrier has been a developer for 20 years, including 10 years of building APIs. Passionate about creating simple and efficient products, he joined Capitaine Train in 2015 as a lead engineer on the startup's payment API. Following this experience, he imagined the foundations of Bump.sh, with one mission in mind: enabling companies to create the best possible API ecosystems.
-
 ### Sébastien Coldefy
 
 - Job title: Président
@@ -5750,7 +5830,7 @@ Sébastien Charrier has been a developer for 20 years, including 10 years of bui
 ### Tala Awada
 
 - Job title: Sustainable IT Project Manager
-- Company: VINCI Energie
+- Company: VINCI Energies
 - Sessions:
   - Building the essential, efficiently: Eco-Design redefines our Digital Services (2 December 2026, 16:30–16:55)
 
@@ -5762,6 +5842,7 @@ Sustainable IT Project Manager at VINCI Energies Systèmes d'Information
 - Company: Cybenetica.fr
 - Sessions:
   - TBA (2 December 2026, 09:20–09:45)
+  - Keynotre "La Belle éposue de la tech est de retour" (3 December 2026, 16:30–16:45)
 
 ### Thibaud Guilpain
 
@@ -5872,16 +5953,9 @@ Thomas Hutmacher, Dipl.-Ing., DevOps Specialist and Project Manager for environm
 - Job title: IT Sustainability Lead
 - Company: ABB
 - Sessions:
-  - Building Green IT from the inside: ABB's Journey from awareness to reality (3 December 2026, 11:25–11:50)
+  - Construire un numérique plus responsable de l’intérieur : le parcours d’ABB, de la prise de conscience à la réalité (3 December 2026, 11:25–11:50)
 
 Thomas, ABB IS sustainability lead, is working to make IT sustainability real with a strong focus on impact and action
-
-### Thomas Payet
-
-- Job title: COO
-- Company: Meilisearch
-- Sessions:
-  - How to design an MCP for agents, avoid the pitfall of the API wrapper (1 December 2026, 12:00–12:25)
 
 ### Thomas Roux
 
@@ -5953,10 +6027,10 @@ Delivery and custom success manager chez Sopht I B Corp certified
 
 ### Tidhar Wald
 
-- Job title: VP Government Affairs and Partnerships
+- Job title: VP Govenrment Relations and Partnerships
 - Company: Current AI
 - Sessions:
-  - AI Potluck Demo by Current AI (2 December 2026, 12:45–12:50)
+  - Building Public Interest AI as a Global Movement (2 December 2026, 14:00–14:25)
 
 ### Tim Chang
 
@@ -5970,7 +6044,7 @@ Prior to this role, Tim served as the Global Vice President of Sales Engineering
 
 ### Timothée Gosselin
 
-- Job title: Président du conseil d'Administration
+- Job title: Co-founder, President
 - Company: lasuite.coop
 - Sessions:
   - TBA (3 December 2026, 11:30–11:55)
@@ -6075,7 +6149,7 @@ Vedran Cindrić is the founder and CEO of Treblle, a SaaS company that helps Eng
 - Job title: Managing Partner and Co-Founder
 - Company: ITSharkz
 - Sessions:
-  - Your Business Runs on Documents AI Isn’t Allowed to Read. Unlock Them in 3 Steps. (1 December 2026, 16:30–16:55)
+  - Why AI Projects Get Blocked on Real Data, and How to Ship Them Safely (1 December 2026, 16:30–16:55)
 
 Victor Carraz is Managing Partner and Co-Founder of ITSharkz, a Warsaw-based technology partner that provides dedicated engineering teams and AI automation with AI agents. At apidays Paris, Victor shows how teams can let AI agents work on documents that contain personal data while keeping that data under their control.
 
@@ -6244,8 +6318,6 @@ I have been embedding sustainability into our IT Way of Working, sharing best pr
 
 - Job title: Co-founder and CTO
 - Company: OpenProject GmbH
-- Sessions:
-  - The Great Jira Exit: Building an alliance of 12+ enterprises (2 December 2026, 14:00–14:25)
 
 ### Wilco Burggraaf
 
@@ -6301,6 +6373,13 @@ William founded Greenpixie to build data solutions to tackle the growing climate
 - Company: TF1
 - Sessions:
   - 5 CDO Pitch (1 December 2026, 14:40–15:10)
+
+### Yael Azoulay
+
+- Job title: Head of Strategy
+- Company: Eurocommons Program
+- Sessions:
+  - AI and sectorial commons: mapping stakeholders and issues (1 December 2026, 15:00–15:55)
 
 ### Yann Gasté
 
@@ -6362,12 +6441,21 @@ Yara Ayoub is a Data Integration Analyst at VINCI Construction. She contributes 
 - Sessions:
   - Roundtable 2: AI innovation at scale: Architecture, governance and the road ahead (1 December 2026, 15:30–15:55)
 
+### Yoann Lesouef
+
+- Job title: Lead Program Manager
+- Company: Acquia
+- Sessions:
+  - Architecting the Future: How AI Is Transforming Enterprise Drupal Delivery (1 December 2026, 12:30–12:55)
+
+Yoann leads delivery programs that help Acquia customers plan, build, and run their digital platforms. Before joining Acquia in 2019, he founded LEANID, a Drupal agency in Rennes that delivered web projects for organizations including Celine, Veolia, and ADEME. He started his career in industrial project management in aerospace, and has created French-language Drupal training courses.
+
 ### Yossi Eliaz
 
 - Job title: Principal Engineer and Head of DevRel
 - Company: Incredibuild
 - Sessions:
-  - Forkable MicroVMs for Agent Workloads: Snapshots, Isolation, and Fast Resume (3 December 2026, 15:00–15:25)
+  - Forkable MicroVMs for Agent Workloads: Snapshots, Isolation, and Fast Resume (3 December 2026, 14:30–14:55)
 
 Yossi is a Principal Engineer at Incredibuild, where he works on build acceleration and the unified cache layer behind Incredibuild's new GitHub Actions runners. He also founded islo.dev: persistent agentic sandboxes on real Linux VMs, positioned against ephemeral container-only platforms. Yossi spends most of his week talking to the engineering teams behind the world's heaviest C++/C#/Windows-app codebases (game studios, medical devices, EDA, surgical robotics) and to AI-agent product teams running into the limits of stateless cloud. His talks focus on the unglamorous parts: caches, compile farms, snapshots, billing, the plumbing that decides whether SW 3.0 actually scales.
 
@@ -6401,13 +6489,11 @@ His philosophy? Great technology doesn't just follow change. It drives meaningfu
 - Sessions:
   - Your API Is for Sale. Can an AI Agent Buy It? (3 December 2026, 09:15–09:40)
 
-Zdenek ("Z") is the co-founder and CTO of Superface.ai, revolutionizing how businesses connect digitally, empowering developers, and establishing autonomy for APIs. With Superface autonomous systems, you will never have to worry about APIs again. Discover, contract, and connect to capabilities in milliseconds, reducing the API costs up to 99%.Previously he founded Good API—an independent API consulting company. He helped enterprises (DHL, Adidas, Inditex, KLM-AF, and others) and startups identify and build the right APIs for their businesses faster and with higher quality.As a former Director of DSL development at Apiary, Z is the author of the API Blueprint description language, used by over 200,000 developers and architects worldwide to describe over 300,000 APIs. He is a co-author of the data modeling language MSON. Zdenek defined and evangelized API first, API design, and contract-driven automated API workflow.• Author and product owner of several successful developer products
-• Entrepreneurial, creative thought leader
-• Over 20 years of software development, architecture, management, and research experience
-• Advisor of several Fortune 500 companies on their API design, strategy, and implementation processes
-• Experienced in growing and mentoring startup companies
-• Recognized API expert and conference speaker
-• An advocate of Conway's Law, emphasizes the quality and clarity of communication and the well-being of both teams and individuals
+Zdeněk “Z” Němec is a technical founder and software architect who has spent the past 15 years working at the intersection of APIs, autonomous integration, and AI.
+
+At Apiary (acquired by Oracle in 2017), he created API Blueprint and helped pioneer API-first development. He founded Good API, advising Adidas, DHL Group, Inditex, and Volkswagen Group on their API strategy and architecture. He went on to co-found Superface, a venture-backed startup that raised over $4.5 million to build technology for autonomous API integration and AI agents.
+
+Today, he runs Paid by Agent, an independent, research-led advisory focused on agentic payments, commerce, and trust. His work explores how AI agents discover, access, and purchase digital capabilities, and what this means for the future of the API economy.
 
 ### Željko Kozina
 

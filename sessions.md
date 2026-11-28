@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-11-26T02:13:34+01:00
+> Last update: 2026-11-28T20:11:22+01:00
 
 All times are local Paris time.
 
@@ -52,6 +52,7 @@ All times are local Paris time.
 - Room: Dragonnier 6
 - Conference: Physical AI Hackathon
 - Type: Talk
+- Speakers: Abdoulaye Doucoure
 
 <p>A hands-on hackathon bringing together developers, engineers, robotics enthusiasts and AI builders to turn ideas into working Physical AI prototypes.</p>
 <p>Participants will explore robotics, embedded systems, computer vision, autonomous agents and simulation-to-real workflows.</p>
@@ -70,26 +71,6 @@ All times are local Paris time.
 - Room: Dragonnier 5
 - Conference: DrupalAI Summit
 - Type: Talk
-
-### Why API Management Isn't Enough
-
-- Date: 1 December 2026
-- Time: 09:15–09:55
-- Room: Davidia 1/2
-- Conference: APIOps Conference Paris 2026
-- Type: Talk
-- Speakers: Marjukka Niinioja
-
-<p>Why platform technology is not the hardest part anymore
-What happens
-Frame &quot;After API Management&quot;
-Name common operating-model failure modes
-Connect platform investment to adoption, governance, AI-speed, and evidence
-Explain how the participant-shaped day will work
-Outcome
-Shared vocabulary
-Common problem statement
-Understanding of how to participate in the day</p>
 
 ### Qualité de la donnée et valeur métier : comment l’IA conditionne aujourd’hui le périmètre et le rôle du CDO ?
 
@@ -114,6 +95,26 @@ Understanding of how to participate in the day</p>
 Commercial AI systems are now proving long-standing conjectures and making real progress on problems as central as the Riemann hypothesis.
 Yet a more basic question has gone largely unasked: which machine-learning structures make it possible to learn mathematics at
 all? That question can only be answered in a fully open setting, where both the training data and the model checkpoints can be inspected. To make headway towards an answer, Simon Frieder presents FM-Pochi-32B, from the Fields Model Initiative. It is the first LLM that is both fully open and able to solve IMO-level problems, and it earned a bronze-medal score at IMO 2026. Pochi-32B is more than a benchmark result: it is a platform for understanding how machines learn mathematics. Looking ahead, Frieder will argue that once LLMs capable of frontier mathematics become widely accessible, the nature of proof itself will change and makes new organizational structure for mathematics necessary.</p>
+
+### APIOps Opening: Why API Management Isn't Enough
+
+- Date: 1 December 2026
+- Time: 09:30–09:55
+- Room: Davidia 1/2
+- Conference: APIOps Conference Paris 2026
+- Type: Opening remarks
+- Speakers: Marjukka Niinioja
+
+<p>Why platform technology is not the hardest part anymore
+What happens
+Frame &quot;After API Management&quot;
+Name common operating-model failure modes
+Connect platform investment to adoption, governance, AI-speed, and evidence
+Explain how the participant-shaped day will work
+Outcome
+Shared vocabulary
+Common problem statement
+Understanding of how to participate in the day</p>
 
 ### Decoding the Language of Life: When Natural Language Meets DNA
 
@@ -148,7 +149,7 @@ all? That question can only be answered in a fully open setting, where both the 
 - Type: Talk
 - Speakers: Yann Jouanin
 
-### Real-World API & Integration Challenges
+### APIOps - Real-World API & Integration Challenges
 
 - Date: 1 December 2026
 - Time: 09:55–10:40
@@ -234,6 +235,16 @@ You'll leave with a concrete blueprint for building this pattern yourself, in Dr
 - Type: Talk
 - Speakers: Lauren Ducrey
 
+### "De l’autre côté du tableau noir"
+
+- Date: 1 December 2026
+- Time: 10:40–10:50
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Book signing
+- Speakers: Hugo Duminil-Copin
+
 ### Coffee Break / Networking / Expo
 
 - Date: 1 December 2026
@@ -307,6 +318,16 @@ The same architecture has a further advantage that few teams have yet recognized
 - Type: Talk
 - Speakers: Steven Palma Morera
 
+### Securely Reformable EdgeAI with Embedded Rust on Heterogeneous Low-Power Microcontrollers
+
+- Date: 1 December 2026
+- Time: 11:00–11:25
+- Room: Acacia 5
+- Conference: GenerationAI
+- Track: AI for Deeptechs
+- Type: Talk
+- Speakers: Emmanuel Baccelli
+
 ### Sovereignty Through Openness, from Domyn Edge 4B to EUROPA 1T
 
 - Date: 1 December 2026
@@ -320,16 +341,6 @@ The same architecture has a further advantage that few teams have yet recognized
 <p>Sovereignty is ownership and control. At Domyn we argue for openness as the path to sovereignty, for Europe and for individual organizations. An ecosystem building on shared open foundations can achieve what no single entity can alone, while fully controlling the stack and the playbooks. This talk presents our contributions to that ecosystem.</p>
 <p>Domyn Edge, state-of-the-art 4 B‑parameter model trained from scratch on European public compute, and fully open (weights, intermediate checkpoints, all data, code for training/evaluation). State‑of‑the‑art in its class, with System 1, guard, multimodal variants and on‑device deployment. EUROPA, a 1 T‑parameter MoE, now training on the JUPITER supercomputer under the EuroHPC Frontier AI Grand Challenge. Domyn Agents, an open‑source, model‑agnostic agent harness with a safety and governance‑native design.</p>
 <p>In the talk we’ll cover pre/post‑training on public HPC, edge vs. frontier trade‑offs, and how an enterprise platform integrates these components for regulated sectors and acts as a flywheel for specialization.</p>
-
-### TBA
-
-- Date: 1 December 2026
-- Time: 11:00–11:25
-- Room: Acacia 5
-- Conference: GenerationAI
-- Track: AI for Deeptechs
-- Type: Talk
-- Speakers: Adèle James
 
 ### THE EXECUTIVE AI READINESS REPORT 2026
 
@@ -441,7 +452,7 @@ The same architecture has a further advantage that few teams have yet recognized
 
 <p>Connect agents, MCP, APIs, and enterprise systems through a controlled and repeatable architecture.</p>
 
-### Group work: What's Blocking API & Integration Success?
+### APIOps Group work: What's Blocking API & Integration Success?
 
 - Date: 1 December 2026
 - Time: 11:00–12:15
@@ -546,6 +557,16 @@ Questions worth taking forward</p>
 - Type: Talk
 - Speakers: Thom Vaughan
 
+### Managing context between humans and agents
+
+- Date: 1 December 2026
+- Time: 11:30–11:55
+- Room: Dragonnier 3
+- Conference: ContextCon and MCP Summit
+- Track: MCP in Production
+- Type: Talk
+- Speakers: Francois Xavier CAO
+
 ### PANEL 1 — LEADERSHIP IA
 
 - Date: 1 December 2026
@@ -595,16 +616,6 @@ Questions worth taking forward</p>
 - Speakers: Remi Cadene
 
 <p>AI breaks new records every day, yet we still can't teach a robot a new task like we would teach a colleague. Rémi Cadène, co-founder and CEO of UMA, walks through the three bottlenecks standing in the way: the foundation model robots learn with, how it runs on their body, and how they deliver on real tasks. He shares the state of the art and how his team is moving it forward.</p>
-
-### The problem isn't MCP. It's how we build MCP servers.
-
-- Date: 1 December 2026
-- Time: 11:30–11:55
-- Room: Dragonnier 3
-- Conference: ContextCon and MCP Summit
-- Track: MCP in Production
-- Type: Talk
-- Speakers: Sébastien Charrier
 
 ### Three common mistakes when taking an AI agent from prototype to production
 
@@ -658,7 +669,9 @@ Questions worth taking forward</p>
 - Conference: ContextCon and MCP Summit
 - Track: MCP in Production
 - Type: Talk
-- Speakers: Thomas Payet
+- Speakers: Quentin de Quelen
+
+<p>Most MCP servers start as a thin wrapper around an existing API, one tool per endpoint. But agents don't use tools the way developers use APIs. In this talk, we share what we learned rethinking and iterating the Meilisearch MCP around what agents are trying to do: fewer tools, outputs and errors that help the model decide its next step, and sensible defaults. You'll get real examples along with some practical tips.</p>
 
 ### Open Models and Agents: Lessons from Mobile Industry
 
@@ -893,7 +906,7 @@ This workshop is for marketing and digital operations leaders who have seen indi
 
 <p>This presentation describes how a Barcelona neighborhood repurposed discarded hardware into a self-managed AI server - offering translation, digital literacy, and community-driven tools - challenging corporate AI monopolies. Its fragility (manual backups, volunteer labor) exposes tensions between sovereignty and convenience, while its Catalan-language focus disrupts colonial digital access. These characteristics create friction with users accustomed to seamless, corporate AI platforms. While some embrace the server’s sovereignty, others resist its fragility, preferring the convenience of ChatGPT or Gemini, exposing tensions between collective agency and individual convenience.  This first-person account explores how precarious infrastructure can foster responsible AI through collective control, questioning: How do marginalized communities reclaim AI’s public values while navigating technical and political precarity? We will share usage data and trends as results of the experience, as well as personal accounts from users. This information and the session feedback will allow us to continue the development of the server and the research afforded by it.</p>
 
-### Group work: Choosing How to Tackle the Challenges
+### APIOps Group work: Choosing How to Tackle the Challenges
 
 - Date: 1 December 2026
 - Time: 12:15–13:00
@@ -952,7 +965,7 @@ An idea of what evidence would make it credible</p>
 - Room: Dragonnier 5
 - Conference: DrupalAI Summit
 - Type: Talk
-- Speakers: Simon Elliott, Thibaud Guilpain, Vincent Bouchet
+- Speakers: Thibaud Guilpain, Vincent Bouchet, Yoann Lesouef
 
 ### MCP: Where Agents Meet Enterprise Governance
 
@@ -1002,16 +1015,6 @@ An idea of what evidence would make it credible</p>
 
 <p>AI software factories are everywhere right now. They are also the logical next step: models can now carry out long-running tasks, and agent harnesses have matured enough to run many of them in parallel. But models still make unpredictable mistakes, and harnesses are deliberately built to be as generic as possible. Scaling from a couple of Claude Code terminals to a real agent fleet multiplies both problems.</p>
 <p>Software engineering, and engineering in general, has dealt with unreliable components before. One of its lessons is the Swiss cheese model of risk management: no single layer of defence is perfect, so you stack several whose holes don't line up. In this talk, we apply that model to coding agents. We rethink parts of the harness around what current models do well and where they fail, and end up with a package that scales agent-based code review massively and uses agents' ability to supervise and correct each other. The result: Swiss cheese software.</p>
-
-### TBA
-
-- Date: 1 December 2026
-- Time: 12:30–12:55
-- Room: Acacia 5
-- Conference: GenerationAI
-- Track: AI for Deeptechs
-- Type: Talk
-- Speakers: Geoffray Nejiar
 
 ### Voice is the new OS
 
@@ -1312,7 +1315,7 @@ You will leave with a practical blueprint to move agents from experiments to pro
 - Type: Talk
 - Speakers: Aura Yavary
 
-### Group work: From API Challenges to Action Plans
+### APIOps - Group work: From API Challenges to Action Plans
 
 - Date: 1 December 2026
 - Time: 14:15–16:00
@@ -1392,6 +1395,16 @@ Evidence and risk notes</p>
 
 <p>Agents make mistakes. The frustrating part is watching them make the same ones again. What would it take for an agent to learn from a failed run? Agents can use past runs to revise their instructions, tools, or memory without retraining the model. Recent research explores different ways to turn that experience into useful changes. The tricky part is checking whether a change actually helps. It might fix one case and break another, or improve a score while leaving the underlying problem untouched. Learning from mistakes means testing proposed fixes and keeping evidence of what worked, what failed, and why.</p>
 
+### Learning to Connect: Our collective path to agentic AI & AI integration
+
+- Date: 1 December 2026
+- Time: 14:30–14:55
+- Room: Acacia 1/2
+- Conference: GenerationAI
+- Track: Enterprise AI
+- Type: Talk
+- Speakers: Koen Adolfs
+
 ### Model Factory
 
 - Date: 1 December 2026
@@ -1412,26 +1425,6 @@ Evidence and risk notes</p>
 - Speakers: Gabriela Colombo Alves Longo
 
 <p>Arazzo changes the unit of exchange. By composing API operations into business-defined workflows with typed inputs, success criteria and structured failure handling, Arazzo lets organisations expose what agents actually need: goal-oriented capabilities, not a catalogue of primitives. Those workflows become first-class MCP tools — derived directly from the Arazzo document, with no hard-coded tool definitions to write or lifecycle to manage. Descriptions, typed schemas and examples are generated from the workflow itself, reducing search-and-execute overhead and guiding agents toward completion rather than exploration.</p>
-
-### TBA
-
-- Date: 1 December 2026
-- Time: 14:30–14:55
-- Room: Acacia 3/4
-- Conference: GenerationAI
-- Track: Open European Models
-- Type: Talk
-- Speakers: Nicolas Flores Herr
-
-### TBA
-
-- Date: 1 December 2026
-- Time: 14:30–14:55
-- Room: Acacia 5
-- Conference: GenerationAI
-- Track: AI for Science & Health
-- Type: Talk
-- Speakers: Laurie Soffiati
 
 ### Your Agent Is Authorized. Your Data Isn't.
 
@@ -1485,19 +1478,6 @@ Evidence and risk notes</p>
 <p>Souveraineté et open source : des leviers vers des modèles plus diversifiés ? - Laurent Patoux, Responsable opérationnel projet P16 « souveraineté &amp; open-source », INRIA
 L'IA se démocratise. La maîtrise, non - Yacine Taoufik, Senior Motion Graphic Designer - Référent IA Générative, TF1
 IA avant Data ou Data avant IA ? - Jessica Gold, Head of AI, Lagardère Travel Retail</p>
-
-### Building the Essential Commons of AI: From Models to Ontologies
-
-- Date: 1 December 2026
-- Time: 15:00–15:20
-- Room: Acacia 6
-- Conference: CommonsAI
-- Track: AI and sectorial commons: mapping stakeholders and issues
-- Type: Talk
-- Speakers: Florian Caringi
-
-<p>Models are gradually becoming commodities. -&gt; Value is shifting toward an understanding of context. -&gt; Ontologies and industry standards could become the “Linux of the agent-based era.” -&gt; User-driven sector-specific commons (banking, healthcare, industry, government) are essential to avoid dependence on proprietary contextualization layers.
-The final question: If we had a collective European budget to create three priority AI commons, which ones would we choose?</p>
 
 ### Why 500 Synthetic Robot Demonstrations Started With 15 Human Ones
 
@@ -1555,6 +1535,8 @@ The focus is not another infrastructure layer. The focus is which governance cap
 - Type: Talk
 - Speakers: Julie Hunter
 
+<p>OpenLLM France, led by LINAGORA, is a consortium of academic and industrial researchers brought together by the common goal of developing fully open and ethical AI resources for Europe. Together we have built the Luciole language models, multilingual LLMs trained on entirely open data, with a special focus on data from the French language. In this talk, I will discuss the concerns that motivate OpenLLM France's open and French-oriented approach and how we are addressing them through the development of the Luciole models as well as novel datasets for model training and evaluation. We will also explore the hurdles smaller European AI builders face, including the scarcity of high-quality open French-language data, the compute costs that put frontier-scale training out of reach for most European actors, and the difficulty of building evaluation benchmarks that capture linguistic nuance and cultural context rather than simply translating English-centric tests. These constraints have shaped not only our technical choices but our broader philosophy of what &quot;sovereignty&quot; in AI should mean.</p>
+
 ### Every Call Is Opening Night for AI Agents
 
 - Date: 1 December 2026
@@ -1575,16 +1557,6 @@ The focus is not another infrastructure layer. The focus is which governance cap
 - Type: Talk
 - Speakers: Michal Valko
 
-### TBA
-
-- Date: 1 December 2026
-- Time: 15:00–15:25
-- Room: Acacia 5
-- Conference: GenerationAI
-- Track: AI for Science & Health
-- Type: Talk
-- Speakers: Anna Hlédiková
-
 ### The Context Supply Chain: Engineering Reliable Context for AI Agents
 
 - Date: 1 December 2026
@@ -1594,6 +1566,28 @@ The focus is not another infrastructure layer. The focus is which governance cap
 - Track: Context Engineering & MCP Security
 - Type: Talk
 - Speakers: Daniel Jarjoura
+
+### Trust issues: LLMs, solvers and humans in regulated surgery scheduling
+
+- Date: 1 December 2026
+- Time: 15:00–15:25
+- Room: Acacia 5
+- Conference: GenerationAI
+- Track: AI for Science & Health
+- Type: Talk
+- Speakers: Anna Hlédiková
+
+### AI and sectorial commons: mapping stakeholders and issues
+
+- Date: 1 December 2026
+- Time: 15:00–15:55
+- Room: Acacia 6
+- Conference: CommonsAI
+- Track: AI and sectorial commons: mapping stakeholders and issues
+- Type: Panel discussion
+- Speakers: Florian Caringi, Benjamin Jean, Yael Azoulay, Simon Chignard
+
+<p>AI does not land on a blank page: whether in industry, research or the public sector, it reshapes infrastructures, practices and dependencies that each sector has built over time. Which commons does each sector need to build or protect, who is able to carry them, and how can they be governed collectively? From the essential commons of AI (from models to ontologies) to the AI-augmented digital workplace and a research-led mission on open source AI, this round table maps stakeholders and issues. Our hypothesis is that we need to articulate global and sectorial commons, in order keep AI from reproducing yesterday's lock-ins.</p>
 
 ### Federated API Intelligence in Action: A Hands-On Demo with Treblle
 
@@ -1694,15 +1688,6 @@ Through short demos and a real-world case study, a WordPress-to-Drupal migration
 - Conference: Disrupt AI
 - Type: Talk
 
-### Euro Commons Program
-
-- Date: 1 December 2026
-- Time: 15:20–15:40
-- Room: Acacia 6
-- Conference: CommonsAI
-- Track: AI and sectorial commons: mapping stakeholders and issues
-- Type: Talk
-
 ### Secure Low-Latency Video & C2
 
 - Date: 1 December 2026
@@ -1791,16 +1776,6 @@ For architects and decision-makers, this approach offers a consistent, reviewabl
 - Type: Talk
 - Speakers: Samir Akarioh
 
-### TBA
-
-- Date: 1 December 2026
-- Time: 15:30–15:55
-- Room: Amphitheater
-- Conference: GenerationAI
-- Track: AI to the Frontier
-- Type: Talk
-- Speakers: Steeve Morin
-
 ### Vibe-coding in the enterprise: what your platform has to enforce
 
 - Date: 1 December 2026
@@ -1813,15 +1788,15 @@ For architects and decision-makers, this approach offers a consistent, reviewabl
 
 <p>AI agents can now build internal tools, workflows and apps in minutes, and business teams are using them whether IT approves or not. Generating the code is no longer the hard part. The hard part is what comes next: what the app is allowed to access, who reviews it, how it reaches production, and who owns it a year later. This talk covers the principles we've seen hold up across enterprise deployments: keep everything as code, isolate experiments in forks, apply least privilege to authors, agents and running apps, sort review by blast radius, and treat ownership as a first-class concern. We end with what this looks like when the platform enforces it by default.</p>
 
-### Mise en dialogue / animation
+### zml/llmd: ultra fast inference on local and server
 
 - Date: 1 December 2026
-- Time: 15:40–15:55
-- Room: Acacia 6
-- Conference: CommonsAI
-- Track: AI and sectorial commons: mapping stakeholders and issues
+- Time: 15:30–15:55
+- Room: Amphitheater
+- Conference: GenerationAI
+- Track: AI to the Frontier
 - Type: Talk
-- Speakers: Benjamin Jean
+- Speakers: Steeve Morin
 
 ### Parliament OS
 
@@ -1831,6 +1806,26 @@ For architects and decision-makers, this approach offers a consistent, reviewabl
 - Conference: Paired Summit
 - Type: Talk
 - Speakers: Timothée Penet
+
+### "Demain l'IA aux commandes"
+
+- Date: 1 December 2026
+- Time: 16:00–16:10
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Book signing
+- Speakers: Lê Nguyên Hoang
+
+### "Guérillia. Mener la bataille culturelle de l'intelligence artificielle"
+
+- Date: 1 December 2026
+- Time: 16:00–16:10
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Book signing
+- Speakers: Christophe Payet
 
 ### Coffee Break / Networking / Expo
 
@@ -1848,6 +1843,27 @@ For architects and decision-makers, this approach offers a consistent, reviewabl
 - Type: Talk
 
 <p>What worked, what didn't… how to improve this event?</p>
+
+### APIOps Open Discussion: The Toughest API Questions We Still Face
+
+- Date: 1 December 2026
+- Time: 16:30–16:55
+- Room: Davidia 1/2
+- Conference: APIOps Conference Paris 2026
+- Type: Panel discussion
+- Speakers: Claire Barrett, Daniel Kocot, Kin Lane, Marjukka Niinioja, Miriam Greis, Miguel Quintero, Aiswarya Balasubramanian
+
+<p>Bring the hardest unresolved question from the station clinics back into the room.</p>
+<p>Not a panel
+Practitioners and participants rotate into the conversation. No panel.</p>
+<p>What happens
+Rotate into the discussion
+Challenge the assumptions that survived the clinics
+Debate the question the room decides deserves the final conversation
+Outcome
+New perspectives
+Assumptions challenged
+Open questions for the community</p>
 
 ### Data science in the age of AI
 
@@ -1880,27 +1896,6 @@ For architects and decision-makers, this approach offers a consistent, reviewabl
 <p>This talk works through each question using the JSON Schema support behind hover, completion, go-to-definition and diagnostics in KSON, an open-source configuration language.</p>
 <p>Some examples: an <code>if</code> that depends on a field you haven't typed yet. A single typo in a <code>oneOf</code> that gives you an error for every branch, even though <code>const</code> and <code>enum</code> could tell the editor which branch you meant. A property with three descriptions, and no rule for which one hover shows.</p>
 <p>Each section ends with a rule schema authors can apply today.</p>
-
-### Open Discussion: The Toughest API Questions We Still Face
-
-- Date: 1 December 2026
-- Time: 16:30–16:55
-- Room: Davidia 1/2
-- Conference: APIOps Conference Paris 2026
-- Type: Panel discussion
-- Speakers: Claire Barrett, Daniel Kocot, Kin Lane, Marjukka Niinioja, Miriam Greis, Miguel Quintero, Aiswarya Balasubramanian
-
-<p>Bring the hardest unresolved question from the station clinics back into the room.</p>
-<p>Not a panel
-Practitioners and participants rotate into the conversation. No panel.</p>
-<p>What happens
-Rotate into the discussion
-Challenge the assumptions that survived the clinics
-Debate the question the room decides deserves the final conversation
-Outcome
-New perspectives
-Assumptions challenged
-Open questions for the community</p>
 
 ### Open Source knowledge management in the age of AI agents
 
@@ -1970,7 +1965,7 @@ Le projet Tournesol est né de trois constats fondamentaux :</p>
 - Conference: GenerationAI
 - Track: Fine-Tuning & Web Data
 - Type: Talk
-- Speakers: Mohamad Alhajar
+- Speakers: Mohamad Alhajar, Nathan Blatz
 
 ### Training Kolibri: What We Learned Building an Open Model from Scratch
 
@@ -1984,7 +1979,7 @@ Le projet Tournesol est né de trois constats fondamentaux :</p>
 
 <p>In January 2026, Aleph Alpha’s research team started building a new training pipeline. Nine months later we released Kolibri, a mixture-of-experts model with 78B parameters, 3.5B of them active per token, pre-trained from scratch and published under Apache 2.0 with a 189-page technical report. We had a fraction of the compute the strongest labs have, so how fast we could iterate decided the result. This talk walks through the decisions that shaped the model and what we learned. It covers what didn’t work as well.</p>
 
-### Your Business Runs on Documents AI Isn’t Allowed to Read. Unlock Them in 3 Steps.
+### Why AI Projects Get Blocked on Real Data, and How to Ship Them Safely
 
 - Date: 1 December 2026
 - Time: 16:30–16:55
@@ -1993,7 +1988,7 @@ Le projet Tournesol est né de trois constats fondamentaux :</p>
 - Type: Talk
 - Speakers: Victor Carraz, Kamil Kostrzewski
 
-<p>AI writes code faster than teams review it, leaking API keys and customer data. Discover where data leaks in vibe coding and get a practical checklist to cut the risk - no bans or scaremongering.</p>
+<p>AI builds your prototype in days. Then it needs real customer data, and security says no. We explain where vibe coding leaks data and give you a checklist to reach production safely.</p>
 
 ### Impact social de l'IA dans les entreprises & IA agentique qui transforme la manière dont on travaille
 
@@ -2042,7 +2037,7 @@ Le projet Tournesol est né de trois constats fondamentaux :</p>
 
 - Date: 1 December 2026
 - Time: 16:30–18:00
-- Room: Acacia 3/4
+- Room: Dragonnier 3
 - Conference: Women in AI Forum
 - Type: Talk
 
@@ -2066,19 +2061,20 @@ Le projet Tournesol est né de trois constats fondamentaux :</p>
 
 <p>Back to the tables and the arena, same as the morning: rigs live, open discussions with speakers and attendees.</p>
 
-### Guerillia: how can we take back power over artificial intelligence?
+### A safe model does not make a safe product.
 
 - Date: 1 December 2026
 - Time: 17:00–17:25
-- Room: Acacia 1/2
+- Room: Amphitheater
 - Conference: GenerationAI
-- Track: AI, Democracy & Society
-- Type: Talk
-- Speakers: Christophe Payet
+- Track: Sovereign & Human-Centric AI
+- Type: Panel discussion
+- Speakers: Stéphie Herlin, Etienne Grass, Margaux Pelen
 
-<p>Artificial intelligence is everywhere. Are we doomed to depend on Big Tech? Are there other ways to make these tools our own? Led by Christophe Payet, journalist and essayist, co-creator of PhantasIA on Arte and author of GuerillIA. Mener la bataille culturelle de l’intelligence artificielle (Éditions du Seuil), this talk goes beyond critique to ask what truly reclaiming AI could mean. How can we adopt other tools, uses and imaginaries? Against the myth of “superintelligence,” artists, activists and hackers are already diverting these technologies and inventing other ways to conceive and use them. Caught between blissful technosolutionism and a growing, wholesale rejection, this is a critical yet enthusiastic invitation to make AI a genuine tool for emancipation.</p>
+<p>Lessons from child safety for every team choosing a model.</p>
+<p>Abstract: Most teams pick a model from a leaderboard. Then they ship a product and discover it behaves differently with real users. This session asks one question: how do we know a model does what we want? Étienne Grass is Global Chief AI Officer at Capgemini Invent and co-led France's national report on AI at school. He explains the lived reality of AI in classrooms, but also how large companies choose their models and where public benchmarks stop being enough. Stéphie Herlin co-founded KORA, the independent benchmark that tests how AI models behave with children. She shows how a benchmark gets built and what 41 models reveal. Child safety is our worked example; we’ll expand on what it means for anyone choosing a model and deploying AI. Moderated by Margaux Pelen, co-chair of GenerationAI and founder of episcope (specialised in the cognitive impacts of AI).</p>
 
-### Key Takeaways & Next Steps
+### APIOps - Key Takeaways & Next Steps
 
 - Date: 1 December 2026
 - Time: 17:00–17:25
@@ -2097,15 +2093,17 @@ Shared synthesis
 Personal next action
 Community learning that can continue after Paris</p>
 
-### Panel: l'IA au service de l’humain
+### Guerillia: how can we take back power over artificial intelligence?
 
 - Date: 1 December 2026
 - Time: 17:00–17:25
-- Room: Amphitheater
+- Room: Acacia 1/2
 - Conference: GenerationAI
-- Track: Sovereign & Human-Centric AI
-- Type: Panel discussion
-- Speakers: Stéphie Herlin, Etienne Grass, Ludovic Peran
+- Track: AI, Democracy & Society
+- Type: Talk
+- Speakers: Christophe Payet
+
+<p>Artificial intelligence is everywhere. Are we doomed to depend on Big Tech? Are there other ways to make these tools our own? Led by Christophe Payet, journalist and essayist, co-creator of PhantasIA on Arte and author of GuerillIA. Mener la bataille culturelle de l’intelligence artificielle (Éditions du Seuil), this talk goes beyond critique to ask what truly reclaiming AI could mean. How can we adopt other tools, uses and imaginaries? Against the myth of “superintelligence,” artists, activists and hackers are already diverting these technologies and inventing other ways to conceive and use them. Caught between blissful technosolutionism and a growing, wholesale rejection, this is a critical yet enthusiastic invitation to make AI a genuine tool for emancipation.</p>
 
 ### Solving location for robots
 
@@ -2383,7 +2381,7 @@ The result is a practical vision for AI-native computing grounded in decades of 
 - Room: Dragonnier 3
 - Conference: Build It Summit Paris 2026
 - Type: Panel discussion
-- Speakers: Sam Baker, Fabrizio Del Maffeo, David Djaiz, Yann Lechelle, Aymeric Hoang, Cristina Caffarra, Stefan Zosel, Alexia Boulot
+- Speakers: Sam Baker, Fabrizio Del Maffeo, David Djaiz, Yann Lechelle, Aymeril Hoang, Cristina Caffarra, Stefan Zosel, Alexia Boulot
 
 <p>With EuroCommons and a Digital Resilience Initiative. How to activate demand and how to motivate supply to invest in building.</p>
 
@@ -2492,6 +2490,16 @@ The result is a practical vision for AI-native computing grounded in decades of 
 
 <p>Tech and AI companies are publishing carbon numbers, but a published number isn’t a credible one. The European Commission found 53% of green claims were vague, misleading, or unfounded. With ECGT applying since September 2026 and CSRD, UK SRS and SB 253 expecting assured data, self-reported emissions are a growing liability. This talk explains how independent verification under ISO 14064-3 works, common data gaps, and how to make emissions data audit-ready and reusable across disclosures. It also asks where and how AI can ease verification and where human independence must remain.</p>
 
+### "Invaluable: Define Value. Align Execution. Deliver Outcomes"
+
+- Date: 2 December 2026
+- Time: 11:00–11:10
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Book signing
+- Speakers: Asanka Abeysinghe
+
 ### Coffee Break / Networking / Expo
 
 - Date: 2 December 2026
@@ -2574,16 +2582,6 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 - Type: Talk
 - Speakers: David Stutt
 
-### From AI Models to AI Systems
-
-- Date: 2 December 2026
-- Time: 11:20–11:45
-- Room: Acacia 3
-- Conference: GenerationAI
-- Track: Open Models & AI Systems
-- Type: Talk
-- Speakers: Gilles Closset
-
 ### How Back Market scaled from 0 to 320 engineers on Coding Agents
 
 - Date: 2 December 2026
@@ -2629,6 +2627,18 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 
 <p>Artificial intelligence is rapidly transforming the cybersecurity landscape for both attackers and defenders. This presentation explores new AI-enabled attack techniques, their impact on organizations, and the challenges they pose for security teams. Through concrete examples and lessons learned, we will also examine how to adapt offensive security approaches and strengthen organizations’ ability to detect and anticipate these emerging threats.</p>
 
+### Open weights are not open source: what ships with Luciole besides the weights
+
+- Date: 2 December 2026
+- Time: 11:20–11:45
+- Room: Acacia 3
+- Conference: GenerationAI
+- Track: Open Models & AI Systems
+- Type: Talk
+- Speakers: Jean-Pierre Lorre
+
+<p>Most models called open give you weights you can run, and little to tell you what they were trained on or how. With Luciole we also released the training dataset, intermediate checkpoints and the training and data-processing code. I'll show what that lets an engineer do that weights alone don't (inspect the data, restart from a checkpoint, rerun the pipeline), and where the OSI's definition and the AI Act draw the line between the two.</p>
+
 ### Opening keynote
 
 - Date: 2 December 2026
@@ -2648,6 +2658,18 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 - Speakers: Boris Dolley
 
 <p>Every year, European public procurement totals over €2,500 billion in spending, with approximately €120 billion dedicated to the digital needs of European public entities. Historically, we've adopted a commodity software approach, renting these services primarily from American vendors — to whom European organizations now transfer €330 billion annually, 80% of all professional cloud and software spending. A recent Asterès study commissioned by CIGREF quantifies the cost of this dependency: €140 billion per year in excess costs by 2030, with €93 billion leaving the European economy entirely, destroying an estimated 1.4 million jobs. RTE's OSPO presentation demonstrates the power of a coordinated public procurement strategy across an industrial vertical to change this dynamic. We're now actively investing in the digital assets of the energy transition through Open Source. Digital service companies, foundations, private procurement, startups, and SMEs all have opportunities to capture value worth tens, then hundreds, of billions of euros — if we mobilize together across all industrial verticals through Open Source.</p>
+
+### SYNTH: scaling synthetic data pipelines for European industry
+
+- Date: 2 December 2026
+- Time: 11:20–11:45
+- Room: Acacia 4
+- Conference: OpenLLM Europe
+- Type: Talk
+- Speakers: Pierre Carl Langlais
+
+<p>What holds back open European models and agents is less architecture than data. The knowledge industry needs sits in standards, technical documentation or domain specific ontologies across 24 languages, all mostly absent from web text. SYNTH treats synthetic data as a pipeline rather than a dataset, emulating documents and processes that could never be public through a combination of artifacts (selected seeds, synthetic personas, semantic data) and specialized generators.
+Originally designed for memorization with the initial release of Baguettotron (NeurIPS 2026), this approach is now expanding to multimodal and agentic environments.</p>
 
 ### Scaleway keynote with damien lucas
 
@@ -2679,15 +2701,6 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 - Speakers: James Martin
 
 <p>We know the theory. Smaller AI models are not only less impactful; you can also host them wherever you want, and keep them and their data for as long as you want. So they're great for sustainability and sovereignty; not to mention hundreds of times cheaper, or even free if run locally. But how many companies really care about making their AI usage more frugal and sovereign? More than you think! BetterTech's James Martin shares real-life insights gained since launching his &quot;Frugal AI&quot; training course, with GreenIT.fr, in September 2025.</p>
-
-### TBA
-
-- Date: 2 December 2026
-- Time: 11:20–11:45
-- Room: Acacia 4
-- Conference: OpenLLM Europe
-- Type: Talk
-- Speakers: Pierre Carl Langlais
 
 ### TBA
 
@@ -3250,15 +3263,6 @@ From events to data products. Because every event has a well-defined contract, t
 
 <p>What changed in the org chart, the hiring bar, and the weekly rituals.</p>
 
-### AI Potluck Demo by Current AI
-
-- Date: 2 December 2026
-- Time: 12:45–12:50
-- Room: Acacia 4
-- Conference: OpenLLM Europe
-- Type: Talk
-- Speakers: Tidhar Wald
-
 ### Lunch Break / Networking / Expo
 
 - Date: 2 December 2026
@@ -3298,6 +3302,23 @@ From events to data products. Because every event has a well-defined contract, t
 <p>As enterprises transition from reactive chatbots to proactive ReAct-based agents, a critical bottleneck has emerged: the Reliability Gap. Current benchmarks show that while top-tier models excel at single-turn reasoning, their success rate plummets by up to 75% in long-horizon, multi-step workflows. We can no longer rely on static test suites or manual &quot;&quot;vibe checks&quot;&quot; to evaluate agents that operate in dynamic, ever-changing environments.This talk introduces a novel framework for the automated generation of synthetic, state-aware evaluation datasets. Moving beyond simple Q&amp;A, our system utilizes a multi-agent architecture to synthesize complex dual-control scenarios, inspired by the rigor of tau bench (<a href="https://arxiv.org/abs/2506.07982">https://arxiv.org/abs/2506.07982</a>) where both the user and the agent possess tools to modify a shared world state.</p>
 <p>To deploy agents in mission-critical sectors like Telecom, Finance, or Healthcare, we need a &quot;&quot;Generic Evaluation Engine&quot;&quot; that can: -Map custom tool definitions into verifiable state-transition trees. -Generate adversarial &quot;&quot;User Personas&quot;&quot; that stress-test policy adherence and edge-case recovery. -Implement metrics to measure consistency over stochastic drift.We will demonstrate how this &quot;&quot;Mirror World&quot;&quot; approach allows teams to identify cascading failures before they hit production, turning the &quot;&quot;messy reality&quot;&quot; of agent evaluation into a structured, engineering discipline.</p>
 
+### AIOps: (near) Zero-Touch Production Rollout Fixes
+
+- Date: 2 December 2026
+- Time: 14:00–14:25
+- Room: Amphitheater
+- Conference: Cloud Native AI Summit
+- Type: Talk
+- Speakers: Kevin Dubois, Carlos Sanchez
+
+<p>Despite our best efforts in testing software, software rollouts can still go wrong, and the process to roll back and find a fix can be painful and complex. Tools like Argo Rollouts provide a robust foundation to ease the pain, but with AI we can revolutionize the developer experience around it. This session shows how you can elevate your release process by:</p>
+<ul>
+<li>Analyzing rollout failures using AI agents that connect to your cluster to gather logs and metrics.</li>
+<li>Employing intelligent, cloud based coding agents that can make code corrections based on the failure analysis and create automated PRs and timely notifications.</li>
+<li>Embracing Human-in-the-Loop oversight by allowing developers to review and course correct if needed.</li>
+</ul>
+<p>This strategic combination of Cloud Native tools leads to significantly reduced Mean Time To Recovery (MTTR) and a more resilient, productive developer experience. Join us to discover the future of seamless software delivery!</p>
+
 ### Boomi Panel: State of the API Economy 2026
 
 - Date: 2 December 2026
@@ -3309,6 +3330,17 @@ From events to data products. Because every event has a well-defined contract, t
 - Speakers: Markus Müller, Mark Boyd
 
 <p>Join FOST Analyst Mark Boyd and Markus Müller, Global Field CTO at Boomi, as they discuss the results of the API Economy in the Age of AI: State of the Market Report (2026 Edition). They will cover key trends, forward-looking predictions, and practical insights on how API practitioners can prepare to build their customer base and adapt their infrastructure for 2027.</p>
+
+### Building Public Interest AI as a Global Movement
+
+- Date: 2 December 2026
+- Time: 14:00–14:25
+- Room: Acacia 4
+- Conference: OpenLLM Europe
+- Type: Talk
+- Speakers: Tidhar Wald
+
+<p>A global, collective, collaborative vision for AI, not one controlled by any single company or one country.</p>
 
 ### From European Cloud to a digitally Resilient Europe
 
@@ -3353,19 +3385,6 @@ From events to data products. Because every event has a well-defined contract, t
 - Type: Talk
 - Speakers: Boris Gamazaychikov
 
-### Is Your Platform Ready for AI? The Case for Platform Engineering 2.0
-
-- Date: 2 December 2026
-- Time: 14:00–14:25
-- Room: Amphitheater
-- Conference: Cloud Native AI Summit
-- Type: Talk
-- Speakers: Nicolas Oueriemi
-
-<p>Platform Engineering 1.0 reduced developer cognitive load — but rigid architectures, a developer-only focus, and reactive security and FinOps practices are now limiting its potential. A strategic evolution is overdue.</p>
-<p>This session introduces Platform Engineering 2.0: an AI-native, autonomous, and business-aligned framework built on five core pillars — Multi-Persona Experience, Embedded FinOps, Security Shift Down, Composable Architecture, and an AI-Native Platform. Learn how each pillar addresses today's demands and future-proofs your organization.</p>
-<p>You'll leave with actionable recommendations for executives and platform engineers alike — including how to build a PE 2.0 business case that reframes the platform as strategic infrastructure, tied directly to developer velocity, cloud cost reduction, and AI readiness.</p>
-
 ### Securing and Industrializing AI Adoption at Scale
 
 - Date: 2 December 2026
@@ -3384,15 +3403,6 @@ From events to data products. Because every event has a well-defined contract, t
 <p>Operational Control: Quotas, rate limiting, and traceability to manage costs and automated decisions</p>
 <p>Lessons Learned &amp; Vision: Key success factors observed with our clients for deploying AI with total security</p>
 <p>Target Audience: CTOs, Architects, Product Owners, and Technical Leaders looking to transform the excitement around AI into a stable, governed production platform.</p>
-
-### TBA
-
-- Date: 2 December 2026
-- Time: 14:00–14:25
-- Room: Acacia 4
-- Conference: OpenLLM Europe
-- Type: Talk
-- Speakers: Claire Foulquier-Gazagnes
 
 ### The Business of AI: Scaling Agents, Tokenomics, and Trust
 
@@ -3413,7 +3423,7 @@ From events to data products. Because every event has a well-defined contract, t
 - Room: Dattier 2
 - Conference: Digital Resilience Europe
 - Type: Talk
-- Speakers: Wieland Lindenthal
+- Speakers: Gina Plat
 
 <p>Atlassian announced the end of life for their self-hosted Jira and Confluence products. Their Cloud offering is not a viable option for many large and small organisations that need to keep control over their data and software.</p>
 <p>OpenProject and XWiki are providing a migration path towards a sovereign and fully Open Source solution.</p>
@@ -3592,23 +3602,6 @@ Karima Rafes dressera le constat du Web actuel, puis proposera d'imaginer un aut
 <p>AI agents are moving from experimentation to production, but their costs are becoming increasingly unpredictable. Token consumption, model reasoning, agent loops, tool calls and autonomous workflows can make traditional cloud-cost controls ineffective.</p>
 <p>This talk presents a practical FinOps framework for AI agents: how to measure cost per agent/task, set budgets and guardrails, choose models intelligently, detect runaway workloads, and connect AI spend to business value. Attendees will leave with concrete techniques for controlling AI costs that saves them for bad surpirses.</p>
 
-### AIOps: (near) Zero-Touch Production Rollout Fixes
-
-- Date: 2 December 2026
-- Time: 14:30–14:55
-- Room: Amphitheater
-- Conference: Cloud Native AI Summit
-- Type: Talk
-- Speakers: Kevin Dubois, Carlos Sanchez
-
-<p>Despite our best efforts in testing software, software rollouts can still go wrong, and the process to roll back and find a fix can be painful and complex. Tools like Argo Rollouts provide a robust foundation to ease the pain, but with AI we can revolutionize the developer experience around it. This session shows how you can elevate your release process by:</p>
-<ul>
-<li>Analyzing rollout failures using AI agents that connect to your cluster to gather logs and metrics.</li>
-<li>Employing intelligent, cloud based coding agents that can make code corrections based on the failure analysis and create automated PRs and timely notifications.</li>
-<li>Embracing Human-in-the-Loop oversight by allowing developers to review and course correct if needed.</li>
-</ul>
-<p>This strategic combination of Cloud Native tools leads to significantly reduced Mean Time To Recovery (MTTR) and a more resilient, productive developer experience. Join us to discover the future of seamless software delivery!</p>
-
 ### Beyond Faster Coding: Building the AI Software Factory
 
 - Date: 2 December 2026
@@ -3647,6 +3640,20 @@ This talk presents Project Delphi, an authoritative JSON Schema repository, and 
 The core idea is simple: JSON Schema should remain the structural contract for data, while the vocabulary adds the semantic layer needed by agents, tools, and generated applications. This can describe document types, field roles, sensitivity classifications, PII/internal-only markers, lineage, retention, masking requirements, and AI usage permissions, as well as non-functional requirements.
 We will explore how this changes the application development model. Instead of an agent merely generating code against loosely described APIs, it can consult authoritative schemas and use semantic annotations to make policy-aware decisions: which fields may be shown, logged, embedded, summarized, joined, exported, or passed to a tool. Applications generated or modified by agents can then project data safely and consistently according to schema-level policy, rather than relying on scattered hand-coded checks.
 The session will cover a concrete technical model for schema-backed guardrails: registry-managed schemas, semantic annotations, field-level policy enforcement, safe data projection, tool-call contracts, compatibility checks, and runtime validation. We will close with open design questions and an invitation for the JSON Schema community to collaborate on DSV as a standards-oriented vocabulary rather than a vendor-specific extension.</p>
+
+### Observability’s Sixth Sense: Detecting Anomalies in Metrics
+
+- Date: 2 December 2026
+- Time: 14:30–14:55
+- Room: Amphitheater
+- Conference: Cloud Native AI Summit
+- Type: Talk
+- Speakers: Diana Todea
+
+<p>Modern systems produce more metrics than any single person can reason about. As systems grow and change, defining fixed thresholds becomes harder and unexpected behavior often appears without clearly crossing an alert boundary.
+In this talk, we look at anomaly detection as a complementary way of working with metrics. Instead of relying on predefined limits, anomaly detection focuses on identifying behavior that deviates from what is normally observed over time.
+Using a short, live walkthrough with real metric data, the talk shows how anomalies can surface gradual changes, unusual patterns and subtle shifts that are easy to miss in dashboards. The focus is on how developers can interpret these signals, where anomaly detection is useful and where it is not.
+The session is exploratory and practical, aimed at developers who work with metrics and want additional ways to understand system behavior without introducing complex models or heavy tooling.</p>
 
 ### Resilience as Code: Treat Recovery With the Same Rigor as Your Infrastructure
 
@@ -3999,6 +4006,8 @@ occurred via supply chain weaknesses, including NPM, MCPs, or Docker images.</p>
 - Type: Panel discussion
 - Speakers: Lina Taguengayte, Dau Phi Nguyen, Guillaume Cayatte, Didier Cadars, Guillaume Thomas, Jérôme Bouteiller
 
+<p>What if proving who you are online took zero effort – and fraudsters still couldn't get through? Join us at API Days Paris for &quot;Frictionless &amp; Secure: The Power of Mobile Network APIs&quot;, where Bouygues Telecom, Free (iliad Group), Orange France and SFR – France's four major operators – share one stage and one voice, alongside Plusmo Protect and Younited and expertly moderated by Jerome Bouteiller. Hear real-life stories of how network signals like SIM Swap, Tenure, KYC Match and Number Verification are stopping fraud and removing everyday friction for genuine customers. Expect a lively debate, candid lessons on successes and challenges, and a first look at what's coming next. Don't miss it – this is where the future of secure, seamless digital journeys is being built.</p>
+
 ### Meet & Match
 
 - Date: 2 December 2026
@@ -4174,6 +4183,19 @@ The message is simple: the promise of a Bounded Context is made by people — in
 
 <p>Cloud sustainability data often lives apart from the systems engineers use every day. This session demonstrates a GreenOps pipeline that transforms Azure billing exports with SPRUCE, exposes enriched cost and sustainability data as Prometheus-compatible metrics in VictoriaMetrics, and visualizes them in Grafana. Whether in Europe or elsewhere, building sustainable and resilient infrastructure starts with giving engineers the tools to measure environmental impact and make informed decisions using open-source technologies.</p>
 
+### Is Your Platform Ready for AI? The Case for Platform Engineering 2.0
+
+- Date: 2 December 2026
+- Time: 15:30–15:55
+- Room: Amphitheater
+- Conference: Cloud Native AI Summit
+- Type: Talk
+- Speakers: Nicolas Oueriemi
+
+<p>Platform Engineering 1.0 reduced developer cognitive load — but rigid architectures, a developer-only focus, and reactive security and FinOps practices are now limiting its potential. A strategic evolution is overdue.</p>
+<p>This session introduces Platform Engineering 2.0: an AI-native, autonomous, and business-aligned framework built on five core pillars — Multi-Persona Experience, Embedded FinOps, Security Shift Down, Composable Architecture, and an AI-Native Platform. Learn how each pillar addresses today's demands and future-proofs your organization.</p>
+<p>You'll leave with actionable recommendations for executives and platform engineers alike — including how to build a PE 2.0 business case that reframes the platform as strategic infrastructure, tied directly to developer velocity, cloud cost reduction, and AI readiness.</p>
+
 ### Model Extraction: Why You Should Care and How to Protect Yourself?
 
 - Date: 2 December 2026
@@ -4196,20 +4218,6 @@ The message is simple: the promise of a Bounded Context is made by people — in
 
 <p>AI agents accelerate API risks across sensitive data and tools. Learn to uncover shadow interfaces, test APIs before launch, and detect runtime threats as AI shifts from answering to taking action.</p>
 
-### Observability’s Sixth Sense: Detecting Anomalies in Metrics
-
-- Date: 2 December 2026
-- Time: 15:30–15:55
-- Room: Amphitheater
-- Conference: Cloud Native AI Summit
-- Type: Talk
-- Speakers: Diana Todea
-
-<p>Modern systems produce more metrics than any single person can reason about. As systems grow and change, defining fixed thresholds becomes harder and unexpected behavior often appears without clearly crossing an alert boundary.
-In this talk, we look at anomaly detection as a complementary way of working with metrics. Instead of relying on predefined limits, anomaly detection focuses on identifying behavior that deviates from what is normally observed over time.
-Using a short, live walkthrough with real metric data, the talk shows how anomalies can surface gradual changes, unusual patterns and subtle shifts that are easy to miss in dashboards. The focus is on how developers can interpret these signals, where anomaly detection is useful and where it is not.
-The session is exploratory and practical, aimed at developers who work with metrics and want additional ways to understand system behavior without introducing complex models or heavy tooling.</p>
-
 ### Panel : Breaking Chips and supercomputer monopoly
 
 - Date: 2 December 2026
@@ -4217,7 +4225,7 @@ The session is exploratory and practical, aimed at developers who work with metr
 - Room: Dragonnier 3
 - Conference: Digital Resilience Europe
 - Type: Panel discussion
-- Speakers: Steeve Morin, Stéphane Requena, Vincent Casillas, Hector Gonzales
+- Speakers: Steeve Morin, Vincent Casillas, Hector Gonzalez
 
 ### Swap the model, keep the agent: open source AI for public services
 
@@ -4301,6 +4309,26 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Conference: GreenIO
 - Type: Talk
 
+### "Entreprises au bord de l'amnésie : Stratégie pour lutter contre l'érosion des savoirs à l'ère de l'IA et des ruptures"
+
+- Date: 2 December 2026
+- Time: 16:00–16:10
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Book signing
+- Speakers: Rachel Nullans
+
+### "Péril et riposte démocratiques à l'ère de l'intelligence artificielle"
+
+- Date: 2 December 2026
+- Time: 16:00–16:10
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Talk
+- Speakers: Benoit Bergeret
+
 ### Coffee Break / Networking / Expo
 
 - Date: 2 December 2026
@@ -4361,7 +4389,7 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Type: Talk
 - Speakers: Laurent David, Aurore Tual, Christophe Hirotani, Tala Awada
 
-<p>As digital usage booming across sector, how do we create high-value digital services while minimizing environmental impact? ISO/IEC 20125-1:2026, the first international eco-design standard for digital services (Feb 27, 2026), provides a clear lifecycle sustainability framework. In this conference you’ll discover: origins and implications of the standard; case studies from Worldline, Crédit Agricole, Thales, VINCI Energie; how to embed eco-design in your product; future standards. For developers, PMs, service managers, CIOs. Build more value, not just more.</p>
+<p>As digital usage booming across sector, how do we create high-value digital services while minimizing environmental impact? ISO/IEC 20125-1:2026, the first international eco-design standard for digital services (Feb 27, 2026), provides a clear lifecycle sustainability framework. In this conference you’ll discover: origins and implications of the standard; case studies from Worldline, Crédit Agricole, Thales, VINCI Energies; how to embed eco-design in your product; future standards. For developers, PMs, service managers, CIOs. Build more value, not just more.</p>
 
 ### From Green IT to Green IS: Lessons from a Central Bank
 
@@ -4383,7 +4411,7 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Type: Talk
 - Speakers: Pascal Senn
 
-### Green Software roadmap including sweet spot heatmap
+### Green Software Landscape
 
 - Date: 2 December 2026
 - Time: 16:30–16:55
@@ -4392,8 +4420,8 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Type: Workshop
 - Speakers: David Kopp
 
-<p>A workshop that brings together all relevant stakeholders of a company in order to define where to start a Green Software journey: What measures are most relevant in this company? Who is needed to make them happen?</p>
-<p>The result is a matrix with 4 quadrants: easy/difficult, low/high impact. Starting points are the easy ones with high impact.</p>
+<p>The green software tool ecosystem is growing fast, and it’s hard to know which tool fits which system. That’s why the &quot;Bundesverband Green Software&quot; (a German association) decided to create an open tool landscape: landscape.bundesverband-green-software.de</p>
+<p>As someone involved in creating and maintaining it, I’ll give an overview, show how to find the right tool for your needs (which metrics, which lifecycle phase, how accurate?), and make room to share your own tool experiences. We’ll also preview plans to extend the landscape beyond software, e.g. data centers and AI providers.</p>
 
 ### How we built a sovereign AI cloud in EU from scratch using open source
 
@@ -4676,18 +4704,6 @@ Je vous donnerai ici des astuces pour capter l'attention et avoir un effet pére
 <p>This session explores the role of AsyncAPI within agentic workflows. We will begin by addressing a specific limitation: the request/response model of the Model Context Protocol (MCP) forces an agent to rely on polling, whereas event-driven architectures are asynchronous by nature. We will examine ongoing developments within the MCP specification—such as subscriptions and notifications—and explore how an AsyncAPI contract can support them. A live demo with the open source reShapr project and Kafka shows it working. We’ll also cover the open questions: delivery semantics, filtering, auditing, tracing and access control.</p>
 <p>You’ll leave with a practical lens on which events to expose to agents, and what your AsyncAPI contract needs to become an agent-ready on.</p>
 
-### De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo
-
-- Date: 2 December 2026
-- Time: 17:00–17:25
-- Room: Acacia 3
-- Conference: GenerationAI
-- Track: Understanding GenAI & Agents
-- Type: Talk
-- Speakers: Monsieur Moyen, Stéphane Tranquillin
-
-<p>En 2022, une image générée par IA nous prenait quatre jours de travail. Aujourd’hui, elle se génère en quatre secondes. Des GAN à Sora, Veo 3 et Seedance, ce talk retrace quatre ans d’IA générative en image et en vidéo, autour d’une seule question : à chaque étape, qu’est-ce qu’on contrôle vraiment ? Et que reste-t-il au créateur quand tout le reste est automatisé ?</p>
-
 ### Digital sovereignty : less plans, more products
 
 - Date: 2 December 2026
@@ -4722,6 +4738,20 @@ Je vous donnerai ici des astuces pour capter l'attention et avoir un effet pére
 <p>The result? A lighter, faster API and a reduced environmental impact.</p>
 <p>We'll show you the gains live (before/after): reduced network traffic, stabilized latency, and optimized caching.</p>
 <p>And to take it with you, a GitHub repository awaits you with everything you need to replicate the process.</p>
+
+### How AI Agents work?
+
+- Date: 2 December 2026
+- Time: 17:00–17:25
+- Room: Acacia 3
+- Conference: GenerationAI
+- Track: Understanding GenAI & Agents
+- Type: Talk
+- Speakers: Emmanuel Orozco
+
+<p>AI agents can write code, run tests, and automate workflows. But what’s actually happening under the hood? Surprisingly, it starts with a while loop.</p>
+<p>Through step-by-step examples, we’ll see how it chooses an action, executes it, reads the result, and decides what to do next.</p>
+<p>You’ll leave with a practical mental model of how agents work, and how to move from using an agent as a black box to understanding, and building, one yourself.</p>
 
 ### Pourquoi une convention citoyenne sur l'IA?
 
@@ -4893,6 +4923,18 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 
 <p>Everyone is racing to ship agentic AI, but almost nobody talks about what it actually takes to sell it, especially into regulated, risk-averse enterprises like banks. At DataWave, I've spent the last two years building and selling agentic AI systems into financial institutions, and most of the standard AI GTM playbook falls apart on contact with real buyers: procurement teams that don't trust automation, compliance officers who need to explain every decision an agent makes, and champions who need to defend the purchase internally long after the demo ends.This talk shares the practical, sometimes counterintuitive lessons from doing this in production: why we deliberately pushed complexity to the front end instead of hiding it behind a slick agent interface, why full-automation pitches kill deals faster than they close them, and how reframing the sale around augmentation rather than autonomy changed our win rate. Attendees will leave with concrete GTM tactics for positioning, pricing, and pitching agentic AI products to enterprise and regulated buyers, grounded in real deals rather than theory.</p>
 
+### De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo
+
+- Date: 2 December 2026
+- Time: 17:30–17:55
+- Room: Acacia 3
+- Conference: GenerationAI
+- Track: Understanding GenAI & Agents
+- Type: Talk
+- Speakers: Monsieur Moyen, Stéphane Tranquillin
+
+<p>En 2022, une image générée par IA nous prenait quatre jours de travail. Aujourd’hui, elle se génère en quatre secondes. Des GAN à Sora, Veo 3 et Seedance, ce talk retrace quatre ans d’IA générative en image et en vidéo, autour d’une seule question : à chaque étape, qu’est-ce qu’on contrôle vraiment ? Et que reste-t-il au créateur quand tout le reste est automatisé ?</p>
+
 ### Digital Sovereignty from policy ambition to executive imperative
 
 - Date: 2 December 2026
@@ -4930,20 +4972,6 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 - Speakers: Elizabeth Zaslavsky
 
 <p>From a fragmented permission system (7 permission types, 17 endpoints, up to 3 weeks lead time) to a ReBAC platform built on OpenFGA — a progressive rewrite, no big bang, onboarding around thirty products and teams. When tech strategy serves a product vision and real business stakes.</p>
-
-### How AI Agents work?
-
-- Date: 2 December 2026
-- Time: 17:30–17:55
-- Room: Acacia 3
-- Conference: GenerationAI
-- Track: Understanding GenAI & Agents
-- Type: Talk
-- Speakers: Emmanuel Orozco
-
-<p>AI agents can write code, run tests, and automate workflows. But what’s actually happening under the hood? Surprisingly, it starts with a while loop.</p>
-<p>Through step-by-step examples, we’ll see how it chooses an action, executes it, reads the result, and decides what to do next.</p>
-<p>You’ll leave with a practical mental model of how agents work, and how to move from using an agent as a black box to understanding, and building, one yourself.</p>
 
 ### In place of fountains, aqueducts. On public investment in open digital infrastructure.
 
@@ -5009,6 +5037,14 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 - Time: 08:45–09:15
 - Conference: Apidays, GreenIO, Build It Summit Paris 2026, Digital Resilience Europe, Europe API Conference, Cloud Native AI Summit, A La French Conf, ProxMox Conference, Karate Labs 2nd User Conference, API Standards Conference, SUPERstack
 - Type: Break
+
+### Accueil & Warm-up
+
+- Date: 3 December 2026
+- Time: 09:00–09:15
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Opening remarks
 
 ### Opening remarks · The Detour Tax
 
@@ -5152,16 +5188,6 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 <p>This talk tours the major ecosystems — Symfony, Laravel, Phoenix, Django, .NET, Go, Node.js, and Java — through three maturity lenses: AI/agentic support, background workers, and interactive UI. Spoiler: every ecosystem has a weak leg, and there is no perfect-score stack.</p>
 <p>Then we get to the real point: the deciding factor has shifted. Before coding agents, team expertise picked the winner — you went with what you knew. Now that agents write the code and reading fluency is trainable, the question is no longer &quot;how well can we write this?&quot; but &quot;how well can we run this?&quot; — hosting support, laptop-friendliness, and operating cost become the tiebreakers. And since switching stacks is cheaper than ever, your platform choices shouldn't be the thing that locks you in.</p>
 
-### TBA
-
-- Date: 3 December 2026
-- Time: 09:15–09:40
-- Room: Baobab 3
-- Conference: Apidays
-- Track: Fresh thinking from industry leaders
-- Type: Keynote
-- Speakers: Rory Blundell
-
 ### The future of mobile OS: open-source, privacy-safe and sovereign
 
 - Date: 3 December 2026
@@ -5189,6 +5215,22 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 <p>In this technical session, we explore llm-d: an open-source, Kubernetes-native, distributed inference framework.</p>
 <p>llm-d's workload-aware router schedules requests by factoring in KV-cache state, load and latency; moreover, llm-d supports advanced optimization techniques, such as offloading KV cache to the CPU, and disaggregating the prefill and decode inference phases to improve throughput.</p>
 <p>Join us to learn how to serve LLMs efficiently and reliably on your very own infrastructure!</p>
+
+### Tokens are not compute: Getting more from LLMs by using them less
+
+- Date: 3 December 2026
+- Time: 09:15–09:40
+- Room: Baobab 3
+- Conference: Apidays
+- Track: Fresh thinking from industry leaders
+- Type: Talk
+- Speakers: Jens Neuse
+
+<p>Most agents today use APIs the same way: every endpoint becomes a tool, every tool definition sits in the context window, and every call goes through the model, one at a time, with each result read back in. We've turned a language model into a CPU and tokens into our unit of compute. It's slow, expensive, and the agent picks the wrong operation more often than anyone admits. The problem isn't MCP, it's how we're looping over tool calls.</p>
+<p>Over the last few months, we've tested a different pattern against APIs like GitHub, Linear, Pylon and Circleback: a frontier model writes code against typed SDKs, and we run that code in a sandbox. The model never sees API credentials, and the context window stays clear of intermediate results. If a step needs to classify or summarize, the script calls a smaller model. It's just another API call.</p>
+<p>The most interesting part: we can now iterate on the script until the outcome is what we want, like any other program. Running it again costs cents, because the frontier model is out of the loop, and it finishes much faster.</p>
+<p>In this talk, we'll walk you through our experiments, including the ones that failed, and what they taught us about how agents actually call APIs.
+We're also open-sourcing our solution, so you'll walk away with a concrete example to try, a way to measure cost and efficiency for agentic tasks, design choices that make your REST, GraphQL and MCP APIs not just callable but agent-friendly, and a sense of where the model belongs in the loop and where it doesn't.</p>
 
 ### What Europe's Government APIs Look Like From the Outside-In
 
@@ -5238,6 +5280,15 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 <p>While OCI artifacts and projects like ModelPack provide a foundation for packaging AI models, moving those models from a developer laptop into production Kubernetes environments still requires stitching together metadata, trust, provenance, and deployment workflows.</p>
 <p>In this session, we’ll demonstrate how the CNCF Developer Experience TAG is building a lightweight interoperability profile that complements existing standards rather than replacing them. By walking through each component in detail and illustrating the concepts in a live demo, we’ll package, sign, publish, validate, and deploy an AI model from local development to Kubernetes inference using today’s cloud native tooling.</p>
 <p>Audience members will leave with a practical blueprint for cloud native AI delivery and a better understanding of how OCI, GitOps, Sigstore, Model Openness Framework, and emerging interoperability standards fit together.</p>
+
+### Opening et betisier
+
+- Date: 3 December 2026
+- Time: 09:15–09:45
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Opening remarks
+- Speakers: Ronan Letoqueux, Mehdi Medjaoui, Steeve Morin, Jean-Baptiste Kempf
 
 ### Salt, Fat, Sugar, Data
 
@@ -5315,24 +5366,6 @@ Drawing on our experience building an MCP server that provides governed business
 <p>AI agent gets a short-lived JWT-SVID from a local SPIRE server and uses it to authenticate to Keycloak through federated client authentication. Keycloak issues a token whose audience is the MCP server, following the MCP authorization specification and Keycloak's MCP integration guide. The MCP server never forwards that token to the Kubernetes API. It exchanges it with Keycloak for a token that the API server accepts through its OIDC authentication configuration, with the agent's SPIFFE ID as the Kubernetes user name. RBAC limits each agent, the MCP server configuration blocks Secrets and destructive verbs, and the Kubernetes audit log records every call under the agent's identity.</p>
 <p>Partway through the demo the uplink is disconnected to show what keeps working with Keycloak and SPIRE on the node. The talk closes with the edge-specific problems met along the way, including key caching while offline and clock skew, and with how the same Keycloak configuration carries over from one node to a fleet of edge clusters.</p>
 
-### Beyond REST: Evolving Arazzo for Real-World Agentic Workflows
-
-- Date: 3 December 2026
-- Time: 09:45–10:10
-- Room: Aubépine 5
-- Conference: API Standards Conference
-- Type: Talk
-- Speakers: Naresh Jain
-
-<p>A real-world business workflow rarely stays within the boundaries of a single API style.</p>
-<p>An order might begin with an HTTP API described using OpenAPI, trigger an event described using AsyncAPI, invoke a Protobuf RPC service, query data through GraphQL, and eventually receive an asynchronous notification. Agentic applications make this even more important: an agent needs to understand not just individual API operations, but how capabilities across heterogeneous systems can be composed into a meaningful workflow.</p>
-<p>Arazzo was created to describe sequences of API calls and the dependencies between them. But what happens when the next step isn’t another OpenAPI operation?</p>
-<p>In this talk, we’ll look at how Arazzo is evolving to support heterogeneous API interaction models. Drawing on the work to introduce AsyncAPI, Protocol Buffer RPC and GraphQL support into the Arazzo Specification, we’ll explore some of the surprisingly difficult design questions that emerge when REST-style request/response assumptions disappear.</p>
-<p>How do you represent send and receive operations in an event-driven system? What does a workflow step mean when an RPC is server-streaming or bidirectional? How should GraphQL queries, mutations and subscriptions participate in a workflow? And how can we add these capabilities without turning Arazzo into a collection of protocol-specific special cases?</p>
-<p>We’ll use these questions to explore a broader idea: Arazzo can become a protocol-independent description of how API capabilities are composed to accomplish an outcome.</p>
-<p>That has implications beyond API documentation and testing. For AI agents, an Arazzo workflow can provide something increasingly valuable: an explicit, machine-readable description of which capabilities to invoke, in what sequence, how data flows between them, and what successful execution looks like.</p>
-<p>Rather than asking agents to infer workflows from a collection of disconnected API descriptions, we can start making the workflow itself part of the contract.</p>
-
 ### Building a World Model for a $14 Trillion Industry: Why LLMs Alone Are Not Enough
 
 - Date: 3 December 2026
@@ -5368,6 +5401,17 @@ Drawing on our experience building an MCP server that provides governed business
 <p>At our adtech platform, troubleshooting an ad campaign used to mean opening various tools, joining multiple datasets in your head, and hunting down the one colleague who knew why the campaign isn't performing as expected. We wanted to give that &quot;colleague&quot; to every campaign manager, but we quickly hit a wall: the people who know how to troubleshoot are not software engineers. To solve this, we stopped writing hard-coded agents laden with business logic and let our domain experts become the authors, using a decision-tree-diagram-first approach backed by rules and contextual knowledge. The resulting system uses a prompt management layer that lets experts draft, preview, refine, and publish their specialised agents, which our Campaign Manager can use seamlessly directly from our buying interface.</p>
 <p>Under the hood, an orchestrator agent walks these Mermaid decision trees and hands off tasks to product-specialized sub-agents, which don't need to know what data exists or in what shape, only what question to ask, through a in-house tool that turns natural language into SQL. This translation engine (NL2SQL) behind the scene is built for production safety: an LLM generates SQL constrained to tenant-scoped Table-Valued Functions (TVFs), having every query checked by an AST parser, validated by a BigQuery dry-run, and finally executed. At each stage, a bounded retry loop feeds errors back into the prompt for self-correction.</p>
 <p>In this talk, we'll break down the orchestrator/sub-agent topology and explain why it changed our internal contribution model. We'll also dive deep into the security layer, showing how SQL AST validation and TVF-based governance make NL2SQL safe for multi-tenant environments. Finally, you'll leave with a concrete, reusable pattern for building expert-authored systems where engineers are no longer the bottleneck for domain logic.</p>
+
+### From OpenAPI to the MCP Description Specification
+
+- Date: 3 December 2026
+- Time: 09:45–10:10
+- Room: Aubépine 5
+- Conference: API Standards Conference
+- Type: Talk
+- Speakers: Stève Sfartz
+
+<p>This session traces how an internal serialization format became the MCP Description initiative. We'll explain why OpenAPI was the starting point, which ideas carried over to MCP, and what it takes to maintain a description specification as the protocol evolves. We'll look at the tooling that makes the specification usable, from editors and validators to mocks and contract checks, and share what we learned as the project moved toward open governance and broader community participation. If you build or deploy MCP servers, you'll see how a shared description can support design reviews, keep documentation aligned with implementation, and help verify what ships to production. You'll also learn how to help shape the specification. If you're building a developer ecosystem around a format, you'll take away practical lessons on what independent tool builders need to adopt it.</p>
 
 ### From Pilot to Production: The Enterprise AI Enablement Stack
 
@@ -5521,6 +5565,15 @@ Digital sovereignty is not about choosing the “right” provider today. It is 
 
 <p>Deux saisons de travail collectif, une quinzaine d'organisations, des retours d'expérience documentés : le Do Tank Alliancy restitue sa feuille de route pour les DSI. Comment convaincre son Comex, transformer ses achats, qualifier le lock-in de chaque solution et bâtir une capacité crédible de continuité ou de sortie. Avec les cas Urssaf (sortie d'Oracle : 3 M€ d'économies par an) et Cnam (+40 % de coûts éditeurs en un an), et l'ouverture de la saison 3 consacrée aux dépendances IA.</p>
 
+### Émission Spéciale "Youtube et la Vulga Tech"
+
+- Date: 3 December 2026
+- Time: 09:45–10:45
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: David Louapre, Shubham Sharma, Lê Nguyên Hoang, Matthieu Lambda
+
 ### From AI prototypes to trusted business software
 
 - Date: 3 December 2026
@@ -5554,6 +5607,16 @@ Digital sovereignty is not about choosing the “right” provider today. It is 
 
 <p>Doctolib's AI ambitions are anything but ordinary: to fundamentally transform how healthcare professionals and patients interact, powered by data and artificial intelligence. But in an industry where trust is non-negotiable and the data involved is among the most sensitive there is, ambition alone isn't enough — you need infrastructure that can carry it.</p>
 <p>In this talk, Cédric Cormont, Engineering Director for Data &amp; AI Platform at Doctolib, shares how his team built an enterprise-grade Data &amp; AI platform by treating the security / legal / privacy triad not as a constraint, but as the foundation for every architectural decision. From healthcare data governance to tooling choices and build-vs-buy trade-offs, he'll share concrete lessons from scaling this transformation in one of Europe's most demanding regulatory environments.</p>
+
+### Accountable by Design: The Missing Layer in Sovereign AI
+
+- Date: 3 December 2026
+- Time: 10:15–10:40
+- Room: Baobab 3
+- Conference: Apidays
+- Track: Fresh thinking from industry leaders
+- Type: Keynote
+- Speakers: Rory Blundell
 
 ### Curl a GPU Into Your Cluster: Hybrid Kubernetes for AI Development
 
@@ -5646,6 +5709,17 @@ Learn the different steps, our pain points and the quick wins. And get back to w
 
 <p>What does AI really cost in production? Hidden costs, scaling and architecture choices: 25 minutes to understand what can multiply — or reduce — the bill.</p>
 
+### Human review was your control layer. What replaces it?
+
+- Date: 3 December 2026
+- Time: 10:15–10:40
+- Room: Acacia 4
+- Conference: Cloud Native AI Summit
+- Type: Talk
+- Speakers: Gautier LeBlanc
+
+<p>Scale acting AI agents via enforced policy: autonomy ownership, go live auditability, and per-task cost. Walk away with three decisions for your team.</p>
+
 ### Manufacturing European Software: From Regulation to Working Practice
 
 - Date: 3 December 2026
@@ -5702,22 +5776,6 @@ How do we translate regulatory accountability into architectural patterns?</p>
 <p>I answered it by building Turbo EA, an open-source Enterprise Architecture platform, as one architect working with AI coding agents: about 400,000 lines of code of enterprise-grade software in eight months, covered by more than 12000 automated tests. AI is probabilistic, a turbulent flow. Software has to be laminar. This talk shows the five rules that straighten the flow without slowing it down: a stack the AI knows, written guidelines, reuse principle, security layers and automation. It also shows the CI/CD pipeline that enforces them, itself generated by AI.</p>
 <p>You will leave with a risk framework you can explain to your organization.</p>
 
-### Tokens are not compute: Getting more from LLMs by using them less
-
-- Date: 3 December 2026
-- Time: 10:15–10:40
-- Room: Baobab 3
-- Conference: Apidays
-- Track: Fresh thinking from industry leaders
-- Type: Talk
-- Speakers: Jens Neuse
-
-<p>Most agents today use APIs the same way: every endpoint becomes a tool, every tool definition sits in the context window, and every call goes through the model, one at a time, with each result read back in. We've turned a language model into a CPU and tokens into our unit of compute. It's slow, expensive, and the agent picks the wrong operation more often than anyone admits. The problem isn't MCP, it's how we're looping over tool calls.</p>
-<p>Over the last few months, we've tested a different pattern against APIs like GitHub, Linear, Pylon and Circleback: a frontier model writes code against typed SDKs, and we run that code in a sandbox. The model never sees API credentials, and the context window stays clear of intermediate results. If a step needs to classify or summarize, the script calls a smaller model. It's just another API call.</p>
-<p>The most interesting part: we can now iterate on the script until the outcome is what we want, like any other program. Running it again costs cents, because the frontier model is out of the loop, and it finishes much faster.</p>
-<p>In this talk, we'll walk you through our experiments, including the ones that failed, and what they taught us about how agents actually call APIs.
-We're also open-sourcing our solution, so you'll walk away with a concrete example to try, a way to measure cost and efficiency for agentic tasks, design choices that make your REST, GraphQL and MCP APIs not just callable but agent-friendly, and a sense of where the model belongs in the loop and where it doesn't.</p>
-
 ### Using NATS.io as a distributed blackboard system
 
 - Date: 3 December 2026
@@ -5756,12 +5814,31 @@ We're also open-sourcing our solution, so you'll walk away with a concrete examp
 
 <p>BO&amp;MIE, the creative bakery brand founded in 2017, runs more than 25 shops in Paris, Aix-en-Provence, Bordeaux, Barcelona, Jeddah, Seoul, Riyadh and Kuwait City. Rather than buying software, CEO Jean-François Bandet chose to build the company's tools in-house with AI: an ERP for stock, purchasing and sales, and a Marketing Studio that runs Google listings, customer reviews, advertising, product visuals and local SEO. Both are built and used every day with AI agents such as Claude Code and Codex, without a dedicated developer team. Jean-François shares what he has learned in the field about how AI concretely changes the way a physical retail business is run and grown.</p>
 
+### "Manufacturing European Software"
+
+- Date: 3 December 2026
+- Time: 10:40–10:50
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Book signing
+- Speakers: Daniel Thompson-Yvetot
+
 ### Coffee Break / Networking / Expo
 
 - Date: 3 December 2026
 - Time: 10:40–11:00
 - Conference: Apidays, GreenIO, Build It Summit Paris 2026, Digital Resilience Europe, Europe API Conference, Cloud Native AI Summit, A La French Conf, ProxMox Conference, Karate Labs 2nd User Conference, API Standards Conference, SUPERstack
 - Type: Break
+
+### Keynote Le Baguette Index
+
+- Date: 3 December 2026
+- Time: 10:45–11:00
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Keynote
+- Speakers: Charles Lorin, Louis-Marie Lorin
 
 ### 5 unhinged AI demos, and how I built them
 
@@ -6040,7 +6117,7 @@ The central claim is simple: every naming decision, every event you make explici
 
 <p>Agents are no longer a demo: teams now hand them real work, from processing documents to running tasks inside the tools they already use. But building the platforms behind those agents raises its own questions. Delos and Twin each open with a 5 to 7 minute demo, then look at both sides: how companies actually work with agents today, and what it takes to build agents people can trust, from reliability and control to deciding what to automate first.</p>
 
-### Building Green IT from the inside: ABB's Journey from awareness to reality
+### Construire un numérique plus responsable de l’intérieur : le parcours d’ABB, de la prise de conscience à la réalité
 
 - Date: 3 December 2026
 - Time: 11:25–11:50
@@ -6049,7 +6126,7 @@ The central claim is simple: every naming decision, every event you make explici
 - Type: Talk
 - Speakers: Thomas Mosser
 
-<p>How does a global industrial group of 100,000+ employees turn good intentions into sustainable IT operations? This talk shares ABB's Sustainable IT journey from the inside. Climate Fresk workshops and an IT footprint assessment ignited the change and set foundations for a data-driven roadmap aligned with ABB's sustainability goals. Next came shared governance and flagship initiatives like PC lifespan extension, Cloud GreenOps, local initiatives. We'll share what worked, what didn't, and what comes next, from eco-design to IT for Sustainability. Practical lessons for newcomers and experts alike.</p>
+<p>Comment un groupe industriel mondial de plus de 100 000 employés transforme-t-il ses bonnes intentions en opérations informatiques plus responsables ? Cette présentation dévoile le parcours d’ABB en matière de numérique responsable. Les ateliers de la fresque du climat et une évaluation de l’empreinte numérique ont catalysé le changement et jeté les bases d’une feuille de route fondée sur les données et alignée sur les objectifs de développement durable d’ABB. Ont suivi la mise en place d’une gouvernance partagée et d’initiatives phares telles que l’extension de la durée de vie des PC, Cloud GreenOps et des initiatives locales. Nous partagerons nos réussites, nos échecs et les perspectives d’avenir. Des enseignements pratiques pour les nouveaux venus comme pour les experts.</p>
 
 ### Leave no stone unturned: assessing the full impacts of your organisation’s digital tech using DIST
 
@@ -6199,25 +6276,20 @@ Embedded Finance brought financial services into other customer journeys, having
 I see this as a new API paradigm: a standardised way for AI applications to discover and use capabilities exposed by financial providers, often through their existing APIs.</p>
 <p>🎯  From a connectivity layer to a distribution channel - a key shift here.</p>
 
-### Navigating the Agentic stack on Kubernetes: a layer-by-layer architectural guide
+### One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch
 
 - Date: 3 December 2026
 - Time: 11:30–11:55
 - Room: Acacia 3
 - Conference: Cloud Native AI Summit
 - Type: Talk
-- Speakers: Laurent Grangeau
+- Speakers: Ismail Barkani, Stanislav Glukhov
 
-<p>Running AI agents on Kubernetes requires rethinking cloud-native design. Unlike microservices, agentic workloads execute untrusted code, run multi-turn reasoning loops, and spend significant time idle—causing security risks, high latency, and wasted compute.</p>
-<p>This session delivers a practical, layer-by-layer architectural blueprint for building a production agentic stack:</p>
-<ul>
-<li>Isolation &amp; Runtime Security: Protecting host kernels during dynamic code execution.</li>
-<li>Ephemeral Warm-Pools: Eliminating cold starts with pre-allocated sandbox buffers.</li>
-<li>Compute Density: Decoupling logical actors from physical pods via memory hibernation.</li>
-<li>Durable Workflows: Managing state, event logs, and human-in-the-loop pauses.</li>
-<li>Zero-Trust Identity &amp; Mesh: Securing tool calls and inter-agent delegation with short-lived tokens.</li>
-</ul>
-<p>Attendees will leave with a clear decision framework for designing each layer using cloud-native open-source patterns.</p>
+<p>This case study describes how we built Banana, an internal multi-cloud FinOps platform designed to bring budgeting, cost control and FinOps maturity to an environment with hundreds of projects across four cloud providers as well as SaaS data platforms such as Snowflake.</p>
+<p>One of the main challenges is that a single business application can span several clouds. Its infrastructure may run partly in GCP, AWS, Azure or Nebius, while the application owner still needs one consolidated budget and one clear view of total spending. Banana brings these costs together and makes it possible to plan and track budgets at the application and ownership level instead of looking at every cloud independently.</p>
+<p>Cloud providers also generate a large number of native FinOps and cost-optimization recommendations. In practice, many of them cannot be applied directly in production because they do not understand internal architecture, reliability requirements or application-specific rules. Banana adds an internal filtering and validation layer so that engineering teams receive only recommendations that are relevant and actionable.</p>
+<p>Another important part of the platform is automated investigation. Budget violations and cost anomalies are analyzed by AI agents that collect the relevant billing, ownership and infrastructure context, identify likely causes and deliver the investigation directly to the responsible production team.</p>
+<p>The key idea behind Banana is to enrich generic cloud billing data and provider recommendations with internal context that public cloud platforms cannot know: application ownership, architecture constraints and company-wide budgets. This context makes reports and recommendations more relevant, while anomalies and optimization opportunities are continuously monitored, investigated and routed directly to the engineers who can act on them.</p>
 
 ### Platform Engineering for AI Agents: Creating Golden Paths for Autonomous Workloads
 
@@ -6330,6 +6402,15 @@ blob/main/README.md</p>
 
 <p>Your project has users who want to pay and a grant it cannot take. The money is there. A legal entity to receive it is not. A foundation fixes that, at the cost of statutes, registration and yearly accounts. A fiscal host is the shortcut: it receives donations and grants for you and pays your bills. Think of it as a dry run, to see if your project and community can grow big enough to start a foundation of their own.</p>
 
+### Dwich Quiz, le burger quizz à la French
+
+- Date: 3 December 2026
+- Time: 11:30–12:00
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: Mehdi Medjaoui
+
 ### Is Digital Sovereignty Sustainable?
 
 - Date: 3 December 2026
@@ -6396,6 +6477,20 @@ blob/main/README.md</p>
 - Type: Talk
 - Speakers: Hayate El Idrissi
 
+### Agents Are Your New API Consumers: Designing APIs Agents Can Trust
+
+- Date: 3 December 2026
+- Time: 12:00–12:25
+- Room: Aubépine 6
+- Conference: Apidays
+- Track: API Lifecycle and Architecture
+- Type: Talk
+- Speakers: Nadine Raiss
+
+<p>The interesting question about AI agents is no longer what they can do. It is what they can reach. An agent is only as useful as the APIs it can call, and only as trustworthy as the contracts behind them.</p>
+<p>In this session I will share how I approach API design when the consumer is an agent rather than a developer with a debugger. We will look at what agent-ready APIs need that human-facing APIs did not: precise schemas, honest error messages, idempotent operations, and usage limits that assume the caller retries at machine speed. I will show how open protocols like MCP keep an ecosystem independent, so your agents are not locked into one model or vendor, and how Azure API Management and Azure API Center help you govern the whole estate.</p>
+<p>I work with enterprises moving agents from pilot to production, and I started my career running DevOps in insurance, where an API that lies about its errors ruins your weekend. You will leave with design rules for APIs that agents can trust, and that you can trust agents with.</p>
+
 ### Boring Work Is Where Agents Actually Start Paying Rent
 
 - Date: 3 December 2026
@@ -6409,23 +6504,6 @@ blob/main/README.md</p>
 <p>CVE remediation is the perfect example because the small-scale story is so seductive: bump the dependency, run CI, merge the PR and move on. That story collapses when you own thousands of repositories. Now the hard part is not the patch. It is finding the right artifact, proving the right fix, reconciling CI, containing the agent, and producing enough evidence and observability for people to trust the outcome.</p>
 <p>This talk is a production case study of PatchPilot, an agentic remediation platform built in a regulated industry. I will show how we moved from prototype to production with controller loops, remediation agents, CI reconciliation, approval boundaries, egress controls, observability, and metrics that proved whether the system was creating value or just burning tokens.</p>
 <p>The hard part was not getting an agent to open a pull request. The hard part was making it constrained enough for infosec and useful enough for engineers. This is the story of what failed, what changed, and why boring work might be the best place for agents to prove they belong.</p>
-
-### Can Harness Engineering make Smaller AI Models Viable?
-
-- Date: 3 December 2026
-- Time: 12:00–12:25
-- Room: Aubépine 6
-- Conference: Apidays
-- Track: API Lifecycle and Architecture
-- Type: Talk
-- Speakers: Naresh Jain
-
-<p>As coding agents become more capable, the default response to difficult engineering tasks is often to reach for a more powerful model. But what if we could improve the environment around the model instead?</p>
-<p>I built a behaviour harness for AI-driven API development using OpenAPI and AsyncAPI specifications, representative examples, contract testing, service virtualisation, API coverage, and deterministic feedback. The idea was simple: give a coding agent better guidance and faster feedback, and it should complete the task with fewer tokens and at lower cost.</p>
-<p>The experiment produced the opposite result.</p>
-<p>With a frontier coding model, the harness made the task nearly five times more expensive and twice as slow, with little difference in the final outcome. The model was already capable enough to solve the problem, and the harness became overhead.</p>
-<p>But when I repeated the experiment with a substantially smaller model, the result changed. Without the harness, the model could not successfully complete the task. With the harness, it could, at approximately one-eighth the token cost of the unharnessed frontier model, although with some reduction in code quality.</p>
-<p>This talk walks through the experiment, including the API development task, behaviour harness, isolated test environments, evaluation criteria, results, and limitations. More importantly, it explores a different way of thinking about AI-assisted software development: perhaps the purpose of a good harness isn’t to make an expensive model cheaper, but to make an expensive model unnecessary.</p>
 
 ### Context Is a Resource: How to Burn Fewer Tokens and Hit Zero Egress
 
@@ -6609,6 +6687,15 @@ blob/main/README.md</p>
 • If your cluster is in Git, a new cluster is a commit away.
 • Data is the hard part of every migration. Test your restore before you need it.</p>
 
+### Une certaine idée de la Tech en Terrasse
+
+- Date: 3 December 2026
+- Time: 12:00–12:45
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: Alban Denoyel, Cedric Pinson, Eric BAISSUS, Nicolas Essayan, Julie Huguet, Nicolas Princen
+
 ### What broke when I left the vibe-coding platform
 
 - Date: 3 December 2026
@@ -6717,18 +6804,6 @@ blob/main/README.md</p>
 <p>In this dual-perspective session, an Engineering Manager and a Lead Infrastructure Engineer will debate and dissect the &quot;Day 2&quot; realities of scaling agentic systems. We will show how to resolve the velocity versus control paradox by building an Agentic Paved Road powered by Istio Ambient Mesh.</p>
 <p>Together, we will demonstrate how to leverage Istio and eBPF to enforce zero-trust security on agent-to-agent traffic without the dreaded sidecar tax that starves GPU nodes of memory. The Engineering Manager will cover managing agentic debt, tracking ROI, and developer enablement. The Infrastructure Engineer will dive into the technical implementation. We will show how to deploy node-level ztunnels and L7 Waypoint proxies alongside the new Gateway API Inference Extension. You will learn how to rate-limit, audit, and secure MCP tool calls entirely at the platform layer, ensuring intelligent LLM inference routing without slowing down the development teams.</p>
 
-### Building Software in the AI Era
-
-- Date: 3 December 2026
-- Time: 12:30–12:55
-- Room: Aubépine 4
-- Conference: Apidays
-- Track: API for AI Governance
-- Type: Talk
-- Speakers: Chouaieb Nemri
-
-<p>Best practices to leverage Agentic Software Engineering, e.g. Antigravity, Gemini CLI and tools like (Agent Skills, MCP) to build software reliably faster.</p>
-
 ### I made the call: what I chose, and what I got wrong
 
 - Date: 3 December 2026
@@ -6803,6 +6878,23 @@ blob/main/README.md</p>
 <p>The agent-orchestrated enterprise is fragile the moment both the reasoning and the execution live in someone else's cloud — and for European platform teams operating under real data-sovereignty, multi-region, and air-gapped constraints, that's not a hypothetical, it's a procurement requirement.</p>
 <p>I make the case for a control plane you actually operate: MCP tool calls, A2A traffic, and LLM inference routed through open gateway and mesh infrastructure running on your own clusters, not a vendor's black box. agentgateway (a Linux Foundation project) federates MCP servers, applies JWT/OAuth, and deploys as ingress, waypoint, or egress; kgateway carries the same Gateway API path you already trust for cloud connectivity. Together they keep agent identity, routing, and audit inside infrastructure you control — including the disconnected and multi-region deployments sovereignty requirements actually demand.</p>
 <p>Not a compliance checklist or a product pitch: the architecture case for why retrofitting a legacy proxy doesn't work for MCP/A2A, and what a genuinely sovereign agent stack looks like when you build it.</p>
+
+### The Future Is Artificial. Culture Is Human.
+
+- Date: 3 December 2026
+- Time: 12:30–12:55
+- Room: Aubépine 4
+- Conference: Apidays
+- Track: API for AI Governance
+- Type: Talk
+- Speakers: Pratheeksha JV
+
+<p>Artificial intelligence is no longer just changing how we work, create or communicate. It is beginning to influence how culture is produced, how identities are expressed, how stories are told and how meaning is constructed.</p>
+<p>But as generative AI increasingly becomes a creative collaborator, an important question emerges: are we shaping the future of AI, or is AI beginning to shape the future of human culture?</p>
+<p>This talk explores the intersection of generative AI, cultural identity, creativity and human behaviour. It examines how AI is transforming storytelling, brand narratives, cultural participation and our understanding of originality and authenticity. From the democratisation of creativity to the risks of algorithmic homogenisation, we will explore what happens when machines become active participants in shaping cultural expression.</p>
+<p>Why does this matter? Because the next AI revolution will not be measured solely by computational power or productivity, but by its influence on society, culture and human connection.</p>
+<p>Drawing on perspectives from brand strategy, cultural storytelling and AI innovation, this talk challenges us to look beyond what AI can generate and consider what we, as humans, want it to represent.</p>
+<p>The future may be artificial. The responsibility to give it meaning remains human.</p>
 
 ### The Risks That Come with Underfunded API Standards
 
@@ -6949,6 +7041,15 @@ This session explores why it’s time to reconsider moving to PostgreSQL.</p>
 This serves the double purpose of showcasing ultimate performance and teaching the basics of LLMs internals to non technical folks.</p>
 <p>IronCalc is part of the ELFA consortium and the SuperStack ecosystem.</p>
 
+### Annonces
+
+- Date: 3 December 2026
+- Time: 12:45–13:00
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: Mehdi Medjaoui
+
 ### Lunch Break / Networking / Expo
 
 - Date: 3 December 2026
@@ -6966,6 +7067,14 @@ This serves the double purpose of showcasing ultimate performance and teaching t
 - Speakers: Sébastien Soriano
 
 <p>Sébastien Soriano, directeur général de l'IGN, dans la suite de l'Appel de Tours.</p>
+
+### Interlude interactif
+
+- Date: 3 December 2026
+- Time: 14:00–14:15
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
 
 ### Introduction: Open source and FINOS
 
@@ -7127,7 +7236,7 @@ Audience will  leave with the five questions to ask in  next design review — a
 
 <p>L'IA générative change brutalement l'échelle du problème : modèles puissants, usages qui se multiplient, boucles agentiques dont on ne perçoit plus les impacts. Sans maîtrise, elle peut effacer des années d'écoconception. Mais industrialiser ne rend pas l'IA frugale : sans contraintes, on provoque un effet rebond. Retour d'expérience de SNCF Connect &amp; Tech (labellisée Numérique Responsable niveau 2) : industrialiser pour mesurer et arbitrer, mutualiser l'agentique comme un produit de plateforme, et préserver notre capacité à fonctionner sans l'IA.</p>
 
-### Spec Driven Development @ HelloFresh
+### Spec Driven Development
 
 - Date: 3 December 2026
 - Time: 14:00–14:25
@@ -7136,7 +7245,7 @@ Audience will  leave with the five questions to ask in  next design review — a
 - Type: Talk
 - Speakers: Madeeha Hasan
 
-<p>Writing code faster isn't the interesting part of AI. The interesting part is what changes around it. This talk follows HelloFresh's journey from giving engineers AI tools, to delegating whole capabilities to agents, to rethinking the engineering system around them.</p>
+<p>Writing code faster isn't the interesting part of AI. The interesting part is what changes around it. This talk follows a journey from giving engineers AI tools, to delegating whole capabilities to agents, to rethinking the engineering system around them.</p>
 <p>Madeeha shares what worked and what is still unfinished:</p>
 <ul>
 <li>Why specs replaced prompts as the unit of delegation.</li>
@@ -7144,18 +7253,19 @@ Audience will  leave with the five questions to ask in  next design review — a
 <li>How the bottleneck moves from implementation to specification, verification and judgment.</li>
 </ul>
 
-### The Uncomfortable Truth About Enterprise AI: Tech Is Easy, Governance Is Hard
+### Strongly Sandboxing AI Agents in the Millions
 
 - Date: 3 December 2026
 - Time: 14:00–14:25
 - Room: Acacia 5
 - Conference: Cloud Native AI Summit
 - Type: Talk
-- Speakers: Paula Oses
+- Speakers: Petar Cvitanović
 
-<p>Most discussions about enterprise AI focus on models, infrastructure, and adoption. Our experience was different. Creative Studio was built within IAG Transform AI by a multidisciplinary team of creatives and technologists operating with a startup-style model inside one of the world's largest airline groups. The objective seemed straightforward: provide secure access to Generative AI capabilities for British Airways, Iberia, Vueling, LEVEL, Aer Lingus and IAG Loyalty while keeping enterprise data, brand assets and intellectual property protected.</p>
-<p>The technology challenge turned out to be the easy part. The real challenge was designing an operating model capable of balancing innovation and control across multiple brands, business units and risk profiles. As adoption expanded, we discovered that governance could not be implemented as a layer on top of the platform. It had to become part of the architecture itself.</p>
-<p>In this session, we will share the technical and operational lessons learned from running Generative AI in production inside a regulated enterprise environment. We will discuss how we approached identity and access management, content provenance, auditability, intellectual property protection through image similarity controls, EU AI Act considerations, approval workflows, and role-based guardrails driven by risk rather than job title. We will also explore one of our biggest lessons learned: not every user should have access to the same AI capabilities, and not every piece of content should follow the same governance path. Using real examples from supporting six operating companies, we will explain how governance decisions influenced platform architecture, permission models, content workflows and operational processes. Attendees will leave with practical patterns for building AI platforms where security, governance and compliance are not afterthoughts, but foundational design principles.</p>
+<p>The AI agent explosion has created a brutal tension in cloud infrastructure: you need the strong isolation of virtual machines, but you need to spin them up in milliseconds. Most teams resolve this by choosing a poison — accepting containers or V8 isolates because they're fast, or VM cold-start latency because isolation is non-negotiable. This talk argues you don't have to choose.</p>
+<p>We start with an honest taxonomy of isolation primitives: VMs, microVMs, containers, language-level isolates (V8/Wasm), and hybrids like gVisor — examined not just on performance but on Trusted Computing Base size, with real CVE classes to back the analysis up. We'll further delve into what it takes to isolate agents beyond running them inside VMs.</p>
+<p>From there, the talk pivots to the performance problem: if VMs are the right primitive, why are VM-based cloud platforms slow? We'll walk through the techniques that drive cold-start latency into sub-millisecond territory while preserving the full VM isolation guarantee: lightweight VMMs, snapshot-and-restore, memory layout optimizations, and managing P99 latency at high concurrency across hundreds of thousands of VMs on a single host. We'll also cover challenges in providing snapshotting and scale to zero mechanisms for GPUs.</p>
+<p>We'll close with benchmarks: boot latency distributions, TCB size comparisons, and host overhead as VM count scales — so you leave with both the mental model and the methodology to evaluate this in your own infrastructure. Time permitting, we'll show a brief live demo of this in action.</p>
 
 ### When AI Agents Meet Your API Gateway
 
@@ -7200,7 +7310,7 @@ Audience will  leave with the five questions to ask in  next design review — a
 - Room: Dragonnier 6
 - Conference: GreenIO
 - Type: Panel discussion
-- Speakers: Wiebren van der Zee, Pieke Hezemans, Ekaterina Smid-Gankin, Analivia Brouwer
+- Speakers: Wiebren van der Zee, Pieke Hezemans, Ekaterina Smid-Gankin, Analivia Brouwer, Johan Rodenhuis
 
 <p>AI and digital tech draw growing attention for their energy use, water use, data centres and demand for critical raw materials. Europe's dependence on external providers and global supply chains limits transparency and control. This panel brings three perspectives together: European policy direction, transparency and measurement (including the proposed GenAI Sustainability Rating), and public procurement as a lever for market change. The panel concludes on how policy, measurement and procurement can work together to turn transparency into better decisions and real market change.</p>
 
@@ -7235,6 +7345,15 @@ Audience will  leave with the five questions to ask in  next design review — a
 
 <p>A risk manager's view on identifying AI risks, setting governance and accountability, and evidencing it to regulators and auditors.</p>
 
+### Ils sont passés dans "à la French" Ou en sont ils?
+
+- Date: 3 December 2026
+- Time: 14:15–15:00
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: Mehdi Medjaoui, Steeve Morin, Jean-Baptiste Kempf, Christophe Henner, Gaël Duval, Anastasia Stasenko, Sam Paccoud, PIerre Pezziardi, Bertille Mazari, Romain Taillade, Gilles Chehahe, Julien Mangeard, Meriem Berkane, Matthieu Grymonprez
+
 ### An always-on agent is asleep most of the time
 
 - Date: 3 December 2026
@@ -7255,17 +7374,6 @@ Audience will  leave with the five questions to ask in  next design review — a
 - Type: Workshop
 
 <p>Every server, storage array and switch kept in service is e-waste avoided and emissions not spent on new hardware. Evernex, a global IT Life Services provider with 40 years of experience in asset life extension, shares how third-party maintenance, refurbishment and responsible IT asset disposition keep data-centre equipment running well beyond the manufacturer's end of service life. From its Renew Center near Paris, EMEA's largest reconditioning and recycling facility for second-hand IT hardware, the workshop shows how to measure and scale circular IT.</p>
-
-### Qualité et traçabilité des données : comment réduire l’empreinte de l’IA dès la source
-
-- Date: 3 December 2026
-- Time: 14:25–14:50
-- Room: Dragonnier 5
-- Conference: GreenIO
-- Type: Talk
-- Speakers: Jawaher Allala
-
-<p>Réduire l’empreinte de l’IA commence par une meilleure confiance dans les données et une réflexion sur leur parcours. Comment limiter la collecte, le stockage et les traitements inutiles ? Quand un algorithme déterministe suffit-il, et quand l’IA apporte-t-elle une réelle valeur ? Cette intervention propose une démarche concrète, de la donnée à l’algorithme puis à l’IA, pour choisir la solution la plus sobre sans perdre en fiabilité.</p>
 
 ### Yivi a wallet Europe can actually own
 
@@ -7355,6 +7463,17 @@ Audience will  leave with the five questions to ask in  next design review — a
 - Type: Talk
 - Speakers: Mark Boyd
 
+### Forkable MicroVMs for Agent Workloads: Snapshots, Isolation, and Fast Resume
+
+- Date: 3 December 2026
+- Time: 14:30–14:55
+- Room: Acacia 5
+- Conference: Cloud Native AI Summit
+- Type: Talk
+- Speakers: Yossi Eliaz
+
+<p>Coding agents need fast, disposable, fully isolated compute, and open infrastructure already has most of the pieces. This talk builds an agent execution layer on open primitives: KVM, snapshot and restore, virtual networking, and storage built for fast clone and teardown. We cover image lifecycle, scheduling many short-lived agent workers, and observability across a fleet of disposable microVMs. Every piece is open and portable, no proprietary platform required.</p>
+
 ### Running Secure Agents at Scale
 
 - Date: 3 December 2026
@@ -7387,15 +7506,6 @@ Audience will  leave with the five questions to ask in  next design review — a
 
 <p>NextGraph is a protocol, a framework, and a platform that supports easy development of Local-First, decentralized, secure and private apps, with end-to-end encryption.</p>
 <p>By combining the best of the local first world (CRDTs), a Graph database (RDF), DID (decentralized identifiers) for users and documents, and end-to-end encryption plus encryption at rest, we provide an SDK that offers all the requirements of portability, interoperability and security needed today for building credible alternatives to Big Tech platforms and products. The ecosystem of apps built with NextGraph is growing, specially with the <a href="https://elfaconsortium.eu">ELFA consortium</a> that is preparing a full suite of apps for productivity tools and social network: an integrated workspace for resilience and sovereignty.</p>
-
-### Strongly Sandboxing AI Agents in the Millions
-
-- Date: 3 December 2026
-- Time: 14:30–14:55
-- Room: Acacia 5
-- Conference: Cloud Native AI Summit
-- Type: Talk
-- Speakers: Felipe Huici
 
 ### Who Decides What Goes on the Invoice? Billing an API From Its Contract
 
@@ -7460,7 +7570,7 @@ Audience will  leave with the five questions to ask in  next design review — a
 - Room: Aubépine 5
 - Conference: API Standards Conference
 - Type: Panel discussion
-- Speakers: Hugo Guerrero, Naresh Jain, Laurent Broudoux
+- Speakers: Hugo Guerrero, Laurent Broudoux
 
 ### Without AI, are you still in control of your app? Vibe coding vs. vibe building
 
@@ -7552,17 +7662,6 @@ Weblate is a proud member of SUPERstack.</p>
 - Conference: Europe API Conference
 - Type: Talk
 - Speakers: Christophe Gaie
-
-### Forkable MicroVMs for Agent Workloads: Snapshots, Isolation, and Fast Resume
-
-- Date: 3 December 2026
-- Time: 15:00–15:25
-- Room: Acacia 5
-- Conference: Cloud Native AI Summit
-- Type: Talk
-- Speakers: Yossi Eliaz
-
-<p>Coding agents need fast, disposable, fully isolated compute, and open infrastructure already has most of the pieces. This talk builds an agent execution layer on open primitives: KVM, snapshot and restore, virtual networking, and storage built for fast clone and teardown. We cover image lifecycle, scheduling many short-lived agent workers, and observability across a fleet of disposable microVMs. Every piece is open and portable, no proprietary platform required.</p>
 
 ### From Concrete to Code : Bringing Modern APIs to the Energy Giants
 
@@ -7718,12 +7817,28 @@ Architecting the &quot;Agent-Proof&quot; API: Practical blueprints for semantic 
 
 <p>Kent Beck’s warning applies to any legacy transformation, especially a full system rebuild. Business knowledge buried in code, outdated documentation, departed experts: rebuilding legacy systems has long been prohibitively expensive and risky, while maintaining existing systems can consume up to 80% of IT budgets. What if what was once too hard is now within reach ?</p>
 
+### Lightings talks
+
+- Date: 3 December 2026
+- Time: 15:15–15:45
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+
 ### Coffee Break / Networking / Expo
 
 - Date: 3 December 2026
 - Time: 15:30–15:55
 - Conference: Apidays, GreenIO, Build It Summit Paris 2026, Digital Resilience Europe, Europe API Conference, Cloud Native AI Summit, A La French Conf, La République des Cartes, Karate Labs 2nd User Conference, API Standards Conference, SUPERstack
 - Type: Break
+
+### Franco-Maximisons l' Open Source
+
+- Date: 3 December 2026
+- Time: 15:45–16:00
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
 
 ### RESI-STACK: Survivable Networking for a Resilient Europe
 
@@ -7752,6 +7867,16 @@ This proposal is part of the SUPERstack track.</p>
 <p>The recent development of agentic based systems have grown the LLM usage by orders of magnitude. This growth has been measurable at the macro level with the deployment of datacenters full of GPUs, but at the local level, developers have few options to understand the impact of using tools such as Claude Code or other coding agents.
 During this workshop we will see how the agentic-footprint package combines the estimation of remote APIs using EcoLogits, with CodeCarbon to measure the consumption of local runtime of those agents and monitor those local use cases with popular coding agents.</p>
 
+### AI Cybersecurity: a new strategic leverage for profitability
+
+- Date: 3 December 2026
+- Time: 15:55–16:20
+- Room: Dattier 2
+- Conference: Digital Resilience Europe
+- Type: Talk
+
+<p>Innocherche</p>
+
 ### Do you really need an LLM for that? How Orange rethinks AI efficiency.
 
 - Date: 3 December 2026
@@ -7762,6 +7887,17 @@ During this workshop we will see how the agentic-footprint package combines the 
 - Speakers: Romain Carbou, Rose Djagbre
 
 <p>Token consumption by apps is skyrocketing, leading to significant costs for both the planet and your margins. Sometimes, the answer to &quot;Do you really need an LLM for that?&quot; is simply no. That’s why we built a smart LLM proxy: it goes beyond mere monitoring, observes LLM calls without interfering, uncovers recurring patterns that could be handled by lighter approaches, and maintains a library of resource-efficient ML pipelines. It then recommends these alternatives and conducts live A/B tests, comparing quality, cost, lifecycle impact against the LLM. With an open-source mindset in mind.</p>
+
+### Escaping Microsoft Office: The Good, The Bad, and the Ugly
+
+- Date: 3 December 2026
+- Time: 15:55–16:20
+- Room: Dragonnier 4
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Michael Meeks
+
+<p>An exploration of the opportunity, challenges and pitfalls involved in replacing Microsoft Office with Open Source Office suites. Come hear how enterprises can move to a Sovereign Open Source Office suite, and bring their documents with them.</p>
 
 ### GENIA - Testing - Industrialiser la QA logicielle avec une architecture Multi-Agents.
 
@@ -7777,35 +7913,6 @@ During this workshop we will see how the agentic-footprint package combines the 
 Cette conférence présente notre retour d'expérience terrain au sein d'une Testing Factory, à travers &quot;&quot;QA Forge&quot;&quot; : un framework DevSecOps où l'IA a été industrialisée. Je vous présenterai comment nous sommes passés du simple &quot;&quot;prompt&quot;&quot; à une architecture orchestrant 17 agents IA spécialisés sur la qualité.
 De l'analyse &quot;&quot;Shift-Left&quot;&quot; d'une User Story Jira (critères INVEST, risques) à la génération de code automatisé (Playwright pour l'UI, Bruno pour les API), l'IA intervient à chaque étape. Mais le véritable enjeu abordé sera la confiance : comment éviter les hallucinations ? Nous détaillerons notre approche &quot;&quot;Supervised LLM&quot;&quot; (où une IA évaluatrice audite le travail de l'IA productrice) et notre infrastructure &quot;&quot;Agents as Code&quot;&quot; utilisant Cursor, le protocole MCP et Git comme source de vérité.
 Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, mais la transforme. Le testeur devient un &quot;&quot;Testeur Augmenté&quot;&quot;, architecte et garant d'une qualité logicielle générée &quot;&quot;by design&quot;&quot;.</p>
-
-### La cybersécurité de l’intelligence artificielle et les enjeux de rentabilité
-
-- Date: 3 December 2026
-- Time: 15:55–16:20
-- Room: Dattier 2
-- Conference: Digital Resilience Europe
-- Type: Talk
-
-<p>Innocherche</p>
-
-### Making sense of the application Frankenstack in AI times
-
-- Date: 3 December 2026
-- Time: 15:55–16:20
-- Room: Aubépine 3
-- Conference: Apidays
-- Type: Talk
-- Speakers: Paolo Malinverno
-
-<ul>
-<li>how the various Frankenstack components came along (API management, Events management; MCP management; LLM management, Context Management, but also identity, MCP servers and AI gateway)</li>
-<li>just dumping all AI stuff on top of that mess won't work</li>
-<li>if you think designing AI agents on top of that is complicated, wait to see how AI Agents (they are new users) proliferation will make unprecedented demands on it</li>
-<li>how to make sense of the mess: the history is repeating itself, just enough governance sadly is going to prove an illusion yet again</li>
-<li>a few myths to get out of the way (e.g. you don't need to do as many agents as possible, or single X is a myth, multi X is a reality)</li>
-<li>Model routing, MCP gateways, Agent gateways bring a lot of promises</li>
-<li>You don't have to use AI for everything, because it doesn't do everything: use human and AI agent teams, design AI Agents right from the beginning and protect your Frankenstack</li>
-</ul>
 
 ### Notes from a Tech Futurist: Mapping the next five years in software technologies
 
@@ -7840,17 +7947,6 @@ Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, 
 - Speakers: Raphael Javaux
 
 <p>How HPC and workload scheduling help organisations prioritise, run and scale AI jobs efficiently and cost-effectively.</p>
-
-### The European Techno-Democracy Coalition
-
-- Date: 3 December 2026
-- Time: 15:55–16:20
-- Room: Dragonnier 4
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: Elisa Lironi
-
-<p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>
 
 ### Build creative, interactive apps & games
 
@@ -7972,6 +8068,26 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 - Conference: FINOS
 - Type: Talk
 
+### The European Techno-Democracy Coalition
+
+- Date: 3 December 2026
+- Time: 16:25–16:50
+- Room: Dragonnier 4
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Elisa Lironi
+
+<p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>
+
+### Keynotre "La Belle éposue de la tech est de retour"
+
+- Date: 3 December 2026
+- Time: 16:30–16:45
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: Tariq Krim
+
 ### Et maintenant ?
 
 - Date: 3 December 2026
@@ -7991,9 +8107,33 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 - Type: Talk
 - Speakers: Kapil Bakshi, Pier-Jean Malindrino
 
+### Keynote "Louis Pouzin, l'un des pères de l'internet"
+
+- Date: 3 December 2026
+- Time: 16:45–17:00
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+- Speakers: Chantal Lebrument, Mehdi Medjaoui
+
 ### End of Day 3
 
 - Date: 3 December 2026
 - Time: 16:50–16:50
 - Conference: Apidays, GreenIO, Build It Summit Paris 2026, Digital Resilience Europe, Europe API Conference, Cloud Native AI Summit, A La French Conf, La République des Cartes, Karate Labs 2nd User Conference, API Standards Conference, SUPERstack
 - Type: Break
+
+### Cérémonie de Remise des Prix
+
+- Date: 3 December 2026
+- Time: 17:15–17:45
+- Room: Amphitheater
+- Conference: A La French Conf
+- Type: Talk
+
+### Clôture de la conférence & Cocktail informel in Paris
+
+- Date: 3 December 2026
+- Time: 18:30–20:30
+- Conference: A La French Conf
+- Type: Talk
