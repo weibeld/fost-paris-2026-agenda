@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-11-28T20:11:22+01:00",
+  "extracted_at": "2026-11-30T20:09:06+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -808,7 +808,7 @@
       "name": "Andrzej Jarzyna",
       "jobtitle": "API Guide",
       "company": "API Peak",
-      "bio": "",
+      "bio": "Author of \"RESTful APIs Design Patterns and Best Practices\" and the founder of API Peak, where he helps organizations and teams to build their API programmes and make their ecosystems AI Agent ready.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/5629/conversions/5b5554d3-3ab7-4e8c-b8f3-c83f753cd201-square.jpg?v=1795690970",
       "sessions": [
         {
@@ -915,14 +915,7 @@
       "company": "Climate Collective",
       "bio": "CEO of Climate Collective. 20 years in climate tech, 10 years on applied AI for energy and climate programs, 5 years with Meta.",
       "avatar": "https://secure.gravatar.com/avatar/3cac94673276b69973262b9635e586a91f6305939f01df36d19098fade05386b.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "Why women need a seat at the table in the AI transition",
-          "date": "2026-12-02",
-          "start": "10:00",
-          "end": "10:30"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Anna Logacheva",
@@ -1585,21 +1578,6 @@
       ]
     },
     {
-      "name": "Bastien Guerry",
-      "jobtitle": "Head of Partnerships",
-      "company": "Software Heritage/ INRIA",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6546/conversions/1bfbdc9d-d1ea-4272-9245-79d6e429762d-square.jpg?v=1795690350",
-      "sessions": [
-        {
-          "title": "Feeding the machines, starving the commons? Digital commons under AI extraction",
-          "date": "2026-12-01",
-          "start": "14:20",
-          "end": "14:40"
-        }
-      ]
-    },
-    {
       "name": "Beda Hammerschmidt",
       "jobtitle": "VP JSON Development",
       "company": "Oracle",
@@ -1685,7 +1663,7 @@
           "title": "Introduction",
           "date": "2026-12-01",
           "start": "11:00",
-          "end": "11:05"
+          "end": "11:10"
         },
         {
           "title": "AI and sectorial commons: mapping stakeholders and issues",
@@ -1737,12 +1715,6 @@
           "date": "2026-12-02",
           "start": "14:45",
           "end": "15:10"
-        },
-        {
-          "title": "\"Péril et riposte démocratiques à l'ère de l'intelligence artificielle\"",
-          "date": "2026-12-02",
-          "start": "16:00",
-          "end": "16:10"
         }
       ]
     },
@@ -1784,7 +1756,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6783/conversions/0127cc20-0031-452f-85f8-7d69c214bee8-square.jpg?v=1795690956",
       "sessions": [
         {
-          "title": "TBA",
+          "title": "Lasuite.coop",
           "date": "2026-12-03",
           "start": "11:30",
           "end": "11:55"
@@ -2143,8 +2115,8 @@
         {
           "title": "The Ocean is a Product: Building Sovereign APIs for the Blue Economy",
           "date": "2026-12-03",
-          "start": "15:00",
-          "end": "15:25"
+          "start": "14:30",
+          "end": "14:55"
         }
       ]
     },
@@ -2344,11 +2316,11 @@
       "name": "Christoph Breidert",
       "jobtitle": "Founder, Managing Director",
       "company": "1xINTERNET",
-      "bio": "",
+      "bio": "Dr. Christoph Breidert is Co-Founder of 1xINTERNET and Product Lead of the Drupal AI Initiative. With over 20 years in digital transformation and open-source software development, he brings comprehensive, end-to-end expertise to projects of all sizes, guiding organizations through every stage of their digital strategy and execution.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4791/conversions/a7e13e58-742a-48e5-8406-4fb3bb191de5-square.jpg?v=1795690824",
       "sessions": [
         {
-          "title": "How to optimize your content for AI visibility at scale",
+          "title": "How to Build an AEO System – Optimize Your Content for AI",
           "date": "2026-12-01",
           "start": "10:15",
           "end": "10:40"
@@ -2600,6 +2572,21 @@
       ]
     },
     {
+      "name": "Corentin Dancette",
+      "jobtitle": "Chief Research Officer",
+      "company": "Raidium",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6988/conversions/aeece548-0b48-4638-aeb6-dfc32934ea56-square.jpg?v=1796041118",
+      "sessions": [
+        {
+          "title": "Building foundation models for Radiology AI",
+          "date": "2026-12-01",
+          "start": "14:30",
+          "end": "14:55"
+        }
+      ]
+    },
+    {
       "name": "Cristina Caffarra",
       "jobtitle": "Co-founder and Chair",
       "company": "EuroStack Initiative Foundation",
@@ -2652,7 +2639,7 @@
           "title": "Introduction",
           "date": "2026-12-01",
           "start": "11:00",
-          "end": "11:05"
+          "end": "11:10"
         },
         {
           "title": "General Q&A",
@@ -2671,12 +2658,6 @@
       "sessions": [
         {
           "title": "Scaleway keynote with damien lucas",
-          "date": "2026-12-02",
-          "start": "11:20",
-          "end": "11:45"
-        },
-        {
-          "title": "TBA",
           "date": "2026-12-02",
           "start": "11:20",
           "end": "11:45"
@@ -2836,6 +2817,12 @@
           "date": "2026-12-03",
           "start": "10:40",
           "end": "10:50"
+        },
+        {
+          "title": "Stewards, Not Manufacturers: Open Source Under the Cyber Resilience Act",
+          "date": "2026-12-03",
+          "start": "12:00",
+          "end": "12:25"
         }
       ]
     },
@@ -2962,21 +2949,6 @@
           "date": "2026-12-03",
           "start": "15:00",
           "end": "15:25"
-        }
-      ]
-    },
-    {
-      "name": "Deepti Mittal",
-      "jobtitle": "Principal software engineer",
-      "company": "Mimecast",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/5496/conversions/75b99ca3-6d8c-4e8f-8b4e-2aa07857d20e-square.jpg?v=1795690352",
-      "sessions": [
-        {
-          "title": "Don't Blame the Agent. It Only Believed Your API Contract",
-          "date": "2026-12-03",
-          "start": "14:00",
-          "end": "14:25"
         }
       ]
     },
@@ -4171,6 +4143,21 @@
       ]
     },
     {
+      "name": "Fred Bardolle",
+      "jobtitle": "Head of Product",
+      "company": "Sparxity",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6986/conversions/100de488-b2fb-444b-89c4-9ff47b79736d-square.jpg?v=1795959755",
+      "sessions": [
+        {
+          "title": "Panel : Breaking Chips and supercomputer monopoly",
+          "date": "2026-12-02",
+          "start": "15:30",
+          "end": "15:55"
+        }
+      ]
+    },
+    {
       "name": "Fred Plais",
       "jobtitle": "CEO",
       "company": "Upsun",
@@ -4585,6 +4572,21 @@
       ]
     },
     {
+      "name": "Guidione Machava",
+      "jobtitle": "Partner, AI Strategy",
+      "company": "World Class Design",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6989/conversions/c6f662f8-c213-4074-a5e7-e1d6faac3eb1-square.jpg?v=1796042469",
+      "sessions": [
+        {
+          "title": "Rise of the Design Engineer: Why Europe's Best Teams Want One",
+          "date": "2026-12-03",
+          "start": "14:30",
+          "end": "14:55"
+        }
+      ]
+    },
+    {
       "name": "Guillaume Blaquiere",
       "jobtitle": "Group Data Architect",
       "company": "Carrefour",
@@ -4711,12 +4713,6 @@
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6631/conversions/0e687c73-3b32-4f71-a17f-988d76e188ca-square.jpg?v=1795691014",
       "sessions": [
-        {
-          "title": "CIOs on the front line of digital sovereignty",
-          "date": "2026-12-02",
-          "start": "12:05",
-          "end": "12:45"
-        },
         {
           "title": "Panel :CIOs on the front line of Digital Sovereignty",
           "date": "2026-12-02",
@@ -4891,21 +4887,6 @@
       ]
     },
     {
-      "name": "Hector Gonzalez",
-      "jobtitle": "Co-Founder and CEO",
-      "company": "Sparxity",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6237/conversions/29fb4f0e-1107-4f7b-8367-84e4ad73c857-square.jpg?v=1795690986",
-      "sessions": [
-        {
-          "title": "Panel : Breaking Chips and supercomputer monopoly",
-          "date": "2026-12-02",
-          "start": "15:30",
-          "end": "15:55"
-        }
-      ]
-    },
-    {
       "name": "Helene Lieutenant",
       "jobtitle": "Head of End User Support",
       "company": "PartnerRe",
@@ -4991,7 +4972,13 @@
           "title": "Mathematics in the Age of AI",
           "date": "2026-12-01",
           "start": "09:00",
-          "end": "09:20"
+          "end": "09:15"
+        },
+        {
+          "title": "Panel: Agentic AI and Mathematics : what can we say today ?",
+          "date": "2026-12-01",
+          "start": "09:30",
+          "end": "09:40"
         },
         {
           "title": "\"De l’autre côté du tableau noir\"",
@@ -5029,6 +5016,12 @@
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6464/conversions/456db669-dac0-4ca0-b195-d4245487410d-square.jpg?v=1795690861",
       "sessions": [
+        {
+          "title": "Building Jarvis: The Art of Harness Engineering",
+          "date": "2026-12-01",
+          "start": "15:30",
+          "end": "15:55"
+        },
         {
           "title": "Building with agents, building agents",
           "date": "2026-12-03",
@@ -5205,14 +5198,7 @@
       "company": "Criteo",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6918/conversions/a6c3db94-077c-47ab-ad0f-66dc29fcfe21-square.jpg?v=1795778231",
-      "sessions": [
-        {
-          "title": "One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch",
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "11:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Italo Vietro",
@@ -5318,7 +5304,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4786/conversions/217e7b86-c35e-46f5-94bb-217e4b806845-square.jpg?v=1795690814",
       "sessions": [
         {
-          "title": "The Practical AI Starter Kit: Low-Risk, High-Impact Wins You Can Launch Today",
+          "title": "How Open Source Ecosystems Are Powering the Next Wave of AI",
           "date": "2026-12-01",
           "start": "17:00",
           "end": "17:25"
@@ -5941,7 +5927,7 @@
           "end": "15:25"
         },
         {
-          "title": "Opening Remarks",
+          "title": "Open Multilingual AI for Europe: From OpenLLM France to OpenLLM Europe",
           "date": "2026-12-02",
           "start": "09:30",
           "end": "09:55"
@@ -6248,8 +6234,8 @@
         {
           "title": "Beyond CI/CD: Engineering Agentic Release Operations at Enterprise Scale",
           "date": "2026-12-03",
-          "start": "14:30",
-          "end": "14:55"
+          "start": "14:00",
+          "end": "14:25"
         }
       ]
     },
@@ -6443,27 +6429,6 @@
       ]
     },
     {
-      "name": "Kim Rowden",
-      "jobtitle": "Founder",
-      "company": "LaunchDocs",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6108/conversions/e746e434-bcc3-444d-8f00-398c5d696739-square.jpg?v=1795690954",
-      "sessions": [
-        {
-          "title": "What broke when I left the vibe-coding platform",
-          "date": "2026-12-03",
-          "start": "12:10",
-          "end": "12:30"
-        },
-        {
-          "title": "Your API changed, did your docs notice?",
-          "date": "2026-12-03",
-          "start": "14:30",
-          "end": "14:55"
-        }
-      ]
-    },
-    {
       "name": "Kin Lane",
       "jobtitle": "Founder",
       "company": "API Evangelist",
@@ -6565,14 +6530,7 @@
       "company": "PRONOVIX Developer Portals",
       "bio": "I am the CEO of Pronovix, a company that specializes in building developer portals using Drupal, an open source content management system. For over 17 years, I have been leading a team of experts in API documentation, web development, developer engagement, and API gateway integrations.\n\nMy mission is to gather and share knowledge from the API, developer evangelist, and technical writer community, and to create the best possible developer portals for our clients. We help organizations to solve discoverability problems, sell API products, build communication hubs, and gain visibility through open APIs. I am also the co-founder of API the Docs, a conference series for API practitioners, and a Write the Docs meetup organizer, where I promote best practices and innovation in documentation and user experience.\n\nAt Pronovix we've amongst others built: Developer Hubs, Gateway agnostic developer portals, API documentation, API gateway integrations, developer engagement systems (to improve API build quality), Apigee devportals, and API repositories to solve discoverability problems in large multi-divisional enterprise companies.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/3040/conversions/a303a590-8a2b-43df-bb7b-90cf465d828c-square.jpg?v=1795690707",
-      "sessions": [
-        {
-          "title": "AI In Practice: 3 Use Cases from Shell's Developer Portal",
-          "date": "2026-12-01",
-          "start": "14:30",
-          "end": "14:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Ksenia Votinova-Arnaud",
@@ -6765,7 +6723,7 @@
       "jobtitle": "Green IT Manager",
       "company": "Worldline",
       "bio": "Sustainability advocate at Worldline, driving eco-design for digital services to cut environmental impact.",
-      "avatar": "https://secure.gravatar.com/avatar/ef68099b6739b85aa858c77fd16f0c5547ec0679c46462e9dc274f936e215417.jpg?s=120&d=mp&r=g",
+      "avatar": "https://secure.gravatar.com/avatar/0ac4e16c52665b6c2f9facb69f63fc1f27f7a89aedf8f728dff3fcf95696c475.jpg?s=120&d=mp&r=g",
       "sessions": [
         {
           "title": "Building the essential, efficiently: Eco-Design redefines our Digital Services",
@@ -6797,6 +6755,21 @@
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/2470/conversions/579a1ce4-be00-4eac-a457-5493c35e0d41-square.jpg?v=1795690655",
       "sessions": []
+    },
+    {
+      "name": "Laurent Grangeau",
+      "jobtitle": "Solutions Architect",
+      "company": "Google",
+      "bio": "Laurent Grangeau is a Solutions Architect at Google. He is also the organiser of the Serverless Paris meetup, as well as co-organiser of the Kubernetes and Docker Paris meetups. He has developed in several languages, mainly object-oriented like Java or C#. For several years, he has been helping companies to adopt the Cloud, as well as DevOps principles. He has experience building microservices and distributed systems. He loves to automate things and run distributed applications at scale.",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6609/conversions/d60b63fd-8470-4b08-96ca-f147bef9f5e9-square.jpg?v=1795690967",
+      "sessions": [
+        {
+          "title": "Navigating the Agentic stack on Kubernetes: a layer-by-layer architectural guide",
+          "date": "2026-12-03",
+          "start": "11:30",
+          "end": "11:55"
+        }
+      ]
     },
     {
       "name": "Laurent Guerby",
@@ -7324,14 +7297,7 @@
       "company": "Southern water",
       "bio": "Water and climate innovator shaped by water scarcity, now working with utilities to turn GreenTech ideas into real-world impact.",
       "avatar": "https://secure.gravatar.com/avatar/9d74331f799bf12799358109a84bddccb97746a8fcac19632d1db86dbe22893f.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "What the Water Sector Teaches Us About Making Green Tech Actually Stick",
-          "date": "2026-12-02",
-          "start": "16:55",
-          "end": "17:20"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Marcel Grauwen",
@@ -7360,6 +7326,21 @@
           "date": "2026-12-03",
           "start": "09:15",
           "end": "09:40"
+        }
+      ]
+    },
+    {
+      "name": "Marcus Johansson",
+      "jobtitle": "Technical Lead",
+      "company": "Drupal AI Initiative",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4878/conversions/78a47c8a-4c52-4db9-b8b5-114241e98bbf-square.jpg?v=1795690823",
+      "sessions": [
+        {
+          "title": "Go from ChatGPT to Jev: when AI stops talking and starts deciding",
+          "date": "2026-12-01",
+          "start": "14:30",
+          "end": "14:55"
         }
       ]
     },
@@ -7773,12 +7754,6 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6799/conversions/26eb3def-9b5e-4d29-87d5-c6cc9186a0fa-square.jpg?v=1795690990",
       "sessions": [
         {
-          "title": "CIOs on the front line of digital sovereignty",
-          "date": "2026-12-02",
-          "start": "12:05",
-          "end": "12:45"
-        },
-        {
           "title": "Panel :CIOs on the front line of Digital Sovereignty",
           "date": "2026-12-02",
           "start": "12:15",
@@ -7905,12 +7880,6 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6468/conversions/53a27d06-7a7b-407d-affa-d7a928cf0353-square.jpg?v=1795690870",
       "sessions": [
         {
-          "title": "The AI shift: transforming tech business models and talent",
-          "date": "2026-12-02",
-          "start": "11:50",
-          "end": "12:05"
-        },
-        {
           "title": "The AI Shift: Transforming Tech Business Models and Talent",
           "date": "2026-12-02",
           "start": "11:50",
@@ -8002,14 +7971,7 @@
       "company": "Carbonology",
       "bio": "Founder and CEO of Carbonology® and Blackmores. Host of The ISO Show podcast. MRes researcher on ISO 14064-3 verification.",
       "avatar": "https://secure.gravatar.com/avatar/e5ab48a362eafd89ca32c1a11d4f91d6eb50e71d65ff938353582ddbbacbeea8.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "Trusting the “Green” in Tech: How ISO 14064 Third-Party Verification Combats Greenwashing",
-          "date": "2026-12-02",
-          "start": "10:35",
-          "end": "11:00"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Meriem Berkane",
@@ -8028,9 +7990,9 @@
     },
     {
       "name": "Meriem Toudjine",
-      "jobtitle": "AI & Digital Transformation strategy Leader",
+      "jobtitle": "Digital & AI Transformation Strategy Lead",
       "company": "Sanofi",
-      "bio": "",
+      "bio": "Meriem Toudjine is a Digital & AI Transformation Strategy Leader at Sanofi, with 14 years of experience spanning pharmaceutical R&D, Manufacturing & Supply, Engineering and Digital Product Leadership.\n\nHer career has evolved from engineering and technology delivery to enterprise-level strategy, giving her a distinctive perspective that combines a strong technical foundation with business, organizational and strategic thinking.\n\nToday, Meriem focuses on how organizations can scale digital and AI transformation across complex and diverse enterprises, connecting strategy, operating model design, AI enablement, product thinking and measurable value creation.\n\nAt Sanofi, she contributes to shaping and scaling transformation strategies that help teams move from experimentation to adoption and, ultimately, enterprise-wide scale. Her approach connects technology, AI, people, ways of working and operating models to create sustainable impact. Her perspective is shaped by a career spent bridging technology, business and execution, and by a constant focus on how organizations can evolve to capture the full value of new technologies.\n\nHer focus today is simple: turning vision into strategy, strategy into transformation, and transformation into sustainable impact at scale.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6849/conversions/9ecbfe50-82f4-4721-a575-1b87af1a920a-square.jpg?v=1795690908",
       "sessions": []
     },
@@ -8138,7 +8100,7 @@
           "end": "15:55"
         },
         {
-          "title": "Opening Remarks",
+          "title": "Open Multilingual AI for Europe: From OpenLLM France to OpenLLM Europe",
           "date": "2026-12-02",
           "start": "09:30",
           "end": "09:55"
@@ -8372,21 +8334,6 @@
           "date": "2026-12-01",
           "start": "14:00",
           "end": "14:55"
-        }
-      ]
-    },
-    {
-      "name": "Monsieur Moyen",
-      "jobtitle": "Movie Director",
-      "company": "Le Prompt Club",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6567/conversions/d9d93375-a7b2-4b2a-98b2-61de14079b14-square.jpg?v=1795690891",
-      "sessions": [
-        {
-          "title": "De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo",
-          "date": "2026-12-02",
-          "start": "17:30",
-          "end": "17:55"
         }
       ]
     },
@@ -8910,6 +8857,21 @@
       ]
     },
     {
+      "name": "Nolwenn Godard",
+      "jobtitle": "Founder",
+      "company": "Carbon 2C",
+      "bio": "Nolwenn Godard was appointed by California's Governor to lead the Office of Data and Innovation, where she led climate initiatives and significant government transformations. She is a Fellow of Climatebase, Terra.do, OnePointFive Academy, and Climate Change AI. She's also US lead of Green IO and advisor for Climate Product Leaders.",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/3120/conversions/6f515319-140b-4b31-b1c3-046b297ca680-square.jpg?v=1795690718",
+      "sessions": [
+        {
+          "title": "A Forced Frugality? : American AI Confronts Its Limits",
+          "date": "2026-12-02",
+          "start": "16:55",
+          "end": "17:20"
+        }
+      ]
+    },
+    {
       "name": "Norman Pracht",
       "jobtitle": "General Manager | Co-Owner",
       "company": "WebMecanik",
@@ -8931,12 +8893,6 @@
       "bio": "Nouamane Cherkaoui started his career in venture capital and e-payment systems, founding his startup in 2001. He is an experienced Chief Information, Transformation, and Tech-Data Officer in financial services, having led IT transformation projects at major institutions. Since 2021, he has been leading Transformation & Strategy at BPCE SI within the BPCE Group. Nouamane is also an author, and a member of the Data & AI Think Tank, speaking on digital transformation, APIs, AI, and collaboration with tech startups.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/2373/conversions/6c0f7f58-a49e-44d5-8fd6-559d2c35b3a7-square.jpg?v=1795690641",
       "sessions": [
-        {
-          "title": "CIOs on the front line of digital sovereignty",
-          "date": "2026-12-02",
-          "start": "12:05",
-          "end": "12:45"
-        },
         {
           "title": "Panel :CIOs on the front line of Digital Sovereignty",
           "date": "2026-12-02",
@@ -9086,7 +9042,14 @@
       "company": "Sensedia",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/74/conversions/8aae1e12-d0a9-4b79-ad68-1c22d4b428a2-square.jpg?v=1795690379",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Making sense of the application Frankenstack in AI times",
+          "date": "2026-12-02",
+          "start": "17:30",
+          "end": "17:55"
+        }
+      ]
     },
     {
       "name": "Pascal Senn",
@@ -9259,14 +9222,7 @@
       "company": "SecDim",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6887/conversions/7ed66ce2-dc0a-4a81-a285-3713bb603ad6-square.jpg?v=1795690986",
-      "sessions": [
-        {
-          "title": "60,000 CVEs and Counting: What 60 Years of AppSec Tell Us",
-          "date": "2026-12-02",
-          "start": "17:30",
-          "end": "17:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Pedro Barbas",
@@ -9391,21 +9347,6 @@
           "date": "2026-12-01",
           "start": "14:30",
           "end": "14:35"
-        }
-      ]
-    },
-    {
-      "name": "Philippe Ombredanne",
-      "jobtitle": "Lead Maintainer",
-      "company": "AboutCode",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6023/conversions/feeb97f1-79c2-4ba2-8986-e21d921e78d3-square.jpg?v=1795690988",
-      "sessions": [
-        {
-          "title": "Open source's answer to CRA compliance and vulnerability chaos",
-          "date": "2026-12-03",
-          "start": "12:00",
-          "end": "12:25"
         }
       ]
     },
@@ -10385,6 +10326,21 @@
       ]
     },
     {
+      "name": "Samir Saci",
+      "jobtitle": "Founder of LogiGreen, Supply Chain Data Scientist",
+      "company": "LogiGreen",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6985/conversions/899d96e5-7ac4-437f-99b8-0d868ce499bf-square.jpg?v=1795958995",
+      "sessions": [
+        {
+          "title": "Data First, Agents Second: Supply Chain AI That Ships",
+          "date": "2026-12-03",
+          "start": "14:00",
+          "end": "14:25"
+        }
+      ]
+    },
+    {
       "name": "Samuel Gaus",
       "jobtitle": "Principal Engineer and Team Lead",
       "company": "WunderGraph",
@@ -10701,14 +10657,20 @@
     {
       "name": "Simon Frieder",
       "jobtitle": "Researcher",
-      "company": "University Oxford",
+      "company": "Fields Model Initiative",
       "bio": "",
-      "avatar": "https://secure.gravatar.com/avatar/153efc7e21b8d4f79f118492c4db1abb4d28a2e1c09d1213fec89d05476d0d24.jpg?s=120&d=mp&r=g",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6987/f2235dbd-df63-49ff-adfd-ef716ef0cd7f.jpg?v=1796026822",
       "sessions": [
         {
           "title": "Open Weights, Open Proofs: Learning How Machines Learn Mathematics",
           "date": "2026-12-01",
-          "start": "09:20",
+          "start": "09:15",
+          "end": "09:30"
+        },
+        {
+          "title": "Panel: Agentic AI and Mathematics : what can we say today ?",
+          "date": "2026-12-01",
+          "start": "09:30",
           "end": "09:40"
         }
       ]
@@ -10780,21 +10742,6 @@
       ]
     },
     {
-      "name": "Sofiia Ivanochko",
-      "jobtitle": "Product Owner DX",
-      "company": "Shell",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6456/conversions/bf7a2bda-3661-483d-a2fa-bb0f8c9d221a-square.jpg?v=1795690355",
-      "sessions": [
-        {
-          "title": "AI In Practice: 3 Use Cases from Shell's Developer Portal",
-          "date": "2026-12-01",
-          "start": "14:30",
-          "end": "14:55"
-        }
-      ]
-    },
-    {
       "name": "Sonia Tabti",
       "jobtitle": "AI and Computer Vision specialist",
       "company": "Sonia Tabti",
@@ -10860,14 +10807,7 @@
       "company": "Criteo",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6917/conversions/082aeeef-e419-43a0-8574-7dd3a0e8684f-square.jpg?v=1795778201",
-      "sessions": [
-        {
-          "title": "One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch",
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "11:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Steeve Morin",
@@ -11055,21 +10995,6 @@
           "date": "2026-12-02",
           "start": "11:50",
           "end": "12:15"
-        }
-      ]
-    },
-    {
-      "name": "Stéphane Tranquillin",
-      "jobtitle": "Movie Director",
-      "company": "Le Prompt Club",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6710/conversions/bea5a557-d45a-4605-b90b-bb3cb91d2759-square.jpg?v=1795690995",
-      "sessions": [
-        {
-          "title": "De 4 jours à 4 secondes en 4 ans : petite histoire de l’IA générative, de l’image à la vidéo",
-          "date": "2026-12-02",
-          "start": "17:30",
-          "end": "17:55"
         }
       ]
     },
@@ -11587,7 +11512,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6795/conversions/76802696-a20c-4481-a797-356d688fcbd6-square.jpg?v=1795690985",
       "sessions": [
         {
-          "title": "TBA",
+          "title": "Lasuite.coop",
           "date": "2026-12-03",
           "start": "11:30",
           "end": "11:55"
@@ -11789,10 +11714,10 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6580/conversions/2ae38305-c571-4224-a7ae-90791ea39051-square.jpg?v=1795690926",
       "sessions": [
         {
-          "title": "TBA",
+          "title": "30M simulations later: Agentic lessons from materials discovery",
           "date": "2026-12-01",
-          "start": "11:30",
-          "end": "11:55"
+          "start": "12:00",
+          "end": "12:25"
         }
       ]
     },
@@ -11989,8 +11914,8 @@
         {
           "title": "De 6 mois à 2 jours : la révolution LLM pour le traitement documentaire",
           "date": "2026-12-03",
-          "start": "16:25",
-          "end": "16:50"
+          "start": "15:55",
+          "end": "16:20"
         }
       ]
     },
