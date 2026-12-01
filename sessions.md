@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-12-01T12:41:34+01:00
+> Last update: 2026-12-01T15:50:02+01:00
 
 All times are local Paris time.
 
@@ -1733,14 +1733,6 @@ Through short demos and a real-world case study, a WordPress-to-Drupal migration
 <p>The second half of the talk looks forward. We are making Twake.ai agentic. Agents work across mail, documents, tasks and business systems inside the customer's own tenant, under the organization's own rules, on European models. This is not one more AI assistant in your inbox. It is a move from the augmented user to the orchestrated organization, and it is the first time a sovereign stack can lead instead of follow.</p>
 <p>I will share real numbers, real limits, and what we provide today to our customers.</p>
 
-### 3 Ateliers fournisseurs
-
-- Date: 1 December 2026
-- Time: 15:10–16:00
-- Room: Dattier 1
-- Conference: Disrupt AI
-- Type: Talk
-
 ### Secure Low-Latency Video & C2
 
 - Date: 1 December 2026
@@ -1793,7 +1785,7 @@ You will leave with real orders of magnitude, the trade-offs we made, and the pr
 
 <p>Giving agents raw API operations is like handing someone a parts list instead of a finished product. Individually the operations are valid but assembled in the wrong order, with the wrong inputs, they produce the wrong outcomes. This is wasteful, unpredictable, and incurs a real cost on both sides of the interaction.</p>
 
-### Building Jarvis: The Art of Harness Engineering
+### Cutting our LLM costs by moving to open-weight models and running our own inference
 
 - Date: 1 December 2026
 - Time: 15:30–15:55
@@ -1801,7 +1793,7 @@ You will leave with real orders of magnitude, the trade-offs we made, and the pr
 - Conference: GenerationAI
 - Track: AI Agents in Production
 - Type: Talk
-- Speakers: Hugo Mercier
+- Speakers: Joao Justi
 
 <p>What does it take to turn a language model into a personal assistant that can get things done? Hugo Mercier, founder and CEO of Twin, explores harness engineering: designing and improving the system around the model.</p>
 <p>Drawing on production experience and internal evaluations, he shows how tool interfaces, memory, skills and inference infrastructure shape agent reliability, speed and cost. The talk follows the experiments and iterations behind these choices, showing how evaluations guide the next engineering decision.</p>
@@ -2100,14 +2092,6 @@ Le projet Tournesol est né de trois constats fondamentaux :</p>
 
 <p>The day closes by recognizing the women driving AI forward across research, engineering, and leadership. Awards, remarks, and a reception to close out the afternoon.</p>
 
-### Format exclusif IT for Business : Pièce de théâtre de l'IA agentique
-
-- Date: 1 December 2026
-- Time: 16:40–17:10
-- Room: Dattier 1
-- Conference: Disrupt AI
-- Type: Talk
-
 ### Networking & last demos
 
 - Date: 1 December 2026
@@ -2374,7 +2358,12 @@ The talk draws on Histoire culturelle de l’IA (CNRS Éditions, 2026).</p>
 - Room: Dragonnier 4
 - Conference: Les Rencontres de la DSI
 - Type: Panel discussion
-- Speakers: Sandy Dussottier, Benedetta Pastore
+- Speakers: Sandy Dussottier, Benedetta Pastore, York von Eichel‑Streiber
+
+<p>Contexte
+Les agents IA peuvent désormais agir directement sur les systèmes et les données. L'autonomie des agents crée un nouveau risque pour les entreprises.</p>
+<p>Objectif
+Adapter la cybersécurité à ces nouvelles capacités autonomes.</p>
 
 ### Building a European stack: moving the mountain
 
@@ -2453,14 +2442,19 @@ The result is a practical vision for AI-native computing grounded in decades of 
 
 <p>An open, audience-driven conversation about the future of no-code in the age of AI. We’d like to connect the no-code ecosystem with how people are actually building today: what’s changing, what still works, and what teams need.</p>
 
-### Faire face au déluge de vulnérabilités
+### Faire face au déluge des vulnérabilités
 
 - Date: 2 December 2026
 - Time: 10:20–11:10
 - Room: Dragonnier 4
 - Conference: Les Rencontres de la DSI
 - Type: Talk
-- Speakers: Anthony Di Prima
+- Speakers: Anthony Di Prima, Ali Djidjelli, Jean Capron
+
+<p>Contexte
+Le volume des vulnérabilités dépasse la capacité de traitement des équipes. Les nouveaux modèles d'IA détectent des failles jusque-là inaperçues.</p>
+<p>Objectif
+Prioriser les risques réellement critiques pour l'entreprise.</p>
 
 ### Building Europe's AI Capabilities: Open Models, AI Factory and AI for Science
 
@@ -2798,13 +2792,19 @@ Originally designed for memorization with the initial release of Baguettotron (N
 
 <p>Organized around a series of questions “how do we build the bundles demand needs”, “what’s in scope”, “the business case”, “joint procurement”, everyone can participate but we will create smaller panels to discuss each topic.</p>
 
-### IA : Quel futur pour le secteur banques / assurances ?
+### Quelle place pour l'IA dans le futur de l'assurance ?
 
 - Date: 2 December 2026
 - Time: 11:30–12:20
 - Room: Dragonnier 4
 - Conference: Les Rencontres de la DSI
 - Type: Panel discussion
+- Speakers: Philippe Cuvelier, Aurélien Lagier
+
+<p>Contexte
+L'IA automatise désormais les processus métiers et les décisions financières complexes, et transforme la relation avec l'utilisateur.</p>
+<p>Objectif
+Maîtriser ces évolutions pour transformer les services tout en garantissant sécurité et conformité.</p>
 
 ### Adecco × Sopht : retour d’expérience sur une démarche Green IT qui tient la route
 
@@ -3573,7 +3573,12 @@ Karima Rafes dressera le constat du Web actuel, puis proposera d'imaginer un aut
 - Room: Dragonnier 4
 - Conference: Les Rencontres de la DSI
 - Type: Panel discussion
-- Speakers: Hugues de Maussion, Stéphane Brovadan, Florent Tournois, François Fleutiaux
+- Speakers: Hugues de Maussion, Stéphane Brovadan, Florent Tournois, François Fleutiaux, Cherif Amy
+
+<p>Contexte
+Les dépendances technologiques deviennent un enjeu majeur de continuité d'activité.</p>
+<p>Objectif
+Renforcer la résilience sans freiner l'innovation.</p>
 
 ### The enterprise AI leaders' circle
 
@@ -3866,7 +3871,7 @@ vertical markets, and what each of them needs from builders.</p>
 - Room: Dragonnier 4
 - Conference: Les Rencontres de la DSI
 - Type: Talk
-- Speakers: Michael Alimi
+- Speakers: Michael Alimi, Loic Moisand, Pierre Fournier
 
 ### European Commission’s vision for Open Source and Tech Sovereignty
 
@@ -5783,6 +5788,20 @@ How do we translate regulatory accountability into architectural patterns?</p>
 <p>And how do we bridge the gap between governance language and data-layer implementation?</p>
 <p>This session explores how to structure resilience as a strategic capability — one that is designed, measured, tested, and owned.</p>
 
+### Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI
+
+- Date: 3 December 2026
+- Time: 10:15–10:40
+- Room: Baobab 3
+- Conference: Apidays
+- Track: New Paradigms
+- Type: Talk
+- Speakers: Matthias Biehl
+
+<p>Your AI investments are delivering results but not consistently, and not at the scale you expected. The gap between the demo and production almost always comes down to the same root cause: the model doesn't know enough about your business at the moment it needs to act.</p>
+<p>Context engineering, the practice of designing what enterprise data an AI system has access to, when, and in what form is the most important and least understood discipline in enterprise AI today. The teams quietly building reliable AI systems are winning by getting the right enterprise data in front of the model at the right moment.</p>
+<p>In this session, we'll break down what context engineering actually is, why it's an architecture decision and not a prompting technique, and how to think about the two fundamental patterns, static injected context and dynamic live retrieval via tools like MCP. You'll leave with a clear mental model for diagnosing and building context for your enterprise  that holds up in production.</p>
+
 ### Taking the risk out of AI-written software, without slowing down
 
 - Date: 3 December 2026
@@ -6779,16 +6798,16 @@ blob/main/README.md</p>
 <p>However, CryptPad lacks interoperability for the moment. If it’s possible to export your document (and thus be responsible of the confidentiality of the document once decrypted and stored locally), it’s not possible yet to collaborate and exchange documents between CryptPad instances. This issue is to be addressed within the SuperStack consortium which aims at providing a fully-fledged ecosystem of open-source applications that work together.</p>
 <p>In this talk, I will present the collaborative office suite CryptPad and how it works, and the future developments within the SuperStack consortium.</p>
 
-### How we replaced Webflow with Claude
+### Inside a podcast automation stack, and how to industrialise it
 
 - Date: 3 December 2026
 - Time: 12:30–12:50
 - Room: Dragonnier 3
 - Conference: Build It Summit Paris 2026
 - Type: Talk
-- Speakers: Alexandre Calvez
+- Speakers: Bruno Soulez
 
-<p>A marketing team with no engineers dropped Webflow and its agency for Claude Code, Storybook and Vercel. The site went from 100 to 1,500+ pages in 4 languages, and the agency bill from €3.2k a month to zero. This session covers the stack, the brief-to-page workflow and the mistakes to avoid.</p>
+<p>Bruno Soulez has been coding since he was 12 and has spent the last seven years creating content, as creator and host of the If This Then Dev podcast. In this session he opens up the automation environment he has built around the podcast, and shows how he is now industrialising those automations with Hey Regis.</p>
 
 ### Why MCP Needs an OpenAPI Moment
 
@@ -6877,20 +6896,6 @@ blob/main/README.md</p>
 - Speakers: Emna Trigui
 
 <p>I wand to contribute at rond table our workshop session at french about differents topic around API use Case at DIS, API future in the IA Agent area.</p>
-
-### Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI
-
-- Date: 3 December 2026
-- Time: 12:30–12:55
-- Room: Baobab 3
-- Conference: Apidays
-- Track: New Paradigms
-- Type: Talk
-- Speakers: Matthias Biehl
-
-<p>Your AI investments are delivering results but not consistently, and not at the scale you expected. The gap between the demo and production almost always comes down to the same root cause: the model doesn't know enough about your business at the moment it needs to act.</p>
-<p>Context engineering, the practice of designing what enterprise data an AI system has access to, when, and in what form is the most important and least understood discipline in enterprise AI today. The teams quietly building reliable AI systems are winning by getting the right enterprise data in front of the model at the right moment.</p>
-<p>In this session, we'll break down what context engineering actually is, why it's an architecture decision and not a prompting technique, and how to think about the two fundamental patterns, static injected context and dynamic live retrieval via tools like MCP. You'll leave with a clear mental model for diagnosing and building context for your enterprise  that holds up in production.</p>
 
 ### Sovereign by Design: Running Agent and Inference Traffic on a Control Plane You Own
 
@@ -7690,16 +7695,16 @@ Weblate is a proud member of SUPERstack.</p>
 
 <p>Annonce des lauréats du Sustainable Digital Challenge et remise des prix, avec photo des équipes. Organisé par The Green Compagnon.</p>
 
-### Inside a podcast automation stack, and how to industrialise it
+### How we replaced Webflow with Claude
 
 - Date: 3 December 2026
 - Time: 14:55–15:15
 - Room: Dragonnier 3
 - Conference: Build It Summit Paris 2026
 - Type: Talk
-- Speakers: Bruno Soulez
+- Speakers: Alexandre Calvez
 
-<p>Bruno Soulez has been coding since he was 12 and has spent the last seven years creating content, as creator and host of the If This Then Dev podcast. In this session he opens up the automation environment he has built around the podcast, and shows how he is now industrialising those automations with Hey Regis.</p>
+<p>A marketing team with no engineers dropped Webflow and its agency for Claude Code, Storybook and Vercel. The site went from 100 to 1,500+ pages in 4 languages, and the agency bill from €3.2k a month to zero. This session covers the stack, the brief-to-page workflow and the mistakes to avoid.</p>
 
 ### Beyond Prototypes: Building Enterprise-scale Agentic Systems
 

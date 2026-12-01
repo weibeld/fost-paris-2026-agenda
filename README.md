@@ -2,7 +2,7 @@
 
 Copy of the full list of sessions and speakers of [FOST Paris 2026](https://joinfost.io/events/paris#agenda) (1-3 December 2026) as JSON and Markdown files.
 
-> **Last update:** 2026-12-01T12:41:34+01:00
+> **Last update:** 2026-12-01T15:50:02+01:00
 
 ## Data files
 

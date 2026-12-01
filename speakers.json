@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-01T12:41:34+01:00",
+  "extracted_at": "2026-12-01T15:50:02+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -435,8 +435,8 @@
         {
           "title": "How we replaced Webflow with Claude",
           "date": "2026-12-03",
-          "start": "12:30",
-          "end": "12:50"
+          "start": "14:55",
+          "end": "15:15"
         }
       ]
     },
@@ -564,6 +564,21 @@
           "date": "2026-12-03",
           "start": "12:30",
           "end": "12:55"
+        }
+      ]
+    },
+    {
+      "name": "Ali Djidjelli",
+      "jobtitle": "Senior Solutions Engineer",
+      "company": "Acronis",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7000/conversions/7df2de5d-05c8-45bd-b383-1a2883970e2b-square.jpg?v=1796131431",
+      "sessions": [
+        {
+          "title": "Faire face au déluge des vulnérabilités",
+          "date": "2026-12-02",
+          "start": "10:20",
+          "end": "11:10"
         }
       ]
     },
@@ -1031,7 +1046,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6645/conversions/90a0ebcc-7b2d-4ca5-a713-0b24889dd055-square.jpg?v=1795690852",
       "sessions": [
         {
-          "title": "Faire face au déluge de vulnérabilités",
+          "title": "Faire face au déluge des vulnérabilités",
           "date": "2026-12-02",
           "start": "10:20",
           "end": "11:10"
@@ -1460,6 +1475,21 @@
           "date": "2026-12-02",
           "start": "11:20",
           "end": "12:00"
+        }
+      ]
+    },
+    {
+      "name": "Aurélien Lagier",
+      "jobtitle": "COO",
+      "company": "Facyle",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7003/conversions/08953945-d27c-42a0-8bef-e279a72742a4-square.jpg?v=1796131771",
+      "sessions": [
+        {
+          "title": "Quelle place pour l'IA dans le futur de l'assurance ?",
+          "date": "2026-12-02",
+          "start": "11:30",
+          "end": "12:20"
         }
       ]
     },
@@ -1911,8 +1941,8 @@
         {
           "title": "Inside a podcast automation stack, and how to industrialise it",
           "date": "2026-12-03",
-          "start": "14:55",
-          "end": "15:15"
+          "start": "12:30",
+          "end": "12:50"
         }
       ]
     },
@@ -2239,6 +2269,21 @@
           "date": "2026-12-02",
           "start": "16:30",
           "end": "17:10"
+        }
+      ]
+    },
+    {
+      "name": "Cherif Amy",
+      "jobtitle": "Partner Account Manager",
+      "company": "OVHcloud",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7004/conversions/2e8f73e9-702a-49c7-b4ba-b3ab4b188d17-square.jpg?v=1796132401",
+      "sessions": [
+        {
+          "title": "Souveraineté numérique et résilience stratégique",
+          "date": "2026-12-02",
+          "start": "14:00",
+          "end": "14:50"
         }
       ]
     },
@@ -5039,12 +5084,6 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6464/conversions/456db669-dac0-4ca0-b195-d4245487410d-square.jpg?v=1795690861",
       "sessions": [
         {
-          "title": "Building Jarvis: The Art of Harness Engineering",
-          "date": "2026-12-01",
-          "start": "15:30",
-          "end": "15:55"
-        },
-        {
           "title": "Building with agents, building agents",
           "date": "2026-12-03",
           "start": "11:20",
@@ -5430,6 +5469,21 @@
       ]
     },
     {
+      "name": "Jean Capron",
+      "jobtitle": "IT Risk Officer & CISO - PF IT Corp",
+      "company": "BNP Paribas Personal Finance",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7001/conversions/0bd101a5-49a8-4fa5-86f5-4247ddf48a4d-square.jpg?v=1796131521",
+      "sessions": [
+        {
+          "title": "Faire face au déluge des vulnérabilités",
+          "date": "2026-12-02",
+          "start": "10:20",
+          "end": "11:10"
+        }
+      ]
+    },
+    {
       "name": "Jean Cattan",
       "jobtitle": "Responsable de la Démarche Nationale",
       "company": "Café IA",
@@ -5746,7 +5800,14 @@
       "company": "Twin",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6900/conversions/2c37d912-2b79-40a4-aa2f-39b90e7ecd60-square.jpg?v=1795699435",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Cutting our LLM costs by moving to open-weight models and running our own inference",
+          "date": "2026-12-01",
+          "start": "15:30",
+          "end": "15:55"
+        }
+      ]
     },
     {
       "name": "Joep Piscaer",
@@ -7053,7 +7114,14 @@
       "company": "Ockhame",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6878/conversions/b154b6a9-2286-4d81-bdf4-fd905fd753e0-square.jpg?v=1795690961",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Comment l'IA répond aux défis de la dette technique",
+          "date": "2026-12-02",
+          "start": "14:50",
+          "end": "15:40"
+        }
+      ]
     },
     {
       "name": "Loubna Ben Allal",
@@ -7743,8 +7811,8 @@
         {
           "title": "Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI",
           "date": "2026-12-03",
-          "start": "12:30",
-          "end": "12:55"
+          "start": "10:15",
+          "end": "10:40"
         }
       ]
     },
@@ -9441,6 +9509,21 @@
       ]
     },
     {
+      "name": "Philippe Cuvelier",
+      "jobtitle": "DSI",
+      "company": "COVEA",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7002/conversions/12f9620a-e73d-47b0-a6dc-aeb68dd3fdb8-square.jpg?v=1796131661",
+      "sessions": [
+        {
+          "title": "Quelle place pour l'IA dans le futur de l'assurance ?",
+          "date": "2026-12-02",
+          "start": "11:30",
+          "end": "12:20"
+        }
+      ]
+    },
+    {
       "name": "Pieke Hezemans",
       "jobtitle": "Project Advisor Public Affairs & Online Communication",
       "company": "Dutch National Coalition for Sustainable Digitalisation",
@@ -9525,6 +9608,21 @@
       "bio": "Pierre-Elie Zipilivan is the co-founder and CEO of Plusmo Protect, providing cutting-edge fraud-prevention solutions powered by Open Gateway APIs . With over 15 years of experience in the telecommunications and IT industry as consultant and entrepreneur, I have a deep expertise in operator challenges and network-driven services.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/5042/conversions/fbdff4b0-3345-458a-afd9-6e3ebafb5914-square.jpg?v=1795690824",
       "sessions": []
+    },
+    {
+      "name": "Pierre Fournier",
+      "jobtitle": "Business Development Director",
+      "company": "HSO",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7005/conversions/9964106f-b518-4a5d-8947-0ef8b5cebc0a-square.jpg?v=1796132942",
+      "sessions": [
+        {
+          "title": "Comment l'IA répond aux défis de la dette technique",
+          "date": "2026-12-02",
+          "start": "14:50",
+          "end": "15:40"
+        }
+      ]
     },
     {
       "name": "Pierre Krajewski",
@@ -12405,6 +12503,21 @@
           "date": "2026-12-01",
           "start": "10:10",
           "end": "10:40"
+        }
+      ]
+    },
+    {
+      "name": "York von Eichel‑Streiber",
+      "jobtitle": "Product Marketing Manager",
+      "company": "NinjaOne",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6999/conversions/111bdd15-ab79-4015-8509-56aee3227601-square.jpg?v=1796130970",
+      "sessions": [
+        {
+          "title": "Quand l’IA agentique pousse à repenser la sécurité",
+          "date": "2026-12-02",
+          "start": "09:30",
+          "end": "10:20"
         }
       ]
     },

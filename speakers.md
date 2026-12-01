@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-12-01T12:41:34+01:00
+> Last update: 2026-12-01T15:50:02+01:00
 
 All times are local Paris time.
 
@@ -209,7 +209,7 @@ Community leader and CNCF ambassador, Alessandro has spent the last few years bu
 - Job title: Chief Brand Officer
 - Company: Allo
 - Sessions:
-  - How we replaced Webflow with Claude (3 December 2026, 12:30–12:50)
+  - How we replaced Webflow with Claude (3 December 2026, 14:55–15:15)
 
 ### Alexandre Cormeraie
 
@@ -278,6 +278,13 @@ Alexia Boulot is SVP Product at Scaleway, the European cloud provider. She speak
 - Company: Ledger
 - Sessions:
   - Less Status, More Signal: How AI Agents Changed Delivery Management (3 December 2026, 12:30–12:55)
+
+### Ali Djidjelli
+
+- Job title: Senior Solutions Engineer
+- Company: Acronis
+- Sessions:
+  - Faire face au déluge des vulnérabilités (2 December 2026, 10:20–11:10)
 
 ### Amandine Dugrain
 
@@ -532,7 +539,7 @@ Annie Talvasto is an award-winning international technology speaker and leader. 
 - Job title: RSSI Industriel
 - Company: Orano
 - Sessions:
-  - Faire face au déluge de vulnérabilités (2 December 2026, 10:20–11:10)
+  - Faire face au déluge des vulnérabilités (2 December 2026, 10:20–11:10)
 
 ### Anthony Viard
 
@@ -770,6 +777,13 @@ Head of Engineering for AI Core at Back Market (B Corp). Builds production AI an
 - Sessions:
   - Ethique de l'IA dans les traditions chrétienne et bouddhiste (2 December 2026, 11:20–12:00)
 
+### Aurélien Lagier
+
+- Job title: COO
+- Company: Facyle
+- Sessions:
+  - Quelle place pour l'IA dans le futur de l'assurance ? (2 December 2026, 11:30–12:20)
+
 ### Axel Colin De Verdière
 
 - Job title: Engineering Director
@@ -996,7 +1010,7 @@ Bruno lives in Barcelona. In 2024, where he runs the community server for his ne
 - Job title: Podcast host
 - Company: If This Then Dev
 - Sessions:
-  - Inside a podcast automation stack, and how to industrialise it (3 December 2026, 14:55–15:15)
+  - Inside a podcast automation stack, and how to industrialise it (3 December 2026, 12:30–12:50)
 
 Bruno Soulez hosts If This Then Dev (IFTTD), the French-language podcast for developers. He has been coding since the age of 12 and has 30 years of software development behind him, including CTO roles at startups such as Auction.fr.
 
@@ -1158,6 +1172,13 @@ Marketing & Customer Experience Director for 5 years, she leverages her skills r
 His motto: ""Make the Difference"" by always allowing himself a step aside, a renewal of codes and a touch of humor in all circumstances.
 Charlotte transforms her management and her profession thanks to AI with the desire to onboard all of her teams, an incredible human challenge done with passion.
 At the same time, she is a sponsor in the context of the Lycées de la Réussite for a BTS class to support them in their personal development ambitions.
+
+### Cherif Amy
+
+- Job title: Partner Account Manager
+- Company: OVHcloud
+- Sessions:
+  - Souveraineté numérique et résilience stratégique (2 December 2026, 14:00–14:50)
 
 ### Chloé Fournier
 
@@ -2641,7 +2662,6 @@ Software development is my passion and I have been able to make it my life. As a
 - Job title: Founder and CEO
 - Company: Twin
 - Sessions:
-  - Building Jarvis: The Art of Harness Engineering (1 December 2026, 15:30–15:55)
   - Building with agents, building agents (3 December 2026, 11:20–11:55)
 
 ### Hugues de Maussion
@@ -2850,6 +2870,13 @@ Being associated with the industry since 2012, I have worked as a Developer, Lea
 
 I have been thanked for my work around automation of processes allowing the companies to greatly increase the efficiency of their workflows while improving the developer experience and the quality in the final product. My colleagues know me as a good communicator who likes to use an interactive approach for understanding the requirements and solving problems of varied scope.Working with a plethora of roles - both technical and business - such as lead architect, staff engineer, project manager and CxO but also legal team I have been able to develop keen eyes for various technicalities which helped me in maximizing our products impact's for our customers.
 
+### Jean Capron
+
+- Job title: IT Risk Officer & CISO - PF IT Corp
+- Company: BNP Paribas Personal Finance
+- Sessions:
+  - Faire face au déluge des vulnérabilités (2 December 2026, 10:20–11:10)
+
 ### Jean Cattan
 
 - Job title: Responsable de la Démarche Nationale
@@ -3016,6 +3043,8 @@ Jesús Vallejo leads the API department at CloudAPPi, combining his background a
 
 - Job title: Founder & CTO
 - Company: Twin
+- Sessions:
+  - Cutting our LLM costs by moving to open-weight models and running our own inference (1 December 2026, 15:30–15:55)
 
 ### Joep Piscaer
 
@@ -3717,6 +3746,8 @@ Lizzie serves developers in the Bay Area and beyond on Entire's developer relati
 
 - Job title: CEO
 - Company: Ockhame
+- Sessions:
+  - Comment l'IA répond aux défis de la dette technique (2 December 2026, 14:50–15:40)
 
 ### Loubna Ben Allal
 
@@ -4086,7 +4117,7 @@ I love it even more if the language I use is named after a small Island in the B
 - Job title: A(P)I Strategist
 - Company: API-University.com
 - Sessions:
-  - Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI (3 December 2026, 12:30–12:55)
+  - Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI (3 December 2026, 10:15–10:40)
 
 Matthias is a techie at heart with a background in APIs, AI, security and software engineering. He has led large-scale API initiatives in both business and technology roles. Nowadays, he uses his technical background to help companies define their digital strategy, execute their transformation agendas, and bring innovations to the market. Matthias publishes a blog on APIs, is the author of several books on APIs, and regularly speaks at technology conferences.
 
@@ -4962,6 +4993,13 @@ Managing Director of AREP, the SNCF group's architecture and engineering agency.
 - Sessions:
   - Your IMU is mine (1 December 2026, 14:30–14:35)
 
+### Philippe Cuvelier
+
+- Job title: DSI
+- Company: COVEA
+- Sessions:
+  - Quelle place pour l'IA dans le futur de l'assurance ? (2 December 2026, 11:30–12:20)
+
 ### Pieke Hezemans
 
 - Job title: Project Advisor Public Affairs & Online Communication
@@ -5003,6 +5041,13 @@ Pierre-Carl Langlais est un chercheur en intelligence artificielle, co-fondateur
 - Company: PlusmoProtect
 
 Pierre-Elie Zipilivan is the co-founder and CEO of Plusmo Protect, providing cutting-edge fraud-prevention solutions powered by Open Gateway APIs . With over 15 years of experience in the telecommunications and IT industry as consultant and entrepreneur, I have a deep expertise in operator challenges and network-driven services.
+
+### Pierre Fournier
+
+- Job title: Business Development Director
+- Company: HSO
+- Sessions:
+  - Comment l'IA répond aux défis de la dette technique (2 December 2026, 14:50–15:40)
 
 ### Pierre Krajewski
 
@@ -6503,6 +6548,13 @@ Yoann leads delivery programs that help Acquia customers plan, build, and run th
 - Company: BELIEVE
 - Sessions:
   - 4 CDO Pitchs (1 December 2026, 10:10–10:40)
+
+### York von Eichel‑Streiber
+
+- Job title: Product Marketing Manager
+- Company: NinjaOne
+- Sessions:
+  - Quand l’IA agentique pousse à repenser la sécurité (2 December 2026, 09:30–10:20)
 
 ### Yossi Eliaz
 

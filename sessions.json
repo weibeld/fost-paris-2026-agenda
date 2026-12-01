@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-01T12:41:34+01:00",
+  "extracted_at": "2026-12-01T15:50:02+01:00",
   "timezone": "Europe/Paris",
   "sessions": [
     {
@@ -3763,23 +3763,6 @@
       "description": "<p>For last years, the &quot;European alternative to the US digital workplace&quot; was a slide in a presentation, not a product you could install. That has changed.</p>\n<p>Twake.ai is an open source, AI-first collaborative suite: mail, chat, drive, documents and meetings. It now runs in production at a scale that answers the question. In France, ANFSI uses it for the internal security forces. The governments of Mauritius and Mongolia have adopted it as national infrastructure. And through LINAGORA's open source framework agreement with CANUT, every French local authority, health service, school can now order it and migrate through a standard public purchasing channel. This removes the procurement barrier that stopped most sovereignty projects before they even started.</p>\n<p>The second half of the talk looks forward. We are making Twake.ai agentic. Agents work across mail, documents, tasks and business systems inside the customer's own tenant, under the organization's own rules, on European models. This is not one more AI assistant in your inbox. It is a move from the augmented user to the orchestrated organization, and it is the first time a sovereign stack can lead instead of follow.</p>\n<p>I will share real numbers, real limits, and what we provide today to our customers.</p>"
     },
     {
-      "id": "3deea129-5afe-48d1-949d-f86d45350521",
-      "title": "3 Ateliers fournisseurs",
-      "type": "Talk",
-      "date": "2026-12-01",
-      "start": "15:10",
-      "end": "16:00",
-      "rooms": [
-        "Dattier 1"
-      ],
-      "conferences": [
-        "Disrupt AI"
-      ],
-      "tracks": [],
-      "speakers": [],
-      "description": ""
-    },
-    {
       "id": "ef24661c-f1c4-496f-bf2c-146c46b65b3a",
       "title": "Secure Low-Latency Video & C2",
       "type": "Talk",
@@ -3875,7 +3858,7 @@
     },
     {
       "id": "bdb06476-9e15-4c6b-ac5c-ce8c2fe44e39",
-      "title": "Building Jarvis: The Art of Harness Engineering",
+      "title": "Cutting our LLM costs by moving to open-weight models and running our own inference",
       "type": "Talk",
       "date": "2026-12-01",
       "start": "15:30",
@@ -3891,8 +3874,8 @@
       ],
       "speakers": [
         {
-          "name": "Hugo Mercier",
-          "jobtitle": "Founder and CEO",
+          "name": "Joao Justi",
+          "jobtitle": "Founder & CTO",
           "company": "Twin"
         }
       ],
@@ -4531,23 +4514,6 @@
       "description": "<p>The day closes by recognizing the women driving AI forward across research, engineering, and leadership. Awards, remarks, and a reception to close out the afternoon.</p>"
     },
     {
-      "id": "4f559705-da3d-41ab-8029-27df55491b5e",
-      "title": "Format exclusif IT for Business : Pièce de théâtre de l'IA agentique",
-      "type": "Talk",
-      "date": "2026-12-01",
-      "start": "16:40",
-      "end": "17:10",
-      "rooms": [
-        "Dattier 1"
-      ],
-      "conferences": [
-        "Disrupt AI"
-      ],
-      "tracks": [],
-      "speakers": [],
-      "description": ""
-    },
-    {
       "id": "7320dc02-ef25-4a54-b3cb-268118f15fb3",
       "title": "Networking & last demos",
       "type": "Talk",
@@ -5140,9 +5106,14 @@
           "name": "Benedetta Pastore",
           "jobtitle": "RSSI France - BISO entity",
           "company": "BOUYGUES CONSTRUCTION"
+        },
+        {
+          "name": "York von Eichel‑Streiber",
+          "jobtitle": "Product Marketing Manager",
+          "company": "NinjaOne"
         }
       ],
-      "description": ""
+      "description": "<p>Contexte\nLes agents IA peuvent désormais agir directement sur les systèmes et les données. L'autonomie des agents crée un nouveau risque pour les entreprises.</p>\n<p>Objectif\nAdapter la cybersécurité à ces nouvelles capacités autonomes.</p>"
     },
     {
       "id": "f9b309d4-6e9b-43c9-908b-1d855058d890",
@@ -5369,7 +5340,7 @@
     },
     {
       "id": "1f10e23b-8d20-475b-bc3a-d0a6d64efe5a",
-      "title": "Faire face au déluge de vulnérabilités",
+      "title": "Faire face au déluge des vulnérabilités",
       "type": "Talk",
       "date": "2026-12-02",
       "start": "10:20",
@@ -5386,9 +5357,19 @@
           "name": "Anthony Di Prima",
           "jobtitle": "RSSI Industriel",
           "company": "Orano"
+        },
+        {
+          "name": "Ali Djidjelli",
+          "jobtitle": "Senior Solutions Engineer",
+          "company": "Acronis"
+        },
+        {
+          "name": "Jean Capron",
+          "jobtitle": "IT Risk Officer & CISO - PF IT Corp",
+          "company": "BNP Paribas Personal Finance"
         }
       ],
-      "description": ""
+      "description": "<p>Contexte\nLe volume des vulnérabilités dépasse la capacité de traitement des équipes. Les nouveaux modèles d'IA détectent des failles jusque-là inaperçues.</p>\n<p>Objectif\nPrioriser les risques réellement critiques pour l'entreprise.</p>"
     },
     {
       "id": "4c28851a-df64-4775-bd49-09865afff68b",
@@ -6194,7 +6175,7 @@
     },
     {
       "id": "e899d4e6-e325-4653-b5e1-8b76d38b2b6e",
-      "title": "IA : Quel futur pour le secteur banques / assurances ?",
+      "title": "Quelle place pour l'IA dans le futur de l'assurance ?",
       "type": "Panel discussion",
       "date": "2026-12-02",
       "start": "11:30",
@@ -6206,8 +6187,19 @@
         "Les Rencontres de la DSI"
       ],
       "tracks": [],
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        {
+          "name": "Philippe Cuvelier",
+          "jobtitle": "DSI",
+          "company": "COVEA"
+        },
+        {
+          "name": "Aurélien Lagier",
+          "jobtitle": "COO",
+          "company": "Facyle"
+        }
+      ],
+      "description": "<p>Contexte\nL'IA automatise désormais les processus métiers et les décisions financières complexes, et transforme la relation avec l'utilisateur.</p>\n<p>Objectif\nMaîtriser ces évolutions pour transformer les services tout en garantissant sécurité et conformité.</p>"
     },
     {
       "id": "f54feb07-1e52-4d4a-8c4a-89b538b45e42",
@@ -7895,9 +7887,14 @@
           "name": "François Fleutiaux",
           "jobtitle": "CEO",
           "company": "Euromed, Inetum"
+        },
+        {
+          "name": "Cherif Amy",
+          "jobtitle": "Partner Account Manager",
+          "company": "OVHcloud"
         }
       ],
-      "description": ""
+      "description": "<p>Contexte\nLes dépendances technologiques deviennent un enjeu majeur de continuité d'activité.</p>\n<p>Objectif\nRenforcer la résilience sans freiner l'innovation.</p>"
     },
     {
       "id": "e5e72cd1-591e-4ae5-a4f6-c6fdda553d59",
@@ -8536,6 +8533,16 @@
           "name": "Michael Alimi",
           "jobtitle": "Directeur des Systèmes d’Information & Data — Global CIO",
           "company": "Baccarat"
+        },
+        {
+          "name": "Loic Moisand",
+          "jobtitle": "CEO",
+          "company": "Ockhame"
+        },
+        {
+          "name": "Pierre Fournier",
+          "jobtitle": "Business Development Director",
+          "company": "HSO"
         }
       ],
       "description": ""
@@ -12517,6 +12524,31 @@
       "description": "<p>A reflection on the alignment — or misalignment — between board-level risk governance and the architectural reality of data systems.\nRisk is discussed in boardrooms.\nResilience is implemented in systems.\nBut too often, the two operate in parallel universes.\nWhat does it mean to treat resilience not as a technical feature, but as a strategic discipline?\nHow do we translate regulatory accountability into architectural patterns?</p>\n<p>Where does operational resilience truly live — in policy documents, or in recovery-tested systems?</p>\n<p>And how do we bridge the gap between governance language and data-layer implementation?</p>\n<p>This session explores how to structure resilience as a strategic capability — one that is designed, measured, tested, and owned.</p>"
     },
     {
+      "id": "07952b5f-ca56-458d-8565-e7ee2f1fa345",
+      "title": "Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "10:15",
+      "end": "10:40",
+      "rooms": [
+        "Baobab 3"
+      ],
+      "conferences": [
+        "Apidays"
+      ],
+      "tracks": [
+        "New Paradigms"
+      ],
+      "speakers": [
+        {
+          "name": "Matthias Biehl",
+          "jobtitle": "A(P)I Strategist",
+          "company": "API-University.com"
+        }
+      ],
+      "description": "<p>Your AI investments are delivering results but not consistently, and not at the scale you expected. The gap between the demo and production almost always comes down to the same root cause: the model doesn't know enough about your business at the moment it needs to act.</p>\n<p>Context engineering, the practice of designing what enterprise data an AI system has access to, when, and in what form is the most important and least understood discipline in enterprise AI today. The teams quietly building reliable AI systems are winning by getting the right enterprise data in front of the model at the right moment.</p>\n<p>In this session, we'll break down what context engineering actually is, why it's an architecture decision and not a prompting technique, and how to think about the two fundamental patterns, static injected context and dynamic live retrieval via tools like MCP. You'll leave with a clear mental model for diagnosing and building context for your enterprise  that holds up in production.</p>"
+    },
+    {
       "id": "69e0a301-3ae4-4b6e-af65-64c132b17e84",
       "title": "Taking the risk out of AI-written software, without slowing down",
       "type": "Talk",
@@ -14508,8 +14540,8 @@
       "description": "<p>CryptPad is an European and Open-Source end-to-end encrypted collaborative office suite. It proposes in a web application, not only the usual office applications: spreadsheet, text processor, presentations, but also other tools such as privacy-friendly forms, kanbans for light project management, calendars, and more in an interface as familiar as possible.</p>\n<p>The main difference between CryptPad and other solution is its integration of cryptography from login to document editing. By doing this, it ensures the security of the collaboration against eavesdroppers (including the server hosting the data). In the case of sensitive documents that has to be stored in your own infrastructure, for which people from your infrastructure management should not have access to, it offers the best degree of confidentiality you can afford.</p>\n<p>However, CryptPad lacks interoperability for the moment. If it’s possible to export your document (and thus be responsible of the confidentiality of the document once decrypted and stored locally), it’s not possible yet to collaborate and exchange documents between CryptPad instances. This issue is to be addressed within the SuperStack consortium which aims at providing a fully-fledged ecosystem of open-source applications that work together.</p>\n<p>In this talk, I will present the collaborative office suite CryptPad and how it works, and the future developments within the SuperStack consortium.</p>"
     },
     {
-      "id": "74da5ffd-424e-41ba-911d-2e70f6c59ba6",
-      "title": "How we replaced Webflow with Claude",
+      "id": "7454f8d6-c874-48fc-82ab-aaf591582ba4",
+      "title": "Inside a podcast automation stack, and how to industrialise it",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "12:30",
@@ -14523,12 +14555,12 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Alexandre Calvez",
-          "jobtitle": "Chief Brand Officer",
-          "company": "Allo"
+          "name": "Bruno Soulez",
+          "jobtitle": "Podcast host",
+          "company": "If This Then Dev"
         }
       ],
-      "description": "<p>A marketing team with no engineers dropped Webflow and its agency for Claude Code, Storybook and Vercel. The site went from 100 to 1,500+ pages in 4 languages, and the agency bill from €3.2k a month to zero. This session covers the stack, the brief-to-page workflow and the mistakes to avoid.</p>"
+      "description": "<p>Bruno Soulez has been coding since he was 12 and has spent the last seven years creating content, as creator and host of the If This Then Dev podcast. In this session he opens up the automation environment he has built around the podcast, and shows how he is now industrialising those automations with Hey Regis.</p>"
     },
     {
       "id": "22fd354c-67c4-4f52-8fd8-dcd654ddb388",
@@ -14695,31 +14727,6 @@
         }
       ],
       "description": "<p>I wand to contribute at rond table our workshop session at french about differents topic around API use Case at DIS, API future in the IA Agent area.</p>"
-    },
-    {
-      "id": "07952b5f-ca56-458d-8565-e7ee2f1fa345",
-      "title": "Signal Over Noise: Context Engineering as the Architecture Discipline Behind Agentic Enterprise AI",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:30",
-      "end": "12:55",
-      "rooms": [
-        "Baobab 3"
-      ],
-      "conferences": [
-        "Apidays"
-      ],
-      "tracks": [
-        "New Paradigms"
-      ],
-      "speakers": [
-        {
-          "name": "Matthias Biehl",
-          "jobtitle": "A(P)I Strategist",
-          "company": "API-University.com"
-        }
-      ],
-      "description": "<p>Your AI investments are delivering results but not consistently, and not at the scale you expected. The gap between the demo and production almost always comes down to the same root cause: the model doesn't know enough about your business at the moment it needs to act.</p>\n<p>Context engineering, the practice of designing what enterprise data an AI system has access to, when, and in what form is the most important and least understood discipline in enterprise AI today. The teams quietly building reliable AI systems are winning by getting the right enterprise data in front of the model at the right moment.</p>\n<p>In this session, we'll break down what context engineering actually is, why it's an architecture decision and not a prompting technique, and how to think about the two fundamental patterns, static injected context and dynamic live retrieval via tools like MCP. You'll leave with a clear mental model for diagnosing and building context for your enterprise  that holds up in production.</p>"
     },
     {
       "id": "db1e46bb-f749-4d2a-89d3-6c0eb4a12d5b",
@@ -16371,8 +16378,8 @@
       "description": "<p>Annonce des lauréats du Sustainable Digital Challenge et remise des prix, avec photo des équipes. Organisé par The Green Compagnon.</p>"
     },
     {
-      "id": "7454f8d6-c874-48fc-82ab-aaf591582ba4",
-      "title": "Inside a podcast automation stack, and how to industrialise it",
+      "id": "74da5ffd-424e-41ba-911d-2e70f6c59ba6",
+      "title": "How we replaced Webflow with Claude",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "14:55",
@@ -16386,12 +16393,12 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Bruno Soulez",
-          "jobtitle": "Podcast host",
-          "company": "If This Then Dev"
+          "name": "Alexandre Calvez",
+          "jobtitle": "Chief Brand Officer",
+          "company": "Allo"
         }
       ],
-      "description": "<p>Bruno Soulez has been coding since he was 12 and has spent the last seven years creating content, as creator and host of the If This Then Dev podcast. In this session he opens up the automation environment he has built around the podcast, and shows how he is now industrialising those automations with Hey Regis.</p>"
+      "description": "<p>A marketing team with no engineers dropped Webflow and its agency for Claude Code, Storybook and Vercel. The site went from 100 to 1,500+ pages in 4 languages, and the agency bill from €3.2k a month to zero. This session covers the stack, the brief-to-page workflow and the mistakes to avoid.</p>"
     },
     {
       "id": "82d78baa-675d-4829-9ac9-5b72f8fa493e",
