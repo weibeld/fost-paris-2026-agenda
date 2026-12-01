@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-12-01T15:50:02+01:00
+> Last update: 2026-12-01T21:43:00+01:00
 
 All times are local Paris time.
 
@@ -138,6 +138,16 @@ Alongside engineering, she co-leads Capgemini's Essential Skills Mentorship Prog
 - Company: Scaleway
 - Sessions:
   - Workshop EuroStack: "how to" shift demand: bundled offers, priorities, building the business case, joint procurement (2 December 2026, 11:20–12:45)
+
+### Alberto Ceballos Perez
+
+- Job title: Computer engineer
+- Company: GFT
+- Sessions:
+  - No tool has ever fixed a testing problem (3 December 2026, 10:15–10:40)
+  - Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release (3 December 2026, 14:00–15:25)
+
+Computer engineer from Valencia. More than 25 years in IT, 20 of them at GFT, most of his career with Tier-1 banks from the US to Singapore. The last five years on test automation. Signs the release
 
 ### Aldrick Zappellini
 
@@ -485,6 +495,11 @@ Anna Logacheva has helped numerous marketing teams implement AI: Publicis, L'Or�
 - Company: Bridge API
 - Sessions:
   - MCP: is it a new API paradigm? From a connectivity layer to a distribution strategy. (3 December 2026, 11:30–11:55)
+
+### Anna Medan
+
+- Job title: Standardization Project Manager, Artificial Intelligence
+- Company: AFNOR
 
 ### Anna Shara
 
@@ -1475,6 +1490,13 @@ Java Champion, CNCF Ambassador & TAG DevEX Co-Chair, Microsoft MVP, Developer Ad
 
 Dau Phi Nguyen leads the Value Added Services strategy at Free – iliad Group, focusing on Open Gateway APIs and Business Messaging. He has extensive experience in the telecom industry, having worked for various manufacturers, aggregators, and operators in product and partnership management roles. Dau Phi holds an engineering degree from INPG - Grenoble.
 
+### David Chavalarias
+
+- Job title: Director of the Complex Systems
+- Company: Institute of Paris IdF
+- Sessions:
+  - 5 Minutes Away from a Better World: Is Data Portability the Last Bottleneck Before Social Media Digital Independence? (3 December 2026, 15:00–15:25)
+
 ### David Djaiz
 
 - Job title: CEO
@@ -1752,7 +1774,7 @@ Elie is an entrepreneur with 25+ years building and scaling B2B software in Fran
 - Job title: Deputy Executive Director
 - Company: European Citizen Action Service
 - Sessions:
-  - The European Techno-Democracy Coalition (3 December 2026, 16:25–16:50)
+  - The European Techno-Democracy Coalition (3 December 2026, 15:55–16:20)
 
 ### Elisabeth Eude
 
@@ -2025,6 +2047,7 @@ Ducker Carlisle’s Data & AI team offers a range of services to help companies 
 - Sessions:
   - The Easiest Path Wins: Earning Platform Adoption with DDD and Product Thinking (2 December 2026, 17:00–17:25)
   - Two Architects, One Mission: Rethinking How Systems Talk (3 December 2026, 12:30–12:55)
+  - Protocol Solved, Design Still Open: Domain-Driven Design for MCP Servers (3 December 2026, 14:00–14:25)
 
 Fabrizio Lazzaretti is a Senior Managing Consultant at Wavestone and CNCF Ambassador who bridges cutting-edge cloud-native technologies with enterprise architecture. As maintainer of the CloudEvents Rust SDK and co-author of Crafting Great APIs with Domain-Driven Design, he brings deep expertise in event-driven architecture, microservices, and AI product development to complex challenges. With 14 years in software architecture, development, and DevOps, he leads multiple engagements across industries, from event-driven platforms to AI initiatives, focused on aligning technology with business goals and closing the gap between business and IT.
 
@@ -2496,6 +2519,7 @@ Guillaume Thomas is VP Data at Younited, the European fintech specialising in in
 - Company: CIMPA PLM Services
 - Sessions:
   - Testing enterprise PLM APIs with Karate: 3DExperience, Aras and custom web services (3 December 2026, 12:00–12:25)
+  - Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release (3 December 2026, 14:00–15:25)
 
 ### Hajar Jebbouj
 
@@ -3342,7 +3366,6 @@ Kamil Kostrzewski is Co-Founder of ITSharkz, a Warsaw-based technology partner t
 - Company: Karate Labs
 - Sessions:
   - Opening remarks: who verifies the agents? (3 December 2026, 09:15–09:40)
-  - Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release (3 December 2026, 14:00–15:25)
   - Close: conclusions from the day (3 December 2026, 16:40–16:50)
 
 ### Karima Rafes
@@ -3917,7 +3940,7 @@ I wear multiple hats to do my best to achieve this "fabulous endeavor":
 - Job title: Senior Product Engineer
 - Company: HelloFresh
 - Sessions:
-  - Spec Driven Development (3 December 2026, 14:00–14:25)
+  - Spec Driven Development (3 December 2026, 11:30–11:55)
 
 Madeeha operates at the intersection of technical chaos and operational elegance. Driven by a relentless instinct for efficiency, her philosophy is straightforward: if you are solving a complex problem twice, you missed the pattern the first time. She has built her career transforming dense, tangled software ecosystems into clean, modular blueprints that teams can leverage indefinitely.
 
@@ -3972,6 +3995,8 @@ Mariam Hakobyan is the co-founder and CEO of Softr, the leading AI app builder f
 
 - Job title: AI & Healthcare | Founder
 - Company: Althenas
+- Sessions:
+  - Why women need half the seats at the AI table – lessons from the healthcare industry (2 December 2026, 10:00–10:30)
 
 ### Marie Paindavoine
 
@@ -4300,7 +4325,7 @@ Her focus today is simple: turning vision into strategy, strategy into transform
 - Job title: CEO
 - Company: Collabora Office
 - Sessions:
-  - Escaping Microsoft Office: The Good, The Bad, and the Ugly (3 December 2026, 15:55–16:20)
+  - Escaping Microsoft Office: The Good, The Bad, and the Ugly (3 December 2026, 16:25–16:50)
 
 ### Michal Valko
 
@@ -4955,6 +4980,7 @@ Petar is a Software Engineer at Unikraft, building Kubernetes integration for Un
 - Company: Karate Labs
 - Sessions:
   - Karate Agent: what an agent can actually verify, and what it cannot (3 December 2026, 09:45–10:10)
+  - Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release (3 December 2026, 14:00–15:25)
   - Live coding: fixing a broken test suite, from contract to E2E (3 December 2026, 15:55–16:40)
 
 Peter is recognized as one of the world’s top experts in test-automation. He brings 25 years of industry experience from which he has been in open source for the last 18 years. Peter was one of only 15 chosen by GitHub for a grant in India 2021.He has worked at Yahoo and Intuit. As part of the API platform leadership at Intuit, Peter created “Karate” – an open-source unified platform combining API testing, API performance testing, API mocks and UI testing. Since the first version of Karate was released six years ago, Karate has >1 million monthly downloads, is used by 415+ companies including 42 of the Fortune 500.He co-founded Karate Labs Inc. in 2021 to accelerate the adoption of Karate with the mission of making test automation fun and collaborative.
@@ -5009,14 +5035,22 @@ Managing Director of AREP, the SNCF group's architecture and engineering agency.
 
 As a project advisor for the Dutch National Coalition for Sustainable Digitalisation (NCDD), I focus on public affairs on a national level and coordinate the working group for European collaboration.
 
-### Pier-Jean Malindrino
+### Pier-Jean Malandrino
 
 - Job title: CTO
 - Company: Scub
 - Sessions:
+  - Self-hosted document extraction, served over API and MCP (3 December 2026, 11:00–11:25)
   - AI writes the code, so who writes the proof? E2E testing in AI-assisted development (3 December 2026, 11:30–11:55)
   - Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release (3 December 2026, 14:00–15:25)
   - Close: conclusions from the day (3 December 2026, 16:40–16:50)
+
+### Pierre Bruynaud
+
+- Job title: Data & AI Expert
+- Company: EOSC - European Open Science Cloud
+- Sessions:
+  - EOSC | European Open Science Cloud (3 December 2026, 16:25–16:50)
 
 ### Pierre Carl Langlais
 
@@ -5200,17 +5234,6 @@ The quest to increase knowledge is also an inherent quest to not decrease it. Ne
 - Sessions:
   - Sustainable Digital Value Chains: How Enterprise Architecture Enables IT Sustainability at Vodafone (3 December 2026, 12:40–13:00)
 
-### Ralph Hees
-
-- Job title: IT Architect
-- Company: ASML and Team Rockstars IT
-- Sessions:
-  - Your Own Kubernetes Cluster Without Vendor Lock-in (3 December 2026, 12:00–12:25)
-
-Ralph Hees is a seasoned software architect and lead developer with over 15 years of professional experience in designing and implementing cutting-edge software solutions. With a strong focus on safety, stability, performance, and robustness, Ralph has consistently delivered innovative and scalable systems across diverse industries, including aviation and public services.
-
-As a specialist in Java, cloud technologies, and distributed environments, Ralph leverages his deep knowledge of frameworks, languages, and architectural patterns to guide teams toward achieving their goals efficiently. His expertise spans software architecture, API development, database systems, and cloud-native applications.
-
 ### Ramya Chandrasekhar
 
 - Job title: AI Researcher
@@ -5374,6 +5397,8 @@ Romain Jacob is an ETH Zurich researcher studying the environmental impact of di
   - What does it take to make AI systemic @ scale? (2 December 2026, 12:45–13:00)
   - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
+Romain Taillade (Global CTO at Decathlon Digital): Based in Lille, France, he has served as Global Chief Technology Officer at Decathlon / Decathlon Digital since April 2025, following over 13 years with the company. Earlier in his career, he worked as a project leader at Cdiscount. His education includes a Master in Management (HR) from INSEEC, studies at Capilano University (Vancouver) and Metropolitan College of New York.
+
 ### Ronan Letoqueux
 
 - Job title: Réalisateur / Producteur
@@ -5523,6 +5548,8 @@ Samir Akarioh is a DevRel at Scalingo. Passionate about cloud, DevOps and genera
 
 - Job title: Evernex
 - Company: Sales Manager
+- Sessions:
+  - Extending IT hardware life: Evernex's circular IT playbook (3 December 2026, 14:25–14:50)
 
 Why replace hardware that still works? That's the question Samuel Forouhar, Sales Manager New Business at Evernex, helps IT teams answer. For 8 years, across Europe and Africa, he has helped them extend equipment life and cut costs.
 
@@ -5663,7 +5690,6 @@ Shawn Perritt is an award-winning international Brand Strategist, Creative Direc
 ### Siham Boutayeb
 
 - Job title: Sr Principal Solutions Engineer
-- Company: Odaseva
 - Sessions:
   - Risk is Governed. Data Resilience is Architected. (3 December 2026, 10:15–10:40)
 

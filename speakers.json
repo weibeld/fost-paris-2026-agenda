@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-01T15:50:02+01:00",
+  "extracted_at": "2026-12-01T21:43:00+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -284,6 +284,27 @@
           "date": "2026-12-02",
           "start": "11:20",
           "end": "12:45"
+        }
+      ]
+    },
+    {
+      "name": "Alberto Ceballos Perez",
+      "jobtitle": "Computer engineer",
+      "company": "GFT",
+      "bio": "Computer engineer from Valencia. More than 25 years in IT, 20 of them at GFT, most of his career with Tier-1 banks from the US to Singapore. The last five years on test automation. Signs the release",
+      "avatar": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzAwIDMwMCI+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxNiIgcnk9IjE2IiBmaWxsPSIjOWU0MmQ3Ii8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTIlIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIKICAgICAgICBmb250LXNpemU9IjY0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj4KICAgIEFQCjwvdGV4dD4KPC9zdmc+",
+      "sessions": [
+        {
+          "title": "No tool has ever fixed a testing problem",
+          "date": "2026-12-03",
+          "start": "10:15",
+          "end": "10:40"
+        },
+        {
+          "title": "Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release",
+          "date": "2026-12-03",
+          "start": "14:00",
+          "end": "15:25"
         }
       ]
     },
@@ -954,6 +975,14 @@
           "end": "11:55"
         }
       ]
+    },
+    {
+      "name": "Anna Medan",
+      "jobtitle": "Standardization Project Manager, Artificial Intelligence",
+      "company": "AFNOR",
+      "bio": "",
+      "avatar": "https://secure.gravatar.com/avatar/1ea7928c276ba3810b1f5e86d70a5f234d86435574a007ec1797420352be2f1d.jpg?s=120&d=mp&r=g",
+      "sessions": []
     },
     {
       "name": "Anna Shara",
@@ -2900,6 +2929,21 @@
       ]
     },
     {
+      "name": "David Chavalarias",
+      "jobtitle": "Director of the Complex Systems",
+      "company": "Institute of Paris IdF",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7006/conversions/c5338408-6ae0-4922-830f-02e407764de1-square.jpg?v=1796137692",
+      "sessions": [
+        {
+          "title": "5 Minutes Away from a Better World: Is Data Portability the Last Bottleneck Before Social Media Digital Independence?",
+          "date": "2026-12-03",
+          "start": "15:00",
+          "end": "15:25"
+        }
+      ]
+    },
+    {
       "name": "David Djaiz",
       "jobtitle": "CEO",
       "company": "Ascen Partners",
@@ -3404,8 +3448,8 @@
         {
           "title": "The European Techno-Democracy Coalition",
           "date": "2026-12-03",
-          "start": "16:25",
-          "end": "16:50"
+          "start": "15:55",
+          "end": "16:20"
         }
       ]
     },
@@ -3900,6 +3944,12 @@
           "date": "2026-12-03",
           "start": "12:30",
           "end": "12:55"
+        },
+        {
+          "title": "Protocol Solved, Design Still Open: Domain-Driven Design for MCP Servers",
+          "date": "2026-12-03",
+          "start": "14:00",
+          "end": "14:25"
         }
       ]
     },
@@ -4785,6 +4835,12 @@
           "date": "2026-12-03",
           "start": "12:00",
           "end": "12:25"
+        },
+        {
+          "title": "Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release",
+          "date": "2026-12-03",
+          "start": "14:00",
+          "end": "15:25"
         }
       ]
     },
@@ -6380,12 +6436,6 @@
           "end": "09:40"
         },
         {
-          "title": "Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release",
-          "date": "2026-12-03",
-          "start": "14:00",
-          "end": "15:25"
-        },
-        {
           "title": "Close: conclusions from the day",
           "date": "2026-12-03",
           "start": "16:40",
@@ -7408,8 +7458,8 @@
         {
           "title": "Spec Driven Development",
           "date": "2026-12-03",
-          "start": "14:00",
-          "end": "14:25"
+          "start": "11:30",
+          "end": "11:55"
         }
       ]
     },
@@ -7508,7 +7558,14 @@
       "company": "Althenas",
       "bio": "",
       "avatar": "https://secure.gravatar.com/avatar/34c68642435031d7bef5a0d04bb2ef610d67fb2915a8b227323d9d197f402d36.jpg?s=120&d=mp&r=g",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Why women need half the seats at the AI table – lessons from the healthcare industry",
+          "date": "2026-12-02",
+          "start": "10:00",
+          "end": "10:30"
+        }
+      ]
     },
     {
       "name": "Marie Paindavoine",
@@ -8188,8 +8245,8 @@
         {
           "title": "Escaping Microsoft Office: The Good, The Bad, and the Ugly",
           "date": "2026-12-03",
-          "start": "15:55",
-          "end": "16:20"
+          "start": "16:25",
+          "end": "16:50"
         }
       ]
     },
@@ -9441,6 +9498,12 @@
           "end": "10:10"
         },
         {
+          "title": "Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release",
+          "date": "2026-12-03",
+          "start": "14:00",
+          "end": "15:25"
+        },
+        {
           "title": "Live coding: fixing a broken test suite, from contract to E2E",
           "date": "2026-12-03",
           "start": "15:55",
@@ -9539,12 +9602,18 @@
       ]
     },
     {
-      "name": "Pier-Jean Malindrino",
+      "name": "Pier-Jean Malandrino",
       "jobtitle": "CTO",
       "company": "Scub",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4929/conversions/fd920476-9f9b-4618-8af1-72cf97230d20-square.jpg?v=1795690949",
       "sessions": [
+        {
+          "title": "Self-hosted document extraction, served over API and MCP",
+          "date": "2026-12-03",
+          "start": "11:00",
+          "end": "11:25"
+        },
         {
           "title": "AI writes the code, so who writes the proof? E2E testing in AI-assisted development",
           "date": "2026-12-03",
@@ -9561,6 +9630,21 @@
           "title": "Close: conclusions from the day",
           "date": "2026-12-03",
           "start": "16:40",
+          "end": "16:50"
+        }
+      ]
+    },
+    {
+      "name": "Pierre Bruynaud",
+      "jobtitle": "Data & AI Expert",
+      "company": "EOSC - European Open Science Cloud",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7007/conversions/ac87ecfa-f6bc-45d4-a498-67d49b25af01-square.jpg?v=1796138322",
+      "sessions": [
+        {
+          "title": "EOSC | European Open Science Cloud",
+          "date": "2026-12-03",
+          "start": "16:25",
           "end": "16:50"
         }
       ]
@@ -9934,21 +10018,6 @@
       ]
     },
     {
-      "name": "Ralph Hees",
-      "jobtitle": "IT Architect",
-      "company": "ASML and Team Rockstars IT",
-      "bio": "Ralph Hees is a seasoned software architect and lead developer with over 15 years of professional experience in designing and implementing cutting-edge software solutions. With a strong focus on safety, stability, performance, and robustness, Ralph has consistently delivered innovative and scalable systems across diverse industries, including aviation and public services.\n\nAs a specialist in Java, cloud technologies, and distributed environments, Ralph leverages his deep knowledge of frameworks, languages, and architectural patterns to guide teams toward achieving their goals efficiently. His expertise spans software architecture, API development, database systems, and cloud-native applications.",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6614/conversions/3435e0d3-8b9a-409d-ab3b-42d81b47d570-square.jpg?v=1795690988",
-      "sessions": [
-        {
-          "title": "Your Own Kubernetes Cluster Without Vendor Lock-in",
-          "date": "2026-12-03",
-          "start": "12:00",
-          "end": "12:25"
-        }
-      ]
-    },
-    {
       "name": "Ramya Chandrasekhar",
       "jobtitle": "AI Researcher",
       "company": "CNRS",
@@ -10242,8 +10311,8 @@
       "name": "Romain Taillade",
       "jobtitle": "Global CTO",
       "company": "Decathlon",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6747/conversions/398bf6c7-684d-4acb-b750-0d69637c9062-square.jpg?v=1795690877",
+      "bio": "Romain Taillade (Global CTO at Decathlon Digital): Based in Lille, France, he has served as Global Chief Technology Officer at Decathlon / Decathlon Digital since April 2025, following over 13 years with the company. Earlier in his career, he worked as a project leader at Cdiscount. His education includes a Master in Management (HR) from INSEEC, studies at Capilano University (Vancouver) and Metropolitan College of New York.",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7008/conversions/398bf6c7-684d-4acb-b750-0d69637c9062-square.jpg?v=1796140913",
       "sessions": [
         {
           "title": "What does it take to make AI systemic @ scale?",
@@ -10547,8 +10616,15 @@
       "jobtitle": "Evernex",
       "company": "Sales Manager",
       "bio": "Why replace hardware that still works? That's the question Samuel Forouhar, Sales Manager New Business at Evernex, helps IT teams answer. For 8 years, across Europe and Africa, he has helped them extend equipment life and cut costs.",
-      "avatar": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzAwIDMwMCI+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxNiIgcnk9IjE2IiBmaWxsPSIjOTFkNzQyIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTIlIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIKICAgICAgICBmb250LXNpemU9IjY0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj4KICAgIFNBCjwvdGV4dD4KPC9zdmc+",
-      "sessions": []
+      "avatar": "https://secure.gravatar.com/avatar/54ceb24ae9c25dd68435e02770cae7421c53600a97f074f311662cdd6fb0f116.jpg?s=120&d=mp&r=g",
+      "sessions": [
+        {
+          "title": "Extending IT hardware life: Evernex's circular IT playbook",
+          "date": "2026-12-03",
+          "start": "14:25",
+          "end": "14:50"
+        }
+      ]
     },
     {
       "name": "Samuel Gaus",
@@ -10822,7 +10898,7 @@
     {
       "name": "Siham Boutayeb",
       "jobtitle": "Sr Principal Solutions Engineer",
-      "company": "Odaseva",
+      "company": "",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/5229/conversions/1c4865fd-4bcb-4472-a387-3eb1005b4165-square.jpg?v=1795690949",
       "sessions": [

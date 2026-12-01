@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-01T15:50:02+01:00",
+  "extracted_at": "2026-12-01T21:43:00+01:00",
   "timezone": "Europe/Paris",
   "sessions": [
     {
@@ -5220,6 +5220,29 @@
       "description": "<p>What is the future of human thinking in an AI-native world? As intelligent machines become part of how we work, design, and make decisions, how can we use them to expand human capability and creativity?\nThinking with Machines revisits a longstanding idea in computing: machines should help people reason, explore, and decide, rather than simply automate outcomes. Building on the work of Vannevar Bush, J. C. R. Licklider, and Douglas Engelbart, this keynote explores what it means to design AI-native systems that treat machines as active partners in human reasoning.\nThrough engaging stories and practical examples, the talk introduces patterns for AI-guided exploration, collaborative problem-solving, and decision support. It shows how thoughtful interaction design can extend human judgment and strengthen creative thinking while preserving human agency.\nThe result is a practical vision for AI-native computing grounded in decades of research on human-machine collaboration and focused on making modern AI useful in complex, real-world work.</p>"
     },
     {
+      "id": "9a3e35bf-ef74-435b-a872-c738bb41e840",
+      "title": "Why women need half the seats at the AI table – lessons from the healthcare industry",
+      "type": "Keynote",
+      "date": "2026-12-02",
+      "start": "10:00",
+      "end": "10:30",
+      "rooms": [
+        "Dragonnier 6"
+      ],
+      "conferences": [
+        "GreenIO"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Marianne Allanic",
+          "jobtitle": "AI & Healthcare | Founder",
+          "company": "Althenas"
+        }
+      ],
+      "description": "<p>The way AI is built shapes how it is used, how well it performs, who can equally access its benefits, and what social and environmental impact it has. We'll explore this topic through examples from the healthcare industry, where design choices can be a matter of life and death. Why is AI so deeply shaped by human bias? And how can we address it? The answer starts with ensuring women get more than just a seat at the AI table.</p>"
+    },
+    {
       "id": "49b4b7ab-5fd9-43ac-9f45-3ddeb950e141",
       "title": "Shifting demand, integrating supply",
       "type": "Panel discussion",
@@ -7254,7 +7277,7 @@
           "company": "Decathlon"
         }
       ],
-      "description": ""
+      "description": "<p>In a business where speed has always been king, Decathlon runs across 70+ countries. AI can be our best employee — or our worst. What keeps us in the race? Coherence. Let's explore the recipes that keep us coherent at scale.</p>\n<p>In Tech in the Age of AI, I'll share how we:\n→ decentralize, because our scale demands it\n→ industrialize knowledge first\n→ build platforms before deploying agents\n→ separate intent from execution\n→ let observability emerge instead of imposing it</p>"
     },
     {
       "id": "233bcf2f-c65a-4151-af90-088e7ef525fd",
@@ -7310,7 +7333,8 @@
         "Acacia 1/2"
       ],
       "conferences": [
-        "Build It Summit Paris 2026"
+        "Build It Summit Paris 2026",
+        "GenerationAI"
       ],
       "tracks": [],
       "speakers": [
@@ -7935,7 +7959,8 @@
         "Acacia 1/2"
       ],
       "conferences": [
-        "Build It Summit Paris 2026"
+        "Build It Summit Paris 2026",
+        "GenerationAI"
       ],
       "tracks": [],
       "speakers": [
@@ -8322,7 +8347,8 @@
         "Acacia 1/2"
       ],
       "conferences": [
-        "Build It Summit Paris 2026"
+        "Build It Summit Paris 2026",
+        "GenerationAI"
       ],
       "tracks": [],
       "speakers": [
@@ -8581,7 +8607,8 @@
         "Acacia 1/2"
       ],
       "conferences": [
-        "Build It Summit Paris 2026"
+        "Build It Summit Paris 2026",
+        "GenerationAI"
       ],
       "tracks": [],
       "speakers": [
@@ -9002,7 +9029,8 @@
         "Acacia 1/2"
       ],
       "conferences": [
-        "Build It Summit Paris 2026"
+        "Build It Summit Paris 2026",
+        "GenerationAI"
       ],
       "tracks": [],
       "speakers": [
@@ -9512,7 +9540,8 @@
         "Acacia 1/2"
       ],
       "conferences": [
-        "Build It Summit Paris 2026"
+        "Build It Summit Paris 2026",
+        "GenerationAI"
       ],
       "tracks": [],
       "speakers": [
@@ -12495,7 +12524,13 @@
         "Karate Labs 2nd User Conference"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Alberto Ceballos Perez",
+          "jobtitle": "Computer engineer",
+          "company": "GFT"
+        }
+      ],
       "description": ""
     },
     {
@@ -12518,7 +12553,7 @@
         {
           "name": "Siham Boutayeb",
           "jobtitle": "Sr Principal Solutions Engineer",
-          "company": "Odaseva"
+          "company": ""
         }
       ],
       "description": "<p>A reflection on the alignment — or misalignment — between board-level risk governance and the architectural reality of data systems.\nRisk is discussed in boardrooms.\nResilience is implemented in systems.\nBut too often, the two operate in parallel universes.\nWhat does it mean to treat resilience not as a technical feature, but as a strategic discipline?\nHow do we translate regulatory accountability into architectural patterns?</p>\n<p>Where does operational resilience truly live — in policy documents, or in recovery-tested systems?</p>\n<p>And how do we bridge the gap between governance language and data-layer implementation?</p>\n<p>This session explores how to structure resilience as a strategic capability — one that is designed, measured, tested, and owned.</p>"
@@ -13151,7 +13186,13 @@
         "Karate Labs 2nd User Conference"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Pier-Jean Malandrino",
+          "jobtitle": "CTO",
+          "company": "Scub"
+        }
+      ],
       "description": ""
     },
     {
@@ -13373,7 +13414,7 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Pier-Jean Malindrino",
+          "name": "Pier-Jean Malandrino",
           "jobtitle": "CTO",
           "company": "Scub"
         }
@@ -13696,6 +13737,29 @@
         }
       ],
       "description": "<p>If you can't control and trust the physical device in your hand and at the edge, your sovereign software stack is built on borrowed ground. Real resilience requires open firmware/OS decoupling, long-term repairability, and circular electronics.</p>"
+    },
+    {
+      "id": "6644a763-86db-46cd-b215-2feedb942c31",
+      "title": "Spec Driven Development",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "11:30",
+      "end": "11:55",
+      "rooms": [
+        "Acacia 4"
+      ],
+      "conferences": [
+        "Cloud Native AI Summit"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Madeeha Hasan",
+          "jobtitle": "Senior Product Engineer",
+          "company": "HelloFresh"
+        }
+      ],
+      "description": "<p>Writing code faster isn't the interesting part of AI. The interesting part is what changes around it. This talk follows a journey from giving engineers AI tools, to delegating whole capabilities to agents, to rethinking the engineering system around them.</p>\n<p>Madeeha shares what worked and what is still unfinished:</p>\n<ul>\n<li>Why specs replaced prompts as the unit of delegation.</li>\n<li>How a harness of context, tools and quality gates keeps agent output reliable.</li>\n<li>How the bottleneck moves from implementation to specification, verification and judgment.</li>\n</ul>"
     },
     {
       "id": "0b3b2b23-7744-4d76-9156-b58ad2347bbb",
@@ -14233,6 +14297,23 @@
       "description": ""
     },
     {
+      "id": "6dba7e4b-d0f4-4447-b9fd-abdac2090da0",
+      "title": "Session to be confirmed",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "12:00",
+      "end": "12:25",
+      "rooms": [
+        "Acacia 1"
+      ],
+      "conferences": [
+        "Cloud Native AI Summit"
+      ],
+      "tracks": [],
+      "speakers": [],
+      "description": ""
+    },
+    {
       "id": "1674499e-fdb1-4eb9-847d-961117cd99d7",
       "title": "Stewards, Not Manufacturers: Open Source Under the Cyber Resilience Act",
       "type": "Talk",
@@ -14253,7 +14334,7 @@
           "company": "CrabNebula / Comply.Land / Tauri"
         }
       ],
-      "description": ""
+      "description": "<p>The Cyber Resilience Act distinguishes between manufacturers, non-commercial contributors and a third role written for open source: the open-source software steward. This talk explains who qualifies as a steward under Article 3(14) and what Article 24 asks of them. That means a cybersecurity policy, cooperation with market surveillance authorities, and vulnerability reporting to the extent the steward takes part in development. It also covers why stewards sit outside the regime of administrative fines. Drawing on the work of the Eclipse Foundation's Open Regulatory Compliance Working Group, the session sets out where the text is settled and where interpretation is still open.</p>"
     },
     {
       "id": "95e60990-248a-4ab1-ab53-ea57d4169970",
@@ -14330,29 +14411,6 @@
         }
       ],
       "description": "<p>Every organisation wants AI. Very few know whether their data can survive it. Before a single model reaches production, the real blocker is almost always the same: no source cartography, no lineage, no way to prove, to a regulator or to yourself, where a number came from.</p>\n<p>This talk introduces ODMS, the Organizational Data Maturity Score, an open source framework Devoteam drives with customers, and it's already running in production at regulated customers in Luxembourg (not a theory, a reference).</p>\n<p>ODMS scores an organisation's data capability across 8 dimensions, from source cartography to measured business value, assessed against the existing state with a full open source software stack.</p>\n<p>Each dimension is then read through the DORA, EU AI Act, and Solvency II lens, showing exactly where auditability already holds and where the evidence would collapse under scrutiny.</p>\n<p>We'll walk through the real case: an air-gapped, sovereign lakehouse built entirely on open source foundations (Kubernetes, open table formats, open governance tooling) with roadmap to improve the DORA score.</p>\n<p>Attendees will leave with the 8-dimension maturity model itself, a way to translate &quot;we have a data problem&quot; into a funded, sequenced roadmap, and a concrete example of digital sovereignty applied to data, not infrastructure, for regulated environments where the audit trail is the product.</p>"
-    },
-    {
-      "id": "6dba7e4b-d0f4-4447-b9fd-abdac2090da0",
-      "title": "Your Own Kubernetes Cluster Without Vendor Lock-in",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:00",
-      "end": "12:25",
-      "rooms": [
-        "Acacia 1"
-      ],
-      "conferences": [
-        "Cloud Native AI Summit"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Ralph Hees",
-          "jobtitle": "IT Architect",
-          "company": "ASML and Team Rockstars IT"
-        }
-      ],
-      "description": "<p>Kubernetes promises portability, and most clusters are less portable than their owners think. The workloads move easily. The managed database, load balancer, storage classes, identity system, secret store and backups tie you to one cloud. When prices rise or data sovereignty rules change, the migration takes months.</p>\n<p>It does not have to be this way. Build the cluster on open-source components and describe everything in Git, and the provider becomes a replaceable layer that delivers nodes, storage and a network. This talk shows how to create and manage such a cluster with a small team and how to move it between providers, with examples from production workloads on European cloud providers.</p>\n<p>We show\n• Where lock-in hides in a Kubernetes setup, and how to recognize it early.\n• How to describe the whole cluster in Git with Argo CD.\n• How to run PostgreSQL, MariaDB and Valkey in the cluster with operators.\n• How to keep secrets, identity and backups provider-neutral with External Secrets Operator, Keycloak and Velero.\n• A walkthrough of a provider migration: what moved in hours and what took longer.</p>\n<p>Key takeaways\n• Kubernetes itself does not prevent lock-in. Your choice of surrounding services does.\n• If your cluster is in Git, a new cluster is a commit away.\n• Data is the hard part of every migration. Test your restore before you need it.</p>"
     },
     {
       "id": "ac143e58-d416-4b32-8837-0f42201377d7",
@@ -15466,8 +15524,8 @@
       "description": "<p>L'IA générative change brutalement l'échelle du problème : modèles puissants, usages qui se multiplient, boucles agentiques dont on ne perçoit plus les impacts. Sans maîtrise, elle peut effacer des années d'écoconception. Mais industrialiser ne rend pas l'IA frugale : sans contraintes, on provoque un effet rebond. Retour d'expérience de SNCF Connect &amp; Tech (labellisée Numérique Responsable niveau 2) : industrialiser pour mesurer et arbitrer, mutualiser l'agentique comme un produit de plateforme, et préserver notre capacité à fonctionner sans l'IA.</p>"
     },
     {
-      "id": "6644a763-86db-46cd-b215-2feedb942c31",
-      "title": "Spec Driven Development",
+      "id": "99eba970-12d6-47f6-94a2-9d593e278431",
+      "title": "Protocol Solved, Design Still Open: Domain-Driven Design for MCP Servers",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "14:00",
@@ -15481,12 +15539,12 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Madeeha Hasan",
-          "jobtitle": "Senior Product Engineer",
-          "company": "HelloFresh"
+          "name": "Fabrizio Lazzaretti",
+          "jobtitle": "Senior Managing Consultant",
+          "company": "Wavestone"
         }
       ],
-      "description": "<p>Writing code faster isn't the interesting part of AI. The interesting part is what changes around it. This talk follows a journey from giving engineers AI tools, to delegating whole capabilities to agents, to rethinking the engineering system around them.</p>\n<p>Madeeha shares what worked and what is still unfinished:</p>\n<ul>\n<li>Why specs replaced prompts as the unit of delegation.</li>\n<li>How a harness of context, tools and quality gates keeps agent output reliable.</li>\n<li>How the bottleneck moves from implementation to specification, verification and judgment.</li>\n</ul>"
+      "description": "<p>The Model Context Protocol (MCP) went from zero servers in late 2024 to thousands within a year, most thin wrappers over REST endpoints and database tables. When agents fail, it's rarely the model that's weak; it's that the tool surface is incoherent. We're repeating the REST-over-CRUD mistakes of the 2010s, one layer up.</p>\n<p>An MCP tool is an API contract for a non-deterministic consumer: the name, description, and schema are all the agent has to work with. Domain language is a reliability concern, not an aesthetic one.</p>\n<p>This talk shows how Domain-Driven Design maps onto MCP design. Building on Anthropic's finding that code execution can cut token usage by up to 98.7%, the question isn't &quot;should we build an MCP server?&quot; but &quot;which capabilities are tools, which are code APIs, and which are skills?&quot;</p>\n<p>A before-and-after example leaves you with a repeatable method: start from the bounded context, classify each capability by surface, and name tools in your business's words, not your database's.</p>"
     },
     {
       "id": "652beba3-7de9-4687-819f-69cc0739958b",
@@ -15641,14 +15699,24 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Pier-Jean Malindrino",
+          "name": "Pier-Jean Malandrino",
           "jobtitle": "CTO",
           "company": "Scub"
         },
         {
-          "name": "Kapil Bakshi",
-          "jobtitle": "CEO/Co-founder",
+          "name": "Peter Thomas",
+          "jobtitle": "Co-Founder & CTO",
           "company": "Karate Labs"
+        },
+        {
+          "name": "Alberto Ceballos Perez",
+          "jobtitle": "Computer engineer",
+          "company": "GFT"
+        },
+        {
+          "name": "Hadrien Guiducci",
+          "jobtitle": "Architecte Cloud/DevOps",
+          "company": "CIMPA PLM Services"
         }
       ],
       "description": ""
@@ -15839,7 +15907,13 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Samuel Forouhar Afarin",
+          "jobtitle": "Evernex",
+          "company": "Sales Manager"
+        }
+      ],
       "description": "<p>Every server, storage array and switch kept in service is e-waste avoided and emissions not spent on new hardware. Evernex, a global IT Life Services provider with 40 years of experience in asset life extension, shares how third-party maintenance, refurbishment and responsible IT asset disposition keep data-centre equipment running well beyond the manufacturer's end of service life. From its Renew Center near Paris, EMEA's largest reconditioning and recycling facility for second-hand IT hardware, the workshop shows how to measure and scale circular IT.</p>"
     },
     {
@@ -16401,6 +16475,29 @@
       "description": "<p>A marketing team with no engineers dropped Webflow and its agency for Claude Code, Storybook and Vercel. The site went from 100 to 1,500+ pages in 4 languages, and the agency bill from €3.2k a month to zero. This session covers the stack, the brief-to-page workflow and the mistakes to avoid.</p>"
     },
     {
+      "id": "35cd8881-61e8-486d-8cec-b60007d6a5c5",
+      "title": "5 Minutes Away from a Better World: Is Data Portability the Last Bottleneck Before Social Media Digital Independence?",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "15:00",
+      "end": "15:25",
+      "rooms": [
+        "Dragonnier 4"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "David Chavalarias",
+          "jobtitle": "Director of the Complex Systems",
+          "company": "Institute of Paris IdF"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "82d78baa-675d-4829-9ac9-5b72f8fa493e",
       "title": "Beyond Prototypes: Building Enterprise-scale Agentic Systems",
       "type": "Talk",
@@ -16532,7 +16629,7 @@
       "start": "15:00",
       "end": "15:25",
       "rooms": [
-        "Dragonnier 4"
+        "Dattier 2"
       ],
       "conferences": [
         "Digital Resilience Europe"
@@ -16898,29 +16995,6 @@
       "description": "<p>Token consumption by apps is skyrocketing, leading to significant costs for both the planet and your margins. Sometimes, the answer to &quot;Do you really need an LLM for that?&quot; is simply no. That’s why we built a smart LLM proxy: it goes beyond mere monitoring, observes LLM calls without interfering, uncovers recurring patterns that could be handled by lighter approaches, and maintains a library of resource-efficient ML pipelines. It then recommends these alternatives and conducts live A/B tests, comparing quality, cost, lifecycle impact against the LLM. With an open-source mindset in mind.</p>"
     },
     {
-      "id": "0b1866ff-9c02-4164-9058-17cd24eb4feb",
-      "title": "Escaping Microsoft Office: The Good, The Bad, and the Ugly",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "15:55",
-      "end": "16:20",
-      "rooms": [
-        "Dragonnier 4"
-      ],
-      "conferences": [
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Michael Meeks",
-          "jobtitle": "CEO",
-          "company": "Collabora Office"
-        }
-      ],
-      "description": "<p>An exploration of the opportunity, challenges and pitfalls involved in replacing Microsoft Office with Open Source Office suites. Come hear how enterprises can move to a Sovereign Open Source Office suite, and bring their documents with them.</p>"
-    },
-    {
       "id": "cb6a3a8e-c292-4ed1-8359-a23aadaa9bb6",
       "title": "GENIA - Testing - Industrialiser la QA logicielle avec une architecture Multi-Agents.",
       "type": "Talk",
@@ -17020,6 +17094,29 @@
         }
       ],
       "description": "<p>How HPC and workload scheduling help organisations prioritise, run and scale AI jobs efficiently and cost-effectively.</p>"
+    },
+    {
+      "id": "3d81eb86-213c-49c5-a062-0cb24cdae2f4",
+      "title": "The European Techno-Democracy Coalition",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "15:55",
+      "end": "16:20",
+      "rooms": [
+        "Dragonnier 4"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Elisa Lironi",
+          "jobtitle": "Deputy Executive Director",
+          "company": "European Citizen Action Service"
+        }
+      ],
+      "description": "<p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>"
     },
     {
       "id": "0168d53c-bf70-49cd-b40f-9220ff0ee8cb",
@@ -17236,11 +17333,44 @@
       "date": "2026-12-03",
       "start": "16:25",
       "end": "16:50",
-      "rooms": [],
-      "conferences": [],
+      "rooms": [
+        "Dattier 2"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Pierre Bruynaud",
+          "jobtitle": "Data & AI Expert",
+          "company": "EOSC - European Open Science Cloud"
+        }
+      ],
       "description": ""
+    },
+    {
+      "id": "0b1866ff-9c02-4164-9058-17cd24eb4feb",
+      "title": "Escaping Microsoft Office: The Good, The Bad, and the Ugly",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "16:25",
+      "end": "16:50",
+      "rooms": [
+        "Dragonnier 4"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Michael Meeks",
+          "jobtitle": "CEO",
+          "company": "Collabora Office"
+        }
+      ],
+      "description": "<p>An exploration of the opportunity, challenges and pitfalls involved in replacing Microsoft Office with Open Source Office suites. Come hear how enterprises can move to a Sovereign Open Source Office suite, and bring their documents with them.</p>"
     },
     {
       "id": "6a599807-c110-45cd-9f72-1ef1bc118818",
@@ -17281,29 +17411,6 @@
       "tracks": [],
       "speakers": [],
       "description": ""
-    },
-    {
-      "id": "3d81eb86-213c-49c5-a062-0cb24cdae2f4",
-      "title": "The European Techno-Democracy Coalition",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "16:25",
-      "end": "16:50",
-      "rooms": [
-        "Dragonnier 4"
-      ],
-      "conferences": [
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Elisa Lironi",
-          "jobtitle": "Deputy Executive Director",
-          "company": "European Citizen Action Service"
-        }
-      ],
-      "description": "<p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>"
     },
     {
       "id": "ed6f8c31-1157-4591-87c4-0df16562f150",
@@ -17366,7 +17473,7 @@
           "company": "Karate Labs"
         },
         {
-          "name": "Pier-Jean Malindrino",
+          "name": "Pier-Jean Malandrino",
           "jobtitle": "CTO",
           "company": "Scub"
         }

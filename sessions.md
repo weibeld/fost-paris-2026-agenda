@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-12-01T15:50:02+01:00
+> Last update: 2026-12-01T21:43:00+01:00
 
 All times are local Paris time.
 
@@ -2411,6 +2411,17 @@ Thinking with Machines revisits a longstanding idea in computing: machines shoul
 Through engaging stories and practical examples, the talk introduces patterns for AI-guided exploration, collaborative problem-solving, and decision support. It shows how thoughtful interaction design can extend human judgment and strengthen creative thinking while preserving human agency.
 The result is a practical vision for AI-native computing grounded in decades of research on human-machine collaboration and focused on making modern AI useful in complex, real-world work.</p>
 
+### Why women need half the seats at the AI table – lessons from the healthcare industry
+
+- Date: 2 December 2026
+- Time: 10:00–10:30
+- Room: Dragonnier 6
+- Conference: GreenIO
+- Type: Keynote
+- Speakers: Marianne Allanic
+
+<p>The way AI is built shapes how it is used, how well it performs, who can equally access its benefits, and what social and environmental impact it has. We'll explore this topic through examples from the healthcare industry, where design choices can be a matter of life and death. Why is AI so deeply shaped by human bias? And how can we address it? The answer starts with ensuring women get more than just a seat at the AI table.</p>
+
 ### Shifting demand, integrating supply
 
 - Date: 2 December 2026
@@ -3293,6 +3304,14 @@ From events to data products. Because every event has a well-defined contract, t
 - Type: Talk
 - Speakers: Romain Taillade
 
+<p>In a business where speed has always been king, Decathlon runs across 70+ countries. AI can be our best employee — or our worst. What keeps us in the race? Coherence. Let's explore the recipes that keep us coherent at scale.</p>
+<p>In Tech in the Age of AI, I'll share how we:
+→ decentralize, because our scale demands it
+→ industrialize knowledge first
+→ build platforms before deploying agents
+→ separate intent from execution
+→ let observability emerge instead of imposing it</p>
+
 ### Lunch Break / Networking / Expo
 
 - Date: 2 December 2026
@@ -3313,7 +3332,7 @@ From events to data products. Because every event has a well-defined contract, t
 - Date: 2 December 2026
 - Time: 14:00–14:20
 - Room: Acacia 1/2
-- Conference: Build It Summit Paris 2026
+- Conference: Build It Summit Paris 2026, GenerationAI
 - Type: Keynote
 - Speakers: Lena Shakurova
 
@@ -3596,7 +3615,7 @@ Renforcer la résilience sans freiner l'innovation.</p>
 - Date: 2 December 2026
 - Time: 14:20–14:40
 - Room: Acacia 1/2
-- Conference: Build It Summit Paris 2026
+- Conference: Build It Summit Paris 2026, GenerationAI
 - Type: Keynote
 - Speakers: Shaharia Azam
 
@@ -3789,7 +3808,7 @@ vertical markets, and what each of them needs from builders.</p>
 - Date: 2 December 2026
 - Time: 14:40–15:00
 - Room: Acacia 1/2
-- Conference: Build It Summit Paris 2026
+- Conference: Build It Summit Paris 2026, GenerationAI
 - Type: Keynote
 - Speakers: Alexandre Gerlic
 
@@ -3889,7 +3908,7 @@ vertical markets, and what each of them needs from builders.</p>
 - Date: 2 December 2026
 - Time: 15:00–15:15
 - Room: Acacia 1/2
-- Conference: Build It Summit Paris 2026
+- Conference: Build It Summit Paris 2026, GenerationAI
 - Type: Talk
 - Speakers: Elise Reichardt, Eva Cossart
 
@@ -4098,7 +4117,7 @@ occurred via supply chain weaknesses, including NPM, MCPs, or Docker images.</p>
 - Date: 2 December 2026
 - Time: 15:15–15:35
 - Room: Acacia 1/2
-- Conference: Build It Summit Paris 2026
+- Conference: Build It Summit Paris 2026, GenerationAI
 - Type: Talk
 - Speakers: Adrien Maret
 
@@ -4340,7 +4359,7 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Date: 2 December 2026
 - Time: 15:35–15:55
 - Room: Acacia 1/2
-- Conference: Build It Summit Paris 2026
+- Conference: Build It Summit Paris 2026, GenerationAI
 - Type: Talk
 - Speakers: Tom Lucas
 
@@ -5767,6 +5786,7 @@ Attendees leave with a practical picture of the road from legal text to daily pr
 - Room: Aubépine 7
 - Conference: Karate Labs 2nd User Conference
 - Type: Talk
+- Speakers: Alberto Ceballos Perez
 
 ### Risk is Governed. Data Resilience is Architected.
 
@@ -6089,6 +6109,7 @@ So, after 10 years of development and with many users eagerly awaiting this sequ
 - Room: Aubépine 7
 - Conference: Karate Labs 2nd User Conference
 - Type: Talk
+- Speakers: Pier-Jean Malandrino
 
 ### The API Is Not the Authority: Governing Autonomous AI
 
@@ -6198,7 +6219,7 @@ The central claim is simple: every naming decision, every event you make explici
 - Room: Aubépine 7
 - Conference: Karate Labs 2nd User Conference
 - Type: Talk
-- Speakers: Pier-Jean Malindrino
+- Speakers: Pier-Jean Malandrino
 
 ### Autonomous Threat Detection at Scale: What Agentic AI Changes for Security Operations
 
@@ -6388,6 +6409,23 @@ blob/main/README.md</p>
 - Speakers: Carsten Waldeck
 
 <p>If you can't control and trust the physical device in your hand and at the edge, your sovereign software stack is built on borrowed ground. Real resilience requires open firmware/OS decoupling, long-term repairability, and circular electronics.</p>
+
+### Spec Driven Development
+
+- Date: 3 December 2026
+- Time: 11:30–11:55
+- Room: Acacia 4
+- Conference: Cloud Native AI Summit
+- Type: Talk
+- Speakers: Madeeha Hasan
+
+<p>Writing code faster isn't the interesting part of AI. The interesting part is what changes around it. This talk follows a journey from giving engineers AI tools, to delegating whole capabilities to agents, to rethinking the engineering system around them.</p>
+<p>Madeeha shares what worked and what is still unfinished:</p>
+<ul>
+<li>Why specs replaced prompts as the unit of delegation.</li>
+<li>How a harness of context, tools and quality gates keeps agent output reliable.</li>
+<li>How the bottleneck moves from implementation to specification, verification and judgment.</li>
+</ul>
 
 ### Technical Rex Proxmox
 
@@ -6652,6 +6690,14 @@ blob/main/README.md</p>
 - Conference: Europe API Conference
 - Type: Talk
 
+### Session to be confirmed
+
+- Date: 3 December 2026
+- Time: 12:00–12:25
+- Room: Acacia 1
+- Conference: Cloud Native AI Summit
+- Type: Talk
+
 ### Stewards, Not Manufacturers: Open Source Under the Cyber Resilience Act
 
 - Date: 3 December 2026
@@ -6660,6 +6706,8 @@ blob/main/README.md</p>
 - Conference: Digital Resilience Europe
 - Type: Talk
 - Speakers: Daniel Thompson-Yvetot
+
+<p>The Cyber Resilience Act distinguishes between manufacturers, non-commercial contributors and a third role written for open source: the open-source software steward. This talk explains who qualifies as a steward under Article 3(14) and what Article 24 asks of them. That means a cybersecurity policy, cooperation with market surveillance authorities, and vulnerability reporting to the extent the steward takes part in development. It also covers why stewards sit outside the regime of administrative fines. Drawing on the work of the Eclipse Foundation's Open Regulatory Compliance Working Group, the session sets out where the text is settled and where interpretation is still open.</p>
 
 ### Testing enterprise PLM APIs with Karate: 3DExperience, Aras and custom web services
 
@@ -6698,28 +6746,6 @@ blob/main/README.md</p>
 <p>Each dimension is then read through the DORA, EU AI Act, and Solvency II lens, showing exactly where auditability already holds and where the evidence would collapse under scrutiny.</p>
 <p>We'll walk through the real case: an air-gapped, sovereign lakehouse built entirely on open source foundations (Kubernetes, open table formats, open governance tooling) with roadmap to improve the DORA score.</p>
 <p>Attendees will leave with the 8-dimension maturity model itself, a way to translate &quot;we have a data problem&quot; into a funded, sequenced roadmap, and a concrete example of digital sovereignty applied to data, not infrastructure, for regulated environments where the audit trail is the product.</p>
-
-### Your Own Kubernetes Cluster Without Vendor Lock-in
-
-- Date: 3 December 2026
-- Time: 12:00–12:25
-- Room: Acacia 1
-- Conference: Cloud Native AI Summit
-- Type: Talk
-- Speakers: Ralph Hees
-
-<p>Kubernetes promises portability, and most clusters are less portable than their owners think. The workloads move easily. The managed database, load balancer, storage classes, identity system, secret store and backups tie you to one cloud. When prices rise or data sovereignty rules change, the migration takes months.</p>
-<p>It does not have to be this way. Build the cluster on open-source components and describe everything in Git, and the provider becomes a replaceable layer that delivers nodes, storage and a network. This talk shows how to create and manage such a cluster with a small team and how to move it between providers, with examples from production workloads on European cloud providers.</p>
-<p>We show
-• Where lock-in hides in a Kubernetes setup, and how to recognize it early.
-• How to describe the whole cluster in Git with Argo CD.
-• How to run PostgreSQL, MariaDB and Valkey in the cluster with operators.
-• How to keep secrets, identity and backups provider-neutral with External Secrets Operator, Keycloak and Velero.
-• A walkthrough of a provider migration: what moved in hours and what took longer.</p>
-<p>Key takeaways
-• Kubernetes itself does not prevent lock-in. Your choice of surrounding services does.
-• If your cluster is in Git, a new cluster is a commit away.
-• Data is the hard part of every migration. Test your restore before you need it.</p>
 
 ### Une certaine idée de la Tech en Terrasse
 
@@ -7294,22 +7320,19 @@ For each one: the architecture (n8n, LangGraph, Google ADK, RAG, ElevenLabs), th
 
 <p>L'IA générative change brutalement l'échelle du problème : modèles puissants, usages qui se multiplient, boucles agentiques dont on ne perçoit plus les impacts. Sans maîtrise, elle peut effacer des années d'écoconception. Mais industrialiser ne rend pas l'IA frugale : sans contraintes, on provoque un effet rebond. Retour d'expérience de SNCF Connect &amp; Tech (labellisée Numérique Responsable niveau 2) : industrialiser pour mesurer et arbitrer, mutualiser l'agentique comme un produit de plateforme, et préserver notre capacité à fonctionner sans l'IA.</p>
 
-### Spec Driven Development
+### Protocol Solved, Design Still Open: Domain-Driven Design for MCP Servers
 
 - Date: 3 December 2026
 - Time: 14:00–14:25
 - Room: Acacia 4
 - Conference: Cloud Native AI Summit
 - Type: Talk
-- Speakers: Madeeha Hasan
+- Speakers: Fabrizio Lazzaretti
 
-<p>Writing code faster isn't the interesting part of AI. The interesting part is what changes around it. This talk follows a journey from giving engineers AI tools, to delegating whole capabilities to agents, to rethinking the engineering system around them.</p>
-<p>Madeeha shares what worked and what is still unfinished:</p>
-<ul>
-<li>Why specs replaced prompts as the unit of delegation.</li>
-<li>How a harness of context, tools and quality gates keeps agent output reliable.</li>
-<li>How the bottleneck moves from implementation to specification, verification and judgment.</li>
-</ul>
+<p>The Model Context Protocol (MCP) went from zero servers in late 2024 to thousands within a year, most thin wrappers over REST endpoints and database tables. When agents fail, it's rarely the model that's weak; it's that the tool surface is incoherent. We're repeating the REST-over-CRUD mistakes of the 2010s, one layer up.</p>
+<p>An MCP tool is an API contract for a non-deterministic consumer: the name, description, and schema are all the agent has to work with. Domain language is a reliability concern, not an aesthetic one.</p>
+<p>This talk shows how Domain-Driven Design maps onto MCP design. Building on Anthropic's finding that code execution can cut token usage by up to 98.7%, the question isn't &quot;should we build an MCP server?&quot; but &quot;which capabilities are tools, which are code APIs, and which are skills?&quot;</p>
+<p>A before-and-after example leaves you with a repeatable method: start from the bounded context, classify each capability by surface, and name tools in your business's words, not your database's.</p>
 
 ### Strongly Sandboxing AI Agents in the Millions
 
@@ -7379,7 +7402,7 @@ For each one: the architecture (n8n, LangGraph, Google ADK, RAG, ElevenLabs), th
 - Room: Aubépine 7
 - Conference: Karate Labs 2nd User Conference
 - Type: Panel discussion
-- Speakers: Pier-Jean Malindrino, Kapil Bakshi
+- Speakers: Pier-Jean Malandrino, Peter Thomas, Alberto Ceballos Perez, Hadrien Guiducci
 
 ### Table ronde « Et si la prochaine coupure touchait la géostack ? »
 
@@ -7430,6 +7453,7 @@ For each one: the architecture (n8n, LangGraph, Google ADK, RAG, ElevenLabs), th
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Workshop
+- Speakers: Samuel Forouhar Afarin
 
 <p>Every server, storage array and switch kept in service is e-waste avoided and emissions not spent on new hardware. Evernex, a global IT Life Services provider with 40 years of experience in asset life extension, shares how third-party maintenance, refurbishment and responsible IT asset disposition keep data-centre equipment running well beyond the manufacturer's end of service life. From its Renew Center near Paris, EMEA's largest reconditioning and recycling facility for second-hand IT hardware, the workshop shows how to measure and scale circular IT.</p>
 
@@ -7706,6 +7730,15 @@ Weblate is a proud member of SUPERstack.</p>
 
 <p>A marketing team with no engineers dropped Webflow and its agency for Claude Code, Storybook and Vercel. The site went from 100 to 1,500+ pages in 4 languages, and the agency bill from €3.2k a month to zero. This session covers the stack, the brief-to-page workflow and the mistakes to avoid.</p>
 
+### 5 Minutes Away from a Better World: Is Data Portability the Last Bottleneck Before Social Media Digital Independence?
+
+- Date: 3 December 2026
+- Time: 15:00–15:25
+- Room: Dragonnier 4
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: David Chavalarias
+
 ### Beyond Prototypes: Building Enterprise-scale Agentic Systems
 
 - Date: 3 December 2026
@@ -7774,7 +7807,7 @@ Because the future of energy isn't just about atoms; it’s about bits. As tradi
 
 - Date: 3 December 2026
 - Time: 15:00–15:25
-- Room: Dragonnier 4
+- Room: Dattier 2
 - Conference: Digital Resilience Europe
 - Type: Talk
 - Speakers: Marvin Wißfeld
@@ -7953,17 +7986,6 @@ During this workshop we will see how the agentic-footprint package combines the 
 
 <p>Token consumption by apps is skyrocketing, leading to significant costs for both the planet and your margins. Sometimes, the answer to &quot;Do you really need an LLM for that?&quot; is simply no. That’s why we built a smart LLM proxy: it goes beyond mere monitoring, observes LLM calls without interfering, uncovers recurring patterns that could be handled by lighter approaches, and maintains a library of resource-efficient ML pipelines. It then recommends these alternatives and conducts live A/B tests, comparing quality, cost, lifecycle impact against the LLM. With an open-source mindset in mind.</p>
 
-### Escaping Microsoft Office: The Good, The Bad, and the Ugly
-
-- Date: 3 December 2026
-- Time: 15:55–16:20
-- Room: Dragonnier 4
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: Michael Meeks
-
-<p>An exploration of the opportunity, challenges and pitfalls involved in replacing Microsoft Office with Open Source Office suites. Come hear how enterprises can move to a Sovereign Open Source Office suite, and bring their documents with them.</p>
-
 ### GENIA - Testing - Industrialiser la QA logicielle avec une architecture Multi-Agents.
 
 - Date: 3 December 2026
@@ -8012,6 +8034,17 @@ Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, 
 - Speakers: Raphael Javaux
 
 <p>How HPC and workload scheduling help organisations prioritise, run and scale AI jobs efficiently and cost-effectively.</p>
+
+### The European Techno-Democracy Coalition
+
+- Date: 3 December 2026
+- Time: 15:55–16:20
+- Room: Dragonnier 4
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Elisa Lironi
+
+<p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>
 
 ### Build creative, interactive apps & games
 
@@ -8104,7 +8137,21 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 
 - Date: 3 December 2026
 - Time: 16:25–16:50
+- Room: Dattier 2
+- Conference: Digital Resilience Europe
 - Type: Talk
+- Speakers: Pierre Bruynaud
+
+### Escaping Microsoft Office: The Good, The Bad, and the Ugly
+
+- Date: 3 December 2026
+- Time: 16:25–16:50
+- Room: Dragonnier 4
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Michael Meeks
+
+<p>An exploration of the opportunity, challenges and pitfalls involved in replacing Microsoft Office with Open Source Office suites. Come hear how enterprises can move to a Sovereign Open Source Office suite, and bring their documents with them.</p>
 
 ### External Communications: A Critical Component of Digital Resilience
 
@@ -8124,17 +8171,6 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 - Room: Acacia 6
 - Conference: FINOS
 - Type: Talk
-
-### The European Techno-Democracy Coalition
-
-- Date: 3 December 2026
-- Time: 16:25–16:50
-- Room: Dragonnier 4
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: Elisa Lironi
-
-<p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>
 
 ### Keynotre "La Belle éposue de la tech est de retour"
 
@@ -8162,7 +8198,7 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 - Room: Aubépine 7
 - Conference: Karate Labs 2nd User Conference
 - Type: Talk
-- Speakers: Kapil Bakshi, Pier-Jean Malindrino
+- Speakers: Kapil Bakshi, Pier-Jean Malandrino
 
 ### Keynote "Louis Pouzin, l'un des pères de l'internet"
 
