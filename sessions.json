@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-11-30T20:09:06+01:00",
+  "extracted_at": "2026-12-01T12:41:34+01:00",
   "timezone": "Europe/Paris",
   "sessions": [
     {
@@ -185,11 +185,6 @@
           "name": "Elise Saverese",
           "jobtitle": "Data & AI Director",
           "company": "HARMONIE MUTUELLE"
-        },
-        {
-          "name": "Alexis Guionin",
-          "jobtitle": "Head of Data & AI governance and Data Management et secrétaire général",
-          "company": "ASSOCIATION ANCDAO"
         },
         {
           "name": "Juliette Baudry",
@@ -398,7 +393,7 @@
     },
     {
       "id": "a41d958c-f6f4-47d0-ac7e-8909714eb9cc",
-      "title": "5 CDO Pitchs",
+      "title": "4 CDO Pitchs",
       "type": "Talk",
       "date": "2026-12-01",
       "start": "10:10",
@@ -422,17 +417,17 @@
           "company": "AMUNDI"
         },
         {
-          "name": "Mehdi Esmail",
-          "jobtitle": "Chief AI & Data Officer",
-          "company": "Worldline"
+          "name": "Antoine Carette",
+          "jobtitle": "Directeur de la Donnée",
+          "company": "POLE TRANSFORMATION NUMERIQUE, RÉGION ILE DE FRANCE"
         },
         {
-          "name": "Walid Erray",
-          "jobtitle": "Head of AI Innovation",
-          "company": "CREDIT AGRICOLE"
+          "name": "Yohan Choukroun",
+          "jobtitle": "AI & Data Science Director",
+          "company": "BELIEVE"
         }
       ],
-      "description": "<p>Concilier conformité et environnement réglementaire évolutif - Katarina Krcunovic, CDO, Eau de Paris\nL'impératif de collaboration entre équipes IT &amp; métiers - Charaf El Hami, Group Chief Data Officer / Global Head of Data Management, Amundi\nAdopter une démarche produit appliquée à l'IA - Yohan Choukroun, AI &amp; Data Science Director, BELIEVE\nConcilier performance métier et indicateurs IA - Walid Erray, Head of AI Innovation, Crédit Agricole\nCulture IA, acculturation &amp; formation : passage de l’IA à la data (best practices) - Mehdi Esmail, CDO, Worldline</p>"
+      "description": "<p>Concilier conformité et environnement réglementaire évolutif - Katarina Krcunovic, CDO, Eau de Paris\nL'impératif de collaboration entre équipes IT &amp; métiers - Charaf El Hami, Group Chief Data Officer / Global Head of Data Management, Amundi\nUn prompt n'est pas un produit - Yohan Choukroun, AI &amp; Data Science Director, BELIEVE\nAu-delà de la réponse : construire une IA digne de confiance - Antoine Carette, Directeur de la Donnée, Pôle Transformation Numérique, Région Île-de-France</p>"
     },
     {
       "id": "8665ea18-648d-4bd6-aec6-4923e773bd68",
@@ -505,7 +500,7 @@
           "company": ""
         }
       ],
-      "description": ""
+      "description": "<p>When models can produce proofs, engineers and researchers need a new reason to value doing the work themselves. Lauren Ducrey, an award-winning poet who spent seven years designing the personality of Google Assistant and Gemini, finds that reason in an unexpected place: poetry, one of humanity's oldest language technologies.</p>\n<p>Attendees will leave with a sharper sense of what they lose by handing their work to AI, and a renewed connection to why they started doing it in the first place.</p>"
     },
     {
       "id": "c085dd9f-d824-4bec-8688-4ce7ea01f358",
@@ -651,13 +646,18 @@
           "name": "Thomas Roux",
           "jobtitle": "AI Productivity Lead",
           "company": "Sanofi"
+        },
+        {
+          "name": "Meriem Toudjine",
+          "jobtitle": "Digital & AI Transformation Strategy Lead",
+          "company": "Sanofi"
         }
       ],
       "description": "<p>Faster at What? Using AI for Impact, Not Just Speed</p>\n<p>AI is sold as an accelerator: more code, more pull requests, more output. But faster at what? Industry data tells a sobering story. Teams merge nearly twice as many PRs, yet review time explodes and company-level delivery barely moves. Activity is up. Impact is not.</p>\n<p>In this talk, Meriem Toudjine and Thomas Roux bring two complementary lenses to the problem. Meriem takes the product side: defining direction and value with the business, and steering AI adoption toward what actually matters. Thomas takes the engineering side: treating every expected impact as a hypothesis, proving it with evidence, and using AI to shorten the loop between delivery and learning.</p>\n<p>Together, they walk through a simple loop (direction, impact hypothesis, delivery, measurement, learning) and show where AI truly creates value, where it only creates noise, and how to measure the difference. You’ll leave with a practical test to tell activity from impact, and a new metric to track: how fast your organization learns, not how fast it codes.</p>"
     },
     {
       "id": "7f043e8a-99ae-4c44-a6ea-68e6ae3c0a35",
-      "title": "Format interview : Comment adapter la gouvernance à un cycle de tech évolutif ?",
+      "title": "Interview : Les défis de l'industrialisation des agents IA",
       "type": "Talk",
       "date": "2026-12-01",
       "start": "11:00",
@@ -1094,7 +1094,7 @@
     },
     {
       "id": "c3190699-d29e-4223-bf59-cfca311c823e",
-      "title": "3 Ateliers fournisseurs",
+      "title": "Construire des architectures IA agentiques personnalisées",
       "type": "Talk",
       "date": "2026-12-01",
       "start": "11:25",
@@ -1106,7 +1106,18 @@
         "Disrupt AI"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Dan Zanzouri",
+          "jobtitle": "Account Executive UpMarket",
+          "company": "Zoom"
+        },
+        {
+          "name": "Julien Jardin",
+          "jobtitle": "Co-fondateur",
+          "company": "Xpcloud"
+        }
+      ],
       "description": ""
     },
     {
@@ -1281,17 +1292,12 @@
           "company": "Coty"
         },
         {
-          "name": "Enzo Sad-Eddine",
-          "jobtitle": "Group Principal IA",
-          "company": "Thales"
-        },
-        {
           "name": "Chantal Alario",
           "jobtitle": "Group responsable AI lead",
           "company": "Engie"
         }
       ],
-      "description": "<p>Transformer l'ambition business en impact</p>\n<p>Comment faire de l'IA un véritable levier de performance et de transformation pour l'entreprise ? Des dirigeants partagent leur vision des arbitrages stratégiques, de la gouvernance et des responsabilités nécessaires pour transformer les ambitions IA en valeur concrète et durable.</p>\n<p>Regards croisés de dirigeants :</p>\n<ul>\n<li>Nicolas Comestaz — VP Global Data &amp; AI, Coty</li>\n<li>Enzo Sad Eddine — CTO, Thales</li>\n<li>Chantal Alario — Group Responsible AI Lead, ENGIE</li>\n</ul>"
+      "description": "<p>Turning business ambition into impact</p>\n<p>How can AI be leveraged as a true driver of performance and transformation for an organization? Business leaders share their perspectives on the strategic trade-offs, governance, and responsibilities required to translate AI ambitions into concrete, sustainable value.</p>"
     },
     {
       "id": "6a1b6dfd-be6c-4715-8237-3c8b0b2a715b",
@@ -1449,6 +1455,31 @@
       "description": ""
     },
     {
+      "id": "7765c1e4-92a7-4827-864c-3433cc41e164",
+      "title": "Agents Without Users: Giving Every Agent Its Own Identity",
+      "type": "Talk",
+      "date": "2026-12-01",
+      "start": "12:00",
+      "end": "12:25",
+      "rooms": [
+        "Baobab 3"
+      ],
+      "conferences": [
+        "GenerationAI"
+      ],
+      "tracks": [
+        "AI Agents in Production"
+      ],
+      "speakers": [
+        {
+          "name": "Aaron Parecki",
+          "jobtitle": "Sr Director of Identity Standards",
+          "company": "Okta"
+        }
+      ],
+      "description": "<p>A lot of the agents going into production don't have a person sitting in front of them. They triage issues in a repository, watch a pipeline, or answer in a channel, and they get created and torn down constantly. When one of them needs to call an external API or MCP server, today's options are bad: register every agent by hand at every service, or give them all the same API key and lose any record of which agent did what.</p>\n<p>The Workload Authorization Grant (WAG) is an early proposal at the IETF, which I'm co-authoring with engineers from Anthropic, OpenAI, Defakto Security and Ping Identity, to close that gap. The platform that runs the agent issues it a short-lived signed assertion naming that one agent. A service that has been configured once to trust the platform exchanges it for an access token: no per-agent registration, no long-lived secret, and every action attributable to a specific agent.</p>\n<p>This talk covers the problem, how the grant works, how it's being brought into MCP as an experimental extension, and how it relates to Cross App Access, which handles agents acting for a user. This is work in progress, so I'll also be clear about what isn't settled yet: proof of possession, replay protection, and who owns an agent.</p>"
+    },
+    {
       "id": "75b2b5f8-1435-435b-b4c4-33ee07607dd0",
       "title": "Data, up for grabs or should be budgeted for?",
       "type": "Talk",
@@ -1497,31 +1528,6 @@
         }
       ],
       "description": "<p>Most MCP servers start as a thin wrapper around an existing API, one tool per endpoint. But agents don't use tools the way developers use APIs. In this talk, we share what we learned rethinking and iterating the Meilisearch MCP around what agents are trying to do: fewer tools, outputs and errors that help the model decide its next step, and sensible defaults. You'll get real examples along with some practical tips.</p>"
-    },
-    {
-      "id": "88445187-cc82-48b6-b48f-ba649d81e41b",
-      "title": "Open Models and Agents: Lessons from Mobile Industry",
-      "type": "Talk",
-      "date": "2026-12-01",
-      "start": "12:00",
-      "end": "12:25",
-      "rooms": [
-        "Baobab 3"
-      ],
-      "conferences": [
-        "GenerationAI"
-      ],
-      "tracks": [
-        "Physical AI, Network and Robotics"
-      ],
-      "speakers": [
-        {
-          "name": "Louis Powell",
-          "jobtitle": "Director of AI Technologies",
-          "company": "GSMA"
-        }
-      ],
-      "description": "<p>Today’s frontier AI models can pass medical exams and write complex code, but they fail on simple tasks for less ‘sexy’ domains like Telecoms. The big labs aren’t interested so Mobile industry are tackling it head on through Open Models and Agents.</p>\n<p>This session shares what the GSMA's Open Telco AI programme, built with AT&amp;T and industry partners, has learned building open models, datasets and benchmarks for telecoms. We cover why Frontier models struggle in telecoms, why the industry is using Open models and agents, and how through Open Telco AI we are building the foundations of AI for telcos.</p>"
     },
     {
       "id": "a81d4f77-c7a3-4f02-8804-66bacefabe7e",
@@ -1626,7 +1632,7 @@
     },
     {
       "id": "32c547f0-26a2-4480-b208-53fbbdfb0448",
-      "title": "PANEL 2 — LE FACTEUR HUMAIN DE LA TRANSFORMATION IA",
+      "title": "PANEL 2 — THE HUMAN FACTOR IN AI TRANSFORMATION",
       "type": "Panel discussion",
       "date": "2026-12-01",
       "start": "12:00",
@@ -1655,7 +1661,7 @@
           "company": "Engie"
         }
       ],
-      "description": "<p>Placer l'humain au cœur du changement</p>\n<p>La transformation IA ne se joue pas uniquement sur le terrain technologique. Comment embarquer les collaborateurs, développer les compétences, favoriser la collaboration intergénérationnelle et accompagner l'évolution des métiers ?</p>\n<p>Des acteurs de la transformation partageront leurs retours d'expérience sur les enjeux humains et organisationnels qui conditionnent une adoption réussie et durable de l'IA.</p>"
+      "description": "<p>Putting People at the Heart of Change</p>\n<p>AI transformation is not just a matter of technology. How can you engage employees, develop their skills, foster intergenerational collaboration, and support the evolution of job roles?</p>\n<p>Professionals driving such transformations will share their experiences regarding the human and organizational challenges that are key to the successful and sustainable adoption of AI.</p>"
     },
     {
       "id": "4521d520-6822-43f5-9bca-41c827a57f97",
@@ -1876,6 +1882,16 @@
           "name": "Maxime Havez",
           "jobtitle": "Chief Data Officer",
           "company": "Crédit Mutuel Arkéa"
+        },
+        {
+          "name": "Nadège Brun",
+          "jobtitle": "Transformation Digitale & Stratégie IA",
+          "company": "TotalEnergies"
+        },
+        {
+          "name": "Pierre Krajewski",
+          "jobtitle": "Solution engineer",
+          "company": "Zoom"
         }
       ],
       "description": ""
@@ -2060,6 +2076,31 @@
         }
       ],
       "description": ""
+    },
+    {
+      "id": "877038cb-54c9-48bd-9a8b-60682dc4bd17",
+      "title": "Good Vibes with Formal Proofs",
+      "type": "Talk",
+      "date": "2026-12-01",
+      "start": "12:30",
+      "end": "12:55",
+      "rooms": [
+        "Acacia 5"
+      ],
+      "conferences": [
+        "GenerationAI"
+      ],
+      "tracks": [
+        "AI for Deeptechs"
+      ],
+      "speakers": [
+        {
+          "name": "Karthikeyan Bhargavan",
+          "jobtitle": "CEO",
+          "company": "pereq"
+        }
+      ],
+      "description": "<p>Your code is increasingly written by AI and reviewed by no one. Did\nthe agent quietly drop a requirement? Is there a bug waiting for the\nnext frontier model to exploit? Trust is no longer enough. We need\nproof. Using Signal Messenger and other real-world examples, we'll\nshow how formal verification lets anyone vibe-code software together\nwith a machine-checked mathematical proof that it does exactly what it\nshould, securely.</p>"
     },
     {
       "id": "cca26942-5290-4130-84d5-0a8ed4be3f50",
@@ -2306,31 +2347,6 @@
       "description": "<p>Open Future and Wikimedia CH have worked over the past year on developing a strategy for the knowledge commons in the age of AI. This resulted with the white paper &quot;Wikimedia, the commons, and the new AI knowledge loop&quot; (2026). With the keynote, we want to present the mission for knowledge commons and AI outlined in the paper, and build engagement with this mission.   We argue that lnowledge commons have been sustained by knowledge loops: reciprocal flows of content, attention and resources between commons and dominant platforms. The rapid emergence of AI breaks this reciprocity, in well documented cases of extraction of value. The &quot;dark commons&quot; is a specific failure mode, where it exists as an invisible substrate feeding proprietary systems.   Since openness alone no longer secures the health of the commons, we propose three indicators (openness, sustainability, value generation), three types of value flows (extractive, reciprocal, generative) and three postures (defensive closure, passive acceptance, active stance). With our mission, we argue for a generative, active stance that requires stewards of the commons to engage in AI model and interface development: a mission aligned with the vision of public AI.  Our proposal for the participatory session: participants present strategies their communities are adopting. We map these collectively onto the matrix, and identify concrete moves that shift projects towards more generative postures.</p>"
     },
     {
-      "id": "7765c1e4-92a7-4827-864c-3433cc41e164",
-      "title": "Agents Without Users: Giving Every Agent Its Own Identity",
-      "type": "Talk",
-      "date": "2026-12-01",
-      "start": "14:00",
-      "end": "14:25",
-      "rooms": [
-        "Baobab 3"
-      ],
-      "conferences": [
-        "GenerationAI"
-      ],
-      "tracks": [
-        "AI Agents in Production"
-      ],
-      "speakers": [
-        {
-          "name": "Aaron Parecki",
-          "jobtitle": "Sr Director of Identity Standards",
-          "company": "Okta"
-        }
-      ],
-      "description": "<p>A lot of the agents going into production don't have a person sitting in front of them. They triage issues in a repository, watch a pipeline, or answer in a channel, and they get created and torn down constantly. When one of them needs to call an external API or MCP server, today's options are bad: register every agent by hand at every service, or give them all the same API key and lose any record of which agent did what.</p>\n<p>The Workload Authorization Grant (WAG) is an early proposal at the IETF, which I'm co-authoring with engineers from Anthropic, OpenAI, Defakto Security and Ping Identity, to close that gap. The platform that runs the agent issues it a short-lived signed assertion naming that one agent. A service that has been configured once to trust the platform exchanges it for an access token: no per-agent registration, no long-lived secret, and every action attributable to a specific agent.</p>\n<p>This talk covers the problem, how the grant works, how it's being brought into MCP as an experimental extension, and how it relates to Cross App Access, which handles agents acting for a user. This is work in progress, so I'll also be clear about what isn't settled yet: proof of possession, replay protection, and who owns an agent.</p>"
-    },
-    {
       "id": "28bed13d-e6e0-40a4-b65d-3a2cc0f1b9e7",
       "title": "Beyond General-Purpose Models: Building AI That Delivers Real-World Value",
       "type": "Talk",
@@ -2453,6 +2469,31 @@
         }
       ],
       "description": "<p>As AI gains autonomy, human involvement must evolve. This talk explores how to design the right balance between AI autonomy and meaningful human oversight, from human-in-the-loop to increasingly agentic systems.</p>"
+    },
+    {
+      "id": "88445187-cc82-48b6-b48f-ba649d81e41b",
+      "title": "Open Models and Agents: Lessons from Mobile Industry",
+      "type": "Talk",
+      "date": "2026-12-01",
+      "start": "14:00",
+      "end": "14:25",
+      "rooms": [
+        "Baobab 3"
+      ],
+      "conferences": [
+        "GenerationAI"
+      ],
+      "tracks": [
+        "Physical AI, Network and Robotics"
+      ],
+      "speakers": [
+        {
+          "name": "Louis Powell",
+          "jobtitle": "Director of AI Technologies",
+          "company": "GSMA"
+        }
+      ],
+      "description": "<p>Today’s frontier AI models can pass medical exams and write complex code, but they fail on simple tasks for less ‘sexy’ domains like Telecoms. The big labs aren’t interested so Mobile industry are tackling it head on through Open Models and Agents.</p>\n<p>This session shares what the GSMA's Open Telco AI programme, built with AT&amp;T and industry partners, has learned building open models, datasets and benchmarks for telecoms. We cover why Frontier models struggle in telecoms, why the industry is using Open models and agents, and how through Open Telco AI we are building the foundations of AI for telcos.</p>"
     },
     {
       "id": "d8ad9c14-3323-470b-845f-a91145805729",
@@ -2980,6 +3021,31 @@
       "description": ""
     },
     {
+      "id": "c7029f30-0f91-4e59-8562-45a840ce4e01",
+      "title": "API & marketing for agents",
+      "type": "Talk",
+      "date": "2026-12-01",
+      "start": "14:30",
+      "end": "14:55",
+      "rooms": [
+        "Acacia 3/4"
+      ],
+      "conferences": [
+        "GenerationAI"
+      ],
+      "tracks": [
+        "Open European Models"
+      ],
+      "speakers": [
+        {
+          "name": "Elie Chevignard",
+          "jobtitle": "Clarity for Deep Tech | Product Marketing | PhD",
+          "company": "CEA"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "dfaa5798-35f2-4c80-baa9-412a3f52f5d9",
       "title": "Building foundation models for Radiology AI",
       "type": "Talk",
@@ -3283,31 +3349,6 @@
       "description": ""
     },
     {
-      "id": "c7029f30-0f91-4e59-8562-45a840ce4e01",
-      "title": "API & marketing for agents",
-      "type": "Talk",
-      "date": "2026-12-01",
-      "start": "15:00",
-      "end": "15:25",
-      "rooms": [
-        "Acacia 1/2"
-      ],
-      "conferences": [
-        "GenerationAI"
-      ],
-      "tracks": [
-        "Enterprise AI"
-      ],
-      "speakers": [
-        {
-          "name": "Elie Chevignard",
-          "jobtitle": "Clarity for Deep Tech | Product Marketing | PhD",
-          "company": "CEA"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "79499c22-b579-4e46-9944-e8344b27f4fc",
       "title": "Adopting AI at the European Commission: Sovereign, zero-hallucination AI across 24 languages",
       "type": "Talk",
@@ -3479,6 +3520,31 @@
       "description": ""
     },
     {
+      "id": "a6dc8c9d-e590-4d64-bc98-c116bcff423e",
+      "title": "Would You Ship It? A Playbook for Taking GenAI to Production",
+      "type": "Talk",
+      "date": "2026-12-01",
+      "start": "15:00",
+      "end": "15:25",
+      "rooms": [
+        "Acacia 1/2"
+      ],
+      "conferences": [
+        "GenerationAI"
+      ],
+      "tracks": [
+        "Enterprise AI"
+      ],
+      "speakers": [
+        {
+          "name": "Hicham Tahiri",
+          "jobtitle": "Founder & CEO",
+          "company": "Smartly AI"
+        }
+      ],
+      "description": "<p>Your AI demo works. Would you put it in front of real users tomorrow?</p>\n<p>Drawing on lessons from 100+ clients projects at Smartly AI, I’ll share a practical playbook for taking GenAI from proof of concept to production. We’ll cover how to define success before building, turn failure cases into repeatable tests, and decide when and how to expand a rollout or roll it back. You’ll leave with a checklist to answer one question for your own AI application: would you ship it?</p>"
+    },
+    {
       "id": "7173b252-8577-421a-be9f-9976ab75efc1",
       "title": "AI and sectorial commons: mapping stakeholders and issues",
       "type": "Panel discussion",
@@ -3514,6 +3580,11 @@
           "name": "Simon Chignard",
           "jobtitle": "Open Source AI mission lead",
           "company": "INRIA Foundation"
+        },
+        {
+          "name": "Charles-Pierre Astolfi",
+          "jobtitle": "DSI",
+          "company": "IGN"
         }
       ],
       "description": "<p>AI does not land on a blank page: whether in industry, research or the public sector, it reshapes infrastructures, practices and dependencies that each sector has built over time. Which commons does each sector need to build or protect, who is able to carry them, and how can they be governed collectively? From the essential commons of AI (from models to ontologies) to the AI-augmented digital workplace and a research-led mission on open source AI, this round table maps stakeholders and issues. Our hypothesis is that we need to articulate global and sectorial commons, in order keep AI from reproducing yesterday's lock-ins.</p>"
@@ -3989,31 +4060,6 @@
       "description": ""
     },
     {
-      "id": "a192e339-431b-41e9-821d-7a006a0d667e",
-      "title": "\"Demain l'IA aux commandes\"",
-      "type": "Book signing",
-      "date": "2026-12-01",
-      "start": "16:00",
-      "end": "16:10",
-      "rooms": [
-        "Partner's Village"
-      ],
-      "conferences": [
-        "Apidays"
-      ],
-      "tracks": [
-        "Book Signing"
-      ],
-      "speakers": [
-        {
-          "name": "Lê Nguyên Hoang",
-          "jobtitle": "Co-Founder & CEO",
-          "company": "Calicarpa"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "6521572a-3004-4d3c-9c12-22ea1be56d3d",
       "title": "\"Guérillia. Mener la bataille culturelle de l'intelligence artificielle\"",
       "type": "Book signing",
@@ -4224,11 +4270,6 @@
           "name": "Jean Lou Fourquet",
           "jobtitle": "Co-Founder",
           "company": "Lyfe Catalyst"
-        },
-        {
-          "name": "Lê Nguyên Hoang",
-          "jobtitle": "Co-Founder & CEO",
-          "company": "Calicarpa"
         }
       ],
       "description": "<p>Chaque jour, des milliards de personnes voient leur vision du monde façonnée par des algorithmes opaques qui décident de ce qu’elles voient en ligne. Ces intelligences artificielles de recommandation — moteurs invisibles de plateformes comme YouTube, TikTok ou Instagram — influencent profondément le débat public, l’accès à l’information et même la stabilité démocratique.\nLe projet Tournesol est né de trois constats fondamentaux :</p>\n<pre><code>1) Les systèmes de recommandation, tels qu’ils existent aujourd’hui, ont tendance à fragiliser nos démocraties.\n\n2) Ces systèmes doivent être véritablement régulés et les plateformes qui les développent redevables.\n\n3) Construire un espace numérique plus démocratique est un défi existentiel pour nos sociétés.\n</code></pre>\n<p>Tournesol développe des systèmes de recommandation alternatifs et plus démocratiques, fondés sur les jugements et les intérêts collectifs des citoyens. Le projet recueille et agrège des évaluations humaines (volitions) — des jugements portés par de vraies personnes sur la qualité, la fiabilité et la valeur sociétale des vidéos YouTube, en les comparant entre elles. Entièrement open source, publiquement auditable, et guidé par des valeurs collectives plutôt que par des incitations commerciales, la plateforme Tournesol repose sur quatre piliers essentiels d'un numérique démocratique :</p>\n<pre><code>1) Transparence – Les systèmes de recommandation doivent être ouverts, vérifiables et compréhensibles par le plus grand nombre. Les algorithmes et les données de Tournesol sont publiquement accessiblesc, permettant aux citoyens et aux chercheurs de comprendre comment les évalutations sont faites.\n\n2) Résilience face aux attaques – Les plateformes et leurs IA de recommandation doivent être protégées contre les manipulations massives menées par attaques concertées d'un très grand nombre de faux comptes. Tournesol intègre des mécanismes de détection et de résistance à ces menaces, garantissant une participation authentique.\n\n3) Basé sur des avis réfléchis – Les recommandations devraient refléter les choix délibérés des utilisateurs plutôt que leurs réactions impulsives (clics, balayages, etc.). Tournesol privilégie l’évaluation volontaire et réfléchie aux signaux de préférence instantanés, favorisant une culture de la réflexion plutôt que de l’addiction.\n\n4) Favorable à l'émergence d'un socle commun informationnel – Les espaces numériques devraient favoriser une compréhension commune du monde, plutôt que de fragmenter les utilisateurs dans des bulles hyper-personnalisées. Tournesol encourage l’exposition collective à des contenus de qualité, contribuant à reconstruire un socle de connaissances partagé.\n</code></pre>\n<p>Au cours de la présentation de tournesol.app et de ses extensions, les participants découvriront :</p>\n<pre><code>* Ce à quoi pourrait ressembler une gouvernance collaborative de la recommandation par l’IA ;\n\n* Comment Tournesol peut transformer leur expérience de YouTube ;\n\n* Comment le projet applique les quatre piliers d’un espace numérique démocratique, à l’inverse des grandes plateformes comme TikTok ;\n\n* Et quelles sont les prochaines étapes du projet pour renforcer encore son alignement avec ces principes.\n</code></pre>\n<p>En définitive, Tournesol invite chacun à repenser la manière dont les algorithmes façonnent notre monde numérique partagé — non pas en simples consommateurs, mais en citoyens actifs.</p>"
@@ -5508,7 +5549,13 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Melanie Blackmore",
+          "jobtitle": "CEO and Founder",
+          "company": "Carbonology"
+        }
+      ],
       "description": "<p>Tech and AI companies are publishing carbon numbers, but a published number isn’t a credible one. The European Commission found 53% of green claims were vague, misleading, or unfounded. With ECGT applying since September 2026 and CSRD, UK SRS and SB 253 expecting assured data, self-reported emissions are a growing liability. This talk explains how independent verification under ISO 14064-3 works, common data gaps, and how to make emissions data audit-ready and reusable across disclosures. It also asks where and how AI can ease verification and where human independence must remain.</p>"
     },
     {
@@ -7195,6 +7242,29 @@
       "description": "<p>What changed in the org chart, the hiring bar, and the weekly rituals.</p>"
     },
     {
+      "id": "2f4c39b6-a68f-4324-abe6-e2bf07bb37a7",
+      "title": "What does it take to make AI systemic @ scale?",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "12:45",
+      "end": "13:00",
+      "rooms": [
+        "Amphitheater"
+      ],
+      "conferences": [
+        "Cloud Native AI Summit"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Romain Taillade",
+          "jobtitle": "Global CTO",
+          "company": "Decathlon"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "233bcf2f-c65a-4151-af90-088e7ef525fd",
       "title": "Lunch Break / Networking / Expo",
       "type": "Break",
@@ -8324,6 +8394,29 @@
       "description": ""
     },
     {
+      "id": "e7affe48-3510-41d3-b670-38309ef391ee",
+      "title": "Technoréalisme Bretagne",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "14:40",
+      "end": "15:20",
+      "rooms": [
+        "Davidia 3"
+      ],
+      "conferences": [
+        "Conférence des Technoréalistes"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Julien Gosseaume",
+          "jobtitle": "Conférencier & Brainstormer",
+          "company": "AI Zenith"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "bc36c4d4-7afa-4524-b1ae-d19f4fdb7c18",
       "title": "Souveraineté de l’IA : qui gouverne les conditions de notre jugement ?",
       "type": "Keynote",
@@ -8393,13 +8486,7 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [
-        {
-          "name": "Caroline Darmon",
-          "jobtitle": "CSR Director",
-          "company": "Publicis"
-        }
-      ],
+      "speakers": [],
       "description": "<p>Face aux manques de données disponibles sur cet impact, Publicis a créé avec les membres fondateurs AXA, Engie et le Groupe La Poste/ La Banque Postale, l'alliance &quot;GenAI footprint&quot; en association avec des chercheurs de Sustainable AI Group dont Sasha Luccioni et EcoLogits. L’objectif : quantifier et partager des données fiables sur l'empreinte CO2 des modèles GenAI pour la production de contenus.  Ces données alimentent un outil open source conçu par Publicis Sapient qui inclut déjà les données pour estimer texte et vidéo permettant de partager des premiers résultats. FDJ United, Accor, L’Oréal, Orange et Renault Group ​sont également membres partenaires de cette alliance, qui reste ouverte à d’autres, pour continuer de financer les travaux en cours et à venir sur l’image, le son (…) et l’impact au delà du CO2.</p>"
     },
     {
@@ -8942,7 +9029,7 @@
         },
         {
           "name": "Conor Molloy",
-          "jobtitle": "Senior Projects Manager",
+          "jobtitle": "Senior Manager",
           "company": "Bureau Veritas"
         },
         {
@@ -9610,11 +9697,6 @@
           "name": "Aurore Tual",
           "jobtitle": "Digital Ecodesign Program Manager",
           "company": "Thales"
-        },
-        {
-          "name": "Christophe Hirotani",
-          "jobtitle": "Référent Numérique Responsable CA-TS",
-          "company": "Crédit Agricole Technologies et Services"
         },
         {
           "name": "Tala Awada",
@@ -11545,13 +11627,7 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [
-        {
-          "name": "Tom Greenwood",
-          "jobtitle": "Co-founder",
-          "company": "Wholegrain Digital"
-        }
-      ],
+      "speakers": [],
       "description": "<p>For the first time in history, humans now live in a food system designed not for health or sustainability, but for addiction and profit. Fast food is engineered to stimulate a dopamine response through the constant drip of refined salt, sugars, and fats, stimulating our cravings for instant pleasure and contributing to a myriad of chronic health conditions. This pattern is mirrored in our digital world that now erodes our mental and societal wellbeing. This talk will explore how the industrialisation of food is now mirrored in the industrialisation of information, and what we can do about it.</p>"
     },
     {
@@ -11905,6 +11981,29 @@
       "description": "<p>Delegation to AI systems reduces the effort devoted to producing an output, yet it raises the demands placed on problem formulation, task decomposition, evaluation, integration, and accountability. The central organizational question is therefore how cognitive work is redistributed when AI enters a workflow, and whether humans retain the capacity to understand, assess, and justify the resulting output.</p>\n<p>In this talk, I develop the idea of The Cognitive Firm as an organizational architecture for allocating cognitive operations between humans and AI. Its central concern is Epistemic Ownership: the extent to which people remain able to direct a task, recognize the basis of its results, and incorporate those results into decisions for which they remain responsible.</p>\n<p>Evidence from the Anthropic Economic Index suggests that this redistribution differs across modes of use. API-based use is associated with human direction being located further upstream, where objectives, constraints, and validation rules are embedded in technical design. Conversational systems retain more direction within an iterative exchange, where users refine, evaluate, and accumulate understanding during execution. These patterns suggest that automation does not simply remove human cognitive work. It changes where that work occurs and which capabilities become organizationally decisive.</p>\n<p>My talk translates this trade-off into principles for designing AI workflows that increase productive delegation without hollowing out human judgment.</p>"
     },
     {
+      "id": "2715b00c-0ffc-43fb-bf54-7944e7625fa9",
+      "title": "The Past, Present, and Future of AI Infrastructure",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "09:45",
+      "end": "10:10",
+      "rooms": [
+        "Acacia 1"
+      ],
+      "conferences": [
+        "Cloud Native AI Summit"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Annie Talvasto",
+          "jobtitle": "Product Marketing & Community",
+          "company": "Upbound"
+        }
+      ],
+      "description": "<p>Everyone says they know where AI is going. The truth is, no one really does.</p>\n<p>So instead of pretending to predict the future, let’s look at the past. This keynote traces the relationship between AI and infrastructure through the people, ideas, and technical shifts that brought us here, from early machine intelligence to the platform shifts that shaped how we build and run systems today.</p>\n<p>Along the way, we’ll ask what actually changes when AI meets production reality, and look at the tooling, patterns, and open source work platform teams can use right now. What patterns from cloud native history are repeating? What mistakes should we avoid? And what kind of infrastructure will this next era require?</p>\n<p>The future is not predetermined. Especially in open source, it is something we get to build together.</p>"
+    },
+    {
       "id": "b511a76c-b92f-48c6-8398-7e564a6fc258",
       "title": "The Reliability Problem in AI Systems",
       "type": "Talk",
@@ -12135,31 +12234,6 @@
         }
       ],
       "description": "<p>Doctolib's AI ambitions are anything but ordinary: to fundamentally transform how healthcare professionals and patients interact, powered by data and artificial intelligence. But in an industry where trust is non-negotiable and the data involved is among the most sensitive there is, ambition alone isn't enough — you need infrastructure that can carry it.</p>\n<p>In this talk, Cédric Cormont, Engineering Director for Data &amp; AI Platform at Doctolib, shares how his team built an enterprise-grade Data &amp; AI platform by treating the security / legal / privacy triad not as a constraint, but as the foundation for every architectural decision. From healthcare data governance to tooling choices and build-vs-buy trade-offs, he'll share concrete lessons from scaling this transformation in one of Europe's most demanding regulatory environments.</p>"
-    },
-    {
-      "id": "d5d624b1-6959-4cca-8837-9631f4fec408",
-      "title": "Accountable by Design: The Missing Layer in Sovereign AI",
-      "type": "Keynote",
-      "date": "2026-12-03",
-      "start": "10:15",
-      "end": "10:40",
-      "rooms": [
-        "Baobab 3"
-      ],
-      "conferences": [
-        "Apidays"
-      ],
-      "tracks": [
-        "Fresh thinking from industry leaders"
-      ],
-      "speakers": [
-        {
-          "name": "Rory Blundell",
-          "jobtitle": "CEO",
-          "company": "Gravitee"
-        }
-      ],
-      "description": ""
     },
     {
       "id": "dc366ece-ea4a-497f-8524-3c782242ac47",
@@ -14552,6 +14626,31 @@
       "description": "<p>Most delivery teams do not lack information. They lack usable signal.</p>\n<p>We built an AI agent platform specialized in delivery management, adapted to our context and connected to our everyday tools. The ambition was simple: reduce the coordination burden on Delivery Managers by delegating repetitive work such as status collection, meeting preparation, action tracking, risk detection, dependency visibility, and project context retrieval.</p>\n<p>But the real lesson was sharper: AI agents do not just improve delivery management; they expose it. They reveal where reporting creates noise, where rituals lack decisions, where ownership is unclear, and where teams confuse visibility with control.</p>\n<p>This talk is a candid field report on what changed when we asked agents to take over a significant part of delivery operations. I will share where they created leverage, where they failed, and what we had to rethink to turn delivery noise into signal without outsourcing judgment, trust, or accountability.</p>"
     },
     {
+      "id": "567e37c1-5f12-4c8c-b858-cc8f507aeafb",
+      "title": "Making Your APIs AI-Ready",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "12:30",
+      "end": "12:55",
+      "rooms": [
+        "Baobab 3"
+      ],
+      "conferences": [
+        "Apidays"
+      ],
+      "tracks": [
+        "New Paradigms"
+      ],
+      "speakers": [
+        {
+          "name": "Mike Amundsen",
+          "jobtitle": "Author of \"Design and Build Great APIs\", API Strategist & Advisor",
+          "company": "amundsen.com, Inc."
+        }
+      ],
+      "description": "<p>This talk outlines five critical shifts organizations can make to ensure their API ecosystems are machine-ready: Intentionality, Context, Standardization, Discovery, and Adaptability. Drawing inspiration from pioneers like Donald Norman, Douglas Engelbart, Roy Fielding, Ted Nelson and Christopher Alexander, this session offers a strategic and actionable framework to help API teams prepare for the inevitable; machine-driven APIs.</p>"
+    },
+    {
       "id": "36cb4b9d-d849-4d1b-b3f8-58f05b692fdf",
       "title": "Minion-Driven Development: Deploying a Fleet of AI Agents",
       "type": "Talk",
@@ -15737,6 +15836,29 @@
       "description": "<p>Every server, storage array and switch kept in service is e-waste avoided and emissions not spent on new hardware. Evernex, a global IT Life Services provider with 40 years of experience in asset life extension, shares how third-party maintenance, refurbishment and responsible IT asset disposition keep data-centre equipment running well beyond the manufacturer's end of service life. From its Renew Center near Paris, EMEA's largest reconditioning and recycling facility for second-hand IT hardware, the workshop shows how to measure and scale circular IT.</p>"
     },
     {
+      "id": "7768166f-3009-4d98-93a1-9c81e5ab31d3",
+      "title": "Qualité et traçabilité des données : comment réduire l’empreinte de l’IA dès la source",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "14:25",
+      "end": "14:50",
+      "rooms": [
+        "Dragonnier 5"
+      ],
+      "conferences": [
+        "GreenIO"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Jawaher Allala",
+          "jobtitle": "CEO",
+          "company": "Systnaps"
+        }
+      ],
+      "description": "<p>Réduire l’empreinte de l’IA commence par une meilleure confiance dans les données et une réflexion sur leur parcours. Comment limiter la collecte, le stockage et les traitements inutiles ? Quand un algorithme déterministe suffit-il, et quand l’IA apporte-t-elle une réelle valeur ? Cette intervention propose une démarche concrète, de la donnée à l’algorithme puis à l’IA, pour choisir la solution la plus sobre sans perdre en fiabilité.</p>"
+    },
+    {
       "id": "c8d0a851-2155-46e4-a525-016e174eafb2",
       "title": "Yivi a wallet Europe can actually own",
       "type": "Talk",
@@ -16095,6 +16217,23 @@
         }
       ],
       "description": ""
+    },
+    {
+      "id": "97b67bcd-8d79-43de-9952-250710ed68fd",
+      "title": "The Town Hall Experience",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "14:30",
+      "end": "16:00",
+      "rooms": [
+        "Davidia 3"
+      ],
+      "conferences": [
+        "AI Collective"
+      ],
+      "tracks": [],
+      "speakers": [],
+      "description": "<p>A private, small-group conversation hosted by The AI Collective Paris. Participants will share their hopes and fears about AI and explore what they wish they understood better.</p>"
     },
     {
       "id": "a11ef9ad-d814-4086-983a-c4fd44e6af54",

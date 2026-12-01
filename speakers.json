@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-11-30T20:09:06+01:00",
+  "extracted_at": "2026-12-01T12:41:34+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -19,8 +19,8 @@
         {
           "title": "Agents Without Users: Giving Every Agent Its Own Identity",
           "date": "2026-12-01",
-          "start": "14:00",
-          "end": "14:25"
+          "start": "12:00",
+          "end": "12:25"
         }
       ]
     },
@@ -295,7 +295,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4819/conversions/d2f4cf10-bc88-4bee-9af5-2b9972323aeb-square.jpg?v=1795690850",
       "sessions": [
         {
-          "title": "Format interview : Comment adapter la gouvernance à un cycle de tech évolutif ?",
+          "title": "Interview : Les défis de l'industrialisation des agents IA",
           "date": "2026-12-01",
           "start": "11:00",
           "end": "11:25"
@@ -448,7 +448,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6293/conversions/2cf9ba77-e9e0-4b03-979d-75915bbda0d5-square.jpg?v=1795690907",
       "sessions": [
         {
-          "title": "PANEL 2 — LE FACTEUR HUMAIN DE LA TRANSFORMATION IA",
+          "title": "PANEL 2 — THE HUMAN FACTOR IN AI TRANSFORMATION",
           "date": "2026-12-01",
           "start": "12:00",
           "end": "12:30"
@@ -550,14 +550,7 @@
       "company": "ASSOCIATION ANCDAO",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6069/conversions/4e722bcd-7115-4562-b0f0-4ded2d165647-square.jpg?v=1795690866",
-      "sessions": [
-        {
-          "title": "Qualité de la donnée et valeur métier : comment l’IA conditionne aujourd’hui le périmètre et le rôle du CDO ?",
-          "date": "2026-12-01",
-          "start": "09:15",
-          "end": "10:10"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Alexis Revue",
@@ -1006,7 +999,14 @@
       "company": "Upbound",
       "bio": "Annie Talvasto is an award-winning international technology speaker and leader. She has spoken at over 100+ tech events worldwide, including KubeCon + CloudNativeCon and Microsoft Build & Ignite. She has been recognized with the CNCF Ambassador, Azure & AI Platform MVP awards. She has co-organized the Kubernetes & CNCF Finland meetup since 2017. In the past, she has also served as a track chair for KubeCon + CloudNativeCon, Program Chair for Secure AI Summit (powered by Cloud Native) and hosted Cloud Native Live, a weekly livestream by CNCF, for over 3 years.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6274/conversions/52957dcd-82d1-4fb7-a28a-245ecd98154c-square.jpg?v=1795690855",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "The Past, Present, and Future of AI Infrastructure",
+          "date": "2026-12-03",
+          "start": "09:45",
+          "end": "10:10"
+        }
+      ]
     },
     {
       "name": "Anthony Ammendolea",
@@ -1071,6 +1071,12 @@
           "date": "2026-12-01",
           "start": "09:15",
           "end": "10:10"
+        },
+        {
+          "title": "4 CDO Pitchs",
+          "date": "2026-12-01",
+          "start": "10:10",
+          "end": "10:40"
         }
       ]
     },
@@ -1420,7 +1426,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6737/conversions/88042b88-65a9-47f3-91a3-dedebb1e624c-square.jpg?v=1795690852",
       "sessions": [
         {
-          "title": "PANEL 2 — LE FACTEUR HUMAIN DE LA TRANSFORMATION IA",
+          "title": "PANEL 2 — THE HUMAN FACTOR IN AI TRANSFORMATION",
           "date": "2026-12-01",
           "start": "12:00",
           "end": "12:30"
@@ -2033,14 +2039,7 @@
       "company": "Publicis",
       "bio": "Caroline Darmon est Directrice RSE de Publicis en France, 2 ème groupe mondial et leader français du marketing, de la communication et de la transformation digitale des entreprises.",
       "avatar": "https://secure.gravatar.com/avatar/d7d251b1adabe16a653a3c418097875da35b983eb59df910828485e80aa5f105.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "Empreinte environnementale de l'IA Gen en open source : chercheurs et entreprises ensemble pour le bien commun",
-          "date": "2026-12-02",
-          "start": "14:50",
-          "end": "15:15"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Carsten Waldeck",
@@ -2158,7 +2157,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6073/conversions/028eaaec-5452-43a2-8be1-f82e056f7e6b-square.jpg?v=1795690877",
       "sessions": [
         {
-          "title": "5 CDO Pitchs",
+          "title": "4 CDO Pitchs",
           "date": "2026-12-01",
           "start": "10:10",
           "end": "10:40"
@@ -2192,6 +2191,12 @@
           "date": "2026-12-01",
           "start": "12:30",
           "end": "12:30"
+        },
+        {
+          "title": "AI and sectorial commons: mapping stakeholders and issues",
+          "date": "2026-12-01",
+          "start": "15:00",
+          "end": "15:55"
         },
         {
           "title": "Open source : la future clef de voûte de votre stratégie IT ?",
@@ -2384,14 +2389,7 @@
       "company": "Crédit Agricole Technologies et Services",
       "bio": "Sustainable IT expert, in charge of Crédit Agricole Technologies and Services’ Sustainable IT strategy. Contributor to AFNOR SPEC 2201, and to its transformation into ISO TS 20125-1 Digital Services Ecodesign. Convenor for ISO SC39 / WG4 Digital Services and Software Sustainability.",
       "avatar": "https://secure.gravatar.com/avatar/98a3b5cff5cf79217c7cbf10e29120b12b21eef7163012f1b2656656186bc883.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "Building the essential, efficiently: Eco-Design redefines our Digital Services",
-          "date": "2026-12-02",
-          "start": "16:30",
-          "end": "16:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Christophe Lalevée",
@@ -2528,9 +2526,9 @@
     },
     {
       "name": "Conor Molloy",
-      "jobtitle": "Senior Projects Manager",
+      "jobtitle": "Senior Manager",
       "company": "Bureau Veritas",
-      "bio": "Data Center sustainability and energy efficiency expert",
+      "bio": "My role withing Bureau Veritas is focused on supporting businesses working from digital platforms, Sata Centers, and cloud service providers with independent verification, conformity assessments, and consultancy ensuring sustainability, energy efficiency, resilience, and safe data exchange.",
       "avatar": "https://secure.gravatar.com/avatar/701019f1e248265c792801aa18f8197292f7c090b4ac13d6ea8479e9a965d241.jpg?s=120&d=mp&r=g",
       "sessions": [
         {
@@ -2706,6 +2704,21 @@
           "date": "2026-12-01",
           "start": "14:00",
           "end": "14:25"
+        }
+      ]
+    },
+    {
+      "name": "Dan Zanzouri",
+      "jobtitle": "Account Executive UpMarket",
+      "company": "Zoom",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6995/conversions/19bd13ce-53ed-45cf-8dc4-85100ef273e5-square.jpg?v=1796108698",
+      "sessions": [
+        {
+          "title": "Construire des architectures IA agentiques personnalisées",
+          "date": "2026-12-01",
+          "start": "11:25",
+          "end": "12:00"
         }
       ]
     },
@@ -3310,8 +3323,8 @@
         {
           "title": "API & marketing for agents",
           "date": "2026-12-01",
-          "start": "15:00",
-          "end": "15:25"
+          "start": "14:30",
+          "end": "14:55"
         }
       ]
     },
@@ -3603,12 +3616,6 @@
       "bio": "Enzo Sad-Eddine is an AI, cloud and cybersecurity architect specialised in building secure, enterprise-grade technology platforms.\n\nHe is currently Principal AI & GenAI Architect at Thales, where he acts as Design Authority for the group’s GenAI platform, designed to operate across public cloud, on-premise and air-gapped environments for more than 80,000 employees in 65 countries.\n\nPreviously Head of Cybersecurity at TotalEnergies and Lead Architect / DevSecOps at TF1, Enzo has worked at the intersection of AI infrastructure, cloud architecture, cybersecurity and large-scale systems throughout his career.\n\nHis focus today is on making AI deployable where enterprise constraints are the highest: security, sovereignty, scalability and control.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6522/conversions/99b11e62-59ec-4ec0-b573-3cf80e38dc92-square.jpg?v=1795690990",
       "sessions": [
-        {
-          "title": "PANEL 1 — LEADERSHIP IA",
-          "date": "2026-12-01",
-          "start": "11:30",
-          "end": "11:55"
-        },
         {
           "title": "How much does your AI cost, really ?",
           "date": "2026-12-03",
@@ -4962,6 +4969,21 @@
       ]
     },
     {
+      "name": "Hicham Tahiri",
+      "jobtitle": "Founder & CEO",
+      "company": "Smartly AI",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6992/conversions/2cca7983-8c51-4837-a3a3-2ad0be6eb8d4-square.jpg?v=1796069724",
+      "sessions": [
+        {
+          "title": "Would You Ship It? A Playbook for Taking GenAI to Production",
+          "date": "2026-12-01",
+          "start": "15:00",
+          "end": "15:25"
+        }
+      ]
+    },
+    {
       "name": "Hugo Duminil-Copin",
       "jobtitle": "Mathematicien",
       "company": "IHES",
@@ -5377,7 +5399,14 @@
       "company": "Systnaps",
       "bio": "Jawaher ALLALA, cofondatrice de SYSTNAPS et créatrice de Data Recycling®, met 25 ans d’expertise Data & IA au service d’un numérique sobre.",
       "avatar": "https://secure.gravatar.com/avatar/2e2b409e5c8ffd97d6bb74db42752560c46b76beead3ff4a81428cd5988122d0.jpg?s=120&d=mp&r=g",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Qualité et traçabilité des données : comment réduire l’empreinte de l’IA dès la source",
+          "date": "2026-12-03",
+          "start": "14:25",
+          "end": "14:50"
+        }
+      ]
     },
     {
       "name": "Jean Burellier",
@@ -6015,7 +6044,29 @@
       "company": "AI Zenith",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4840/conversions/5432b48c-e25e-4bf3-ad12-879dfaded55d-square.jpg?v=1795690908",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Technoréalisme Bretagne",
+          "date": "2026-12-02",
+          "start": "14:40",
+          "end": "15:20"
+        }
+      ]
+    },
+    {
+      "name": "Julien Jardin",
+      "jobtitle": "Co-fondateur",
+      "company": "Xpcloud",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6998/conversions/196ae784-76be-4d8b-b16e-c9b5adcc5d7a-square.jpg?v=1796109328",
+      "sessions": [
+        {
+          "title": "Construire des architectures IA agentiques personnalisées",
+          "date": "2026-12-01",
+          "start": "11:25",
+          "end": "12:00"
+        }
+      ]
     },
     {
       "name": "Julien Mangeard",
@@ -6297,6 +6348,21 @@
       ]
     },
     {
+      "name": "Karthikeyan Bhargavan",
+      "jobtitle": "CEO",
+      "company": "pereq",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6993/conversions/8db286f9-ef17-48bd-ac0a-aefe73621af6-square.jpg?v=1796105897",
+      "sessions": [
+        {
+          "title": "Good Vibes with Formal Proofs",
+          "date": "2026-12-01",
+          "start": "12:30",
+          "end": "12:55"
+        }
+      ]
+    },
+    {
       "name": "Katarina Krcunovic",
       "jobtitle": "Chief data officer",
       "company": "EAU DE PARIS",
@@ -6304,7 +6370,7 @@
       "avatar": "https://secure.gravatar.com/avatar/42fe8320e6838de5bef023c41dc64189475b39f55681a5c4d826307eecd8e9c3.jpg?s=120&d=mp&r=g",
       "sessions": [
         {
-          "title": "5 CDO Pitchs",
+          "title": "4 CDO Pitchs",
           "date": "2026-12-01",
           "start": "10:10",
           "end": "10:40"
@@ -6723,7 +6789,7 @@
       "jobtitle": "Green IT Manager",
       "company": "Worldline",
       "bio": "Sustainability advocate at Worldline, driving eco-design for digital services to cut environmental impact.",
-      "avatar": "https://secure.gravatar.com/avatar/0ac4e16c52665b6c2f9facb69f63fc1f27f7a89aedf8f728dff3fcf95696c475.jpg?s=120&d=mp&r=g",
+      "avatar": "https://secure.gravatar.com/avatar/ef68099b6739b85aa858c77fd16f0c5547ec0679c46462e9dc274f936e215417.jpg?s=120&d=mp&r=g",
       "sessions": [
         {
           "title": "Building the essential, efficiently: Eco-Design redefines our Digital Services",
@@ -7044,8 +7110,8 @@
         {
           "title": "Open Models and Agents: Lessons from Mobile Industry",
           "date": "2026-12-01",
-          "start": "12:00",
-          "end": "12:25"
+          "start": "14:00",
+          "end": "14:25"
         }
       ]
     },
@@ -7257,18 +7323,6 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/3216/conversions/390bc762-7e9e-4635-9bbc-d648f8f38b98-square.jpg?v=1795690727",
       "sessions": [
         {
-          "title": "\"Demain l'IA aux commandes\"",
-          "date": "2026-12-01",
-          "start": "16:00",
-          "end": "16:10"
-        },
-        {
-          "title": "Panel : Vers des IA de recommandation démocratiques – Le projet Tournesol",
-          "date": "2026-12-01",
-          "start": "16:30",
-          "end": "16:55"
-        },
-        {
           "title": "Émission Spéciale \"Youtube et la Vulga Tech\"",
           "date": "2026-12-03",
           "start": "09:45",
@@ -7379,6 +7433,14 @@
           "end": "10:20"
         }
       ]
+    },
+    {
+      "name": "Marianne Allanic",
+      "jobtitle": "AI & Healthcare | Founder",
+      "company": "Althenas",
+      "bio": "",
+      "avatar": "https://secure.gravatar.com/avatar/34c68642435031d7bef5a0d04bb2ef610d67fb2915a8b227323d9d197f402d36.jpg?s=120&d=mp&r=g",
+      "sessions": []
     },
     {
       "name": "Marie Paindavoine",
@@ -7863,14 +7925,7 @@
       "company": "Worldline",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6407/conversions/73af0bdf-1237-452f-bd7f-d61b03a3e4d6-square.jpg?v=1795690947",
-      "sessions": [
-        {
-          "title": "5 CDO Pitchs",
-          "date": "2026-12-01",
-          "start": "10:10",
-          "end": "10:40"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Mehdi Houas",
@@ -7971,7 +8026,14 @@
       "company": "Carbonology",
       "bio": "Founder and CEO of Carbonology® and Blackmores. Host of The ISO Show podcast. MRes researcher on ISO 14064-3 verification.",
       "avatar": "https://secure.gravatar.com/avatar/e5ab48a362eafd89ca32c1a11d4f91d6eb50e71d65ff938353582ddbbacbeea8.jpg?s=120&d=mp&r=g",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Trusting the “Green” in Tech: How ISO 14064 Third-Party Verification Combats Greenwashing",
+          "date": "2026-12-02",
+          "start": "10:35",
+          "end": "11:00"
+        }
+      ]
     },
     {
       "name": "Meriem Berkane",
@@ -7994,7 +8056,14 @@
       "company": "Sanofi",
       "bio": "Meriem Toudjine is a Digital & AI Transformation Strategy Leader at Sanofi, with 14 years of experience spanning pharmaceutical R&D, Manufacturing & Supply, Engineering and Digital Product Leadership.\n\nHer career has evolved from engineering and technology delivery to enterprise-level strategy, giving her a distinctive perspective that combines a strong technical foundation with business, organizational and strategic thinking.\n\nToday, Meriem focuses on how organizations can scale digital and AI transformation across complex and diverse enterprises, connecting strategy, operating model design, AI enablement, product thinking and measurable value creation.\n\nAt Sanofi, she contributes to shaping and scaling transformation strategies that help teams move from experimentation to adoption and, ultimately, enterprise-wide scale. Her approach connects technology, AI, people, ways of working and operating models to create sustainable impact. Her perspective is shaped by a career spent bridging technology, business and execution, and by a constant focus on how organizations can evolve to capture the full value of new technologies.\n\nHer focus today is simple: turning vision into strategy, strategy into transformation, and transformation into sustainable impact at scale.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6849/conversions/9ecbfe50-82f4-4721-a575-1b87af1a920a-square.jpg?v=1795690908",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Faster at What? Using AI for Impact, Not Just Speed",
+          "date": "2026-12-01",
+          "start": "11:00",
+          "end": "11:25"
+        }
+      ]
     },
     {
       "name": "Meryem Benaich",
@@ -8221,6 +8290,12 @@
           "date": "2026-12-02",
           "start": "10:00",
           "end": "10:25"
+        },
+        {
+          "title": "Making Your APIs AI-Ready",
+          "date": "2026-12-03",
+          "start": "12:30",
+          "end": "12:55"
         }
       ]
     },
@@ -8307,7 +8382,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4996/conversions/cea2e7ca-28bd-4af9-be04-8884414597d7-square.jpg?v=1795690638",
       "sessions": [
         {
-          "title": "PANEL 2 — LE FACTEUR HUMAIN DE LA TRANSFORMATION IA",
+          "title": "PANEL 2 — THE HUMAN FACTOR IN AI TRANSFORMATION",
           "date": "2026-12-01",
           "start": "12:00",
           "end": "12:30"
@@ -8436,6 +8511,21 @@
           "date": "2026-12-03",
           "start": "14:20",
           "end": "14:40"
+        }
+      ]
+    },
+    {
+      "name": "Nadège Brun",
+      "jobtitle": "Transformation Digitale & Stratégie IA",
+      "company": "TotalEnergies",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6996/conversions/22c3e99b-d38f-4685-a1a9-9849090bb444-square.jpg?v=1796108918",
+      "sessions": [
+        {
+          "title": "Pourquoi les projets IA ne fonctionnent pas ?",
+          "date": "2026-12-01",
+          "start": "12:00",
+          "end": "13:00"
         }
       ]
     },
@@ -9437,6 +9527,21 @@
       "sessions": []
     },
     {
+      "name": "Pierre Krajewski",
+      "jobtitle": "Solution engineer",
+      "company": "Zoom",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6997/conversions/652f5591-93e7-4be5-83b5-853f328e49aa-square.jpg?v=1796109088",
+      "sessions": [
+        {
+          "title": "Pourquoi les projets IA ne fonctionnent pas ?",
+          "date": "2026-12-01",
+          "start": "12:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
       "name": "Pierre Lacombe",
       "jobtitle": "CEO",
       "company": "Celestory",
@@ -10043,6 +10148,12 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6747/conversions/398bf6c7-684d-4acb-b750-0d69637c9062-square.jpg?v=1795690877",
       "sessions": [
         {
+          "title": "What does it take to make AI systemic @ scale?",
+          "date": "2026-12-02",
+          "start": "12:45",
+          "end": "13:00"
+        },
+        {
           "title": "Ils sont passés dans \"à la French\" Ou en sont ils?",
           "date": "2026-12-03",
           "start": "14:15",
@@ -10071,14 +10182,7 @@
       "company": "Gravitee",
       "bio": "Rory Blundell is the CEO of Gravitee, the AI agent management platform he has taken from an early-stage startup to a Series C company serving enterprise and government customers. He champions an agent accountability framework built on identity, role, authority, oversight and recourse, so that a named human stays in the lead of every AI agent an organization deploys.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6141/conversions/ca57e2ba-21e3-4615-bea3-90954be5f0bd-square.jpg?v=1795691014",
-      "sessions": [
-        {
-          "title": "Accountable by Design: The Missing Layer in Sovereign AI",
-          "date": "2026-12-03",
-          "start": "10:15",
-          "end": "10:40"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Rose Djagbre",
@@ -10339,6 +10443,14 @@
           "end": "14:25"
         }
       ]
+    },
+    {
+      "name": "Samuel Forouhar Afarin",
+      "jobtitle": "Evernex",
+      "company": "Sales Manager",
+      "bio": "Why replace hardware that still works? That's the question Samuel Forouhar, Sales Manager New Business at Evernex, helps IT teams answer. For 8 years, across Europe and Africa, he has helped them extend equipment life and cut costs.",
+      "avatar": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzAwIDMwMCI+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxNiIgcnk9IjE2IiBmaWxsPSIjOTFkNzQyIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTIlIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIKICAgICAgICBmb250LXNpemU9IjY0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj4KICAgIFNBCjwvdGV4dD4KPC9zdmc+",
+      "sessions": []
     },
     {
       "name": "Samuel Gaus",
@@ -11555,14 +11667,7 @@
       "company": "Wholegrain Digital",
       "bio": "Tom Greenwood is co-founder of B Corp digital agency Wholegrain Digital. He wrote the book 'Sustainable Web Design' and his new book 'Overton’s Garden' invites you to discover radical possibilities for sustainability and hope.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/1668/conversions/dbde78a5-17f9-4947-bad6-30a60f8a4a46-square.jpg?v=1795690546",
-      "sessions": [
-        {
-          "title": "Salt, Fat, Sugar, Data",
-          "date": "2026-12-03",
-          "start": "09:30",
-          "end": "10:05"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Tom Lucas",
@@ -11948,14 +12053,7 @@
       "company": "CREDIT AGRICOLE",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6860/conversions/3671cb5e-a049-4a67-b7e7-16c5546d7006-square.jpg?v=1795690936",
-      "sessions": [
-        {
-          "title": "5 CDO Pitchs",
-          "date": "2026-12-01",
-          "start": "10:10",
-          "end": "10:40"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Weronika Kołodziej",
@@ -12292,6 +12390,21 @@
           "date": "2026-12-01",
           "start": "12:30",
           "end": "12:55"
+        }
+      ]
+    },
+    {
+      "name": "Yohan Choukroun",
+      "jobtitle": "AI & Data Science Director",
+      "company": "BELIEVE",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6994/conversions/2a41f75c-97bf-4f04-9861-ea9a8297b7d9-square.jpg?v=1796108327",
+      "sessions": [
+        {
+          "title": "4 CDO Pitchs",
+          "date": "2026-12-01",
+          "start": "10:10",
+          "end": "10:40"
         }
       ]
     },
