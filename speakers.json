@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-02T09:57:13+01:00",
+  "extracted_at": "2026-12-02T16:09:56+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -1219,7 +1219,14 @@
       "company": "Edhec Business School",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6373/conversions/f067c641-320c-4926-b2a7-e7c0a2a6637a-square.jpg?v=1795690865",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Approche technoréaliste hardcore",
+          "date": "2026-12-02",
+          "start": "15:30",
+          "end": "16:00"
+        }
+      ]
     },
     {
       "name": "Arnaud Serfaty",
@@ -1840,7 +1847,7 @@
           "title": "Table ronde « Et si la prochaine coupure touchait la géostack ? »",
           "date": "2026-12-03",
           "start": "14:10",
-          "end": "15:05"
+          "end": "15:30"
         }
       ]
     },
@@ -2126,12 +2133,6 @@
           "date": "2026-12-03",
           "start": "11:20",
           "end": "11:55"
-        },
-        {
-          "title": "Build creative, interactive apps & games",
-          "date": "2026-12-03",
-          "start": "15:55",
-          "end": "16:30"
         }
       ]
     },
@@ -2254,7 +2255,7 @@
           "title": "Table ronde « Et si la prochaine coupure touchait la géostack ? »",
           "date": "2026-12-03",
           "start": "14:10",
-          "end": "15:05"
+          "end": "15:30"
         }
       ]
     },
@@ -2633,7 +2634,7 @@
           "title": "Table ronde « Et si la prochaine coupure touchait la géostack ? »",
           "date": "2026-12-03",
           "start": "14:10",
-          "end": "15:05"
+          "end": "15:30"
         }
       ]
     },
@@ -2721,14 +2722,7 @@
       "company": "Scaleway",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4954/conversions/37f9593a-8f37-4b42-bf04-ac0bb74f0b0e-square.jpg?v=1795690996",
-      "sessions": [
-        {
-          "title": "Scaleway keynote with damien lucas",
-          "date": "2026-12-02",
-          "start": "11:20",
-          "end": "11:45"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Damien Nierat",
@@ -3167,7 +3161,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/5457/conversions/825b1552-aad8-4321-96f3-cd58a949004b-square.jpg?v=1795690963",
       "sessions": [
         {
-          "title": "How API and AI Tools work together across Netherlands Government",
+          "title": "From Prompt to Production: A Compliant-by-Design Toolchain for Government APIs",
           "date": "2026-12-03",
           "start": "10:15",
           "end": "10:40"
@@ -4331,8 +4325,8 @@
         {
           "title": "Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience",
           "date": "2026-12-03",
-          "start": "15:05",
-          "end": "15:30"
+          "start": "16:00",
+          "end": "16:30"
         }
       ]
     },
@@ -4400,6 +4394,21 @@
           "date": "2026-12-03",
           "start": "09:15",
           "end": "09:30"
+        }
+      ]
+    },
+    {
+      "name": "Galaad Neau",
+      "jobtitle": "Head of AI",
+      "company": "Celestory",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7009/conversions/de9281cd-d7ed-48d6-90e8-c5c492de5460-square.jpg?v=1796211502",
+      "sessions": [
+        {
+          "title": "AI Needs a Harness: Creating Interactive Experiences Without Code",
+          "date": "2026-12-03",
+          "start": "16:15",
+          "end": "16:35"
         }
       ]
     },
@@ -5614,6 +5623,12 @@
           "end": "15:40"
         },
         {
+          "title": "Entrepreneur, former DINUM advisor",
+          "date": "2026-12-02",
+          "start": "11:20",
+          "end": "11:45"
+        },
+        {
           "title": "Fireside chat with Mehdi",
           "date": "2026-12-02",
           "start": "11:20",
@@ -6147,14 +6162,7 @@
       "company": "AI Zenith",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/4840/conversions/5432b48c-e25e-4bf3-ad12-879dfaded55d-square.jpg?v=1795690908",
-      "sessions": [
-        {
-          "title": "Technoréalisme Bretagne",
-          "date": "2026-12-02",
-          "start": "14:40",
-          "end": "15:20"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Julien Jardin",
@@ -6808,14 +6816,7 @@
       "company": "CND",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6352/conversions/f08d31ce-6771-43ea-9ed8-453867ad6ecc-square.jpg?v=1795691016",
-      "sessions": [
-        {
-          "title": "Intelligence animale, intelligence artificielle: tout pareil?",
-          "date": "2026-12-02",
-          "start": "15:20",
-          "end": "16:00"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Lauren Ducrey",
@@ -7313,7 +7314,7 @@
           "title": "Table ronde « Et si la prochaine coupure touchait la géostack ? »",
           "date": "2026-12-03",
           "start": "14:10",
-          "end": "15:05"
+          "end": "15:30"
         }
       ]
     },
@@ -7924,12 +7925,6 @@
           "date": "2026-12-02",
           "start": "12:15",
           "end": "12:45"
-        },
-        {
-          "title": "Ils sont passés dans \"à la French\" Ou en sont ils?",
-          "date": "2026-12-03",
-          "start": "14:15",
-          "end": "15:00"
         }
       ]
     },
@@ -8076,6 +8071,12 @@
           "date": "2026-12-02",
           "start": "11:10",
           "end": "11:20"
+        },
+        {
+          "title": "Entrepreneur, former DINUM advisor",
+          "date": "2026-12-02",
+          "start": "11:20",
+          "end": "11:45"
         },
         {
           "title": "Opening et betisier",
@@ -9092,6 +9093,12 @@
           "date": "2026-12-02",
           "start": "12:15",
           "end": "12:45"
+        },
+        {
+          "title": "Sous l'emprise du code",
+          "date": "2026-12-02",
+          "start": "12:50",
+          "end": "13:00"
         }
       ]
     },
@@ -9146,14 +9153,7 @@
       "company": "Vates",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6094/conversions/64e27b58-fd7b-4cce-a7a5-e09b1ede7501-square.jpg?v=1795690934",
-      "sessions": [
-        {
-          "title": "Stop Planting Only Corn: Why Resilient Infrastructure Needs Diversity",
-          "date": "2026-12-02",
-          "start": "15:00",
-          "end": "15:25"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Olivier Poupeney",
@@ -9225,8 +9225,8 @@
         {
           "title": "In place of fountains, aqueducts. On public investment in open digital infrastructure.",
           "date": "2026-12-02",
-          "start": "17:30",
-          "end": "17:55"
+          "start": "17:00",
+          "end": "17:25"
         }
       ]
     },
@@ -9477,6 +9477,12 @@
           "end": "10:10"
         },
         {
+          "title": "No AI without APIs: API Testing Made Simple",
+          "date": "2026-12-03",
+          "start": "12:30",
+          "end": "12:55"
+        },
+        {
           "title": "Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release",
           "date": "2026-12-03",
           "start": "14:00",
@@ -9708,27 +9714,20 @@
       "company": "Celestory",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6630/conversions/3b56efbd-5983-4d0f-94e8-afb43bff94fb-square.jpg?v=1795691012",
-      "sessions": [
-        {
-          "title": "Build creative, interactive apps & games",
-          "date": "2026-12-03",
-          "start": "15:55",
-          "end": "16:30"
-        }
-      ]
+      "sessions": []
     },
     {
-      "name": "PIerre Pezziardi",
-      "jobtitle": "Head of Product Management at France Travail, former DINUM advisor",
-      "company": "France Travail",
+      "name": "Pierre Pezziardi",
+      "jobtitle": "Entrepreneur, former DINUM advisor",
+      "company": "",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6773/conversions/404f48c0-afc6-4279-a1f5-452da62a0fe7-square.jpg?v=1795690942",
       "sessions": [
         {
-          "title": "Digital sovereignty : less plans, more products",
+          "title": "Which future(s) for LaSuite ?",
           "date": "2026-12-02",
-          "start": "17:00",
-          "end": "17:25"
+          "start": "16:30",
+          "end": "16:55"
         },
         {
           "title": "Ils sont passés dans \"à la French\" Ou en sont ils?",
@@ -9922,12 +9921,6 @@
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6353/conversions/49b42729-9e1a-4f2a-ba08-b059663852b6-square.jpg?v=1795691018",
       "sessions": [
-        {
-          "title": "\"Entreprises au bord de l'amnésie : Stratégie pour lutter contre l'érosion des savoirs à l'ère de l'IA et des ruptures\"",
-          "date": "2026-12-02",
-          "start": "16:00",
-          "end": "16:10"
-        },
         {
           "title": "IA : Entreprises au bord de l'amnésie",
           "date": "2026-12-02",
@@ -10425,14 +10418,7 @@
       "company": "IGN",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6776/conversions/0fc19419-dc11-4283-a11a-06e158d23f31-square.jpg?v=1795690947",
-      "sessions": [
-        {
-          "title": "La Dynamique IGN dans Eurocomons",
-          "date": "2026-12-02",
-          "start": "16:30",
-          "end": "16:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Ryan Lahfa",
@@ -10446,6 +10432,21 @@
           "date": "2026-12-02",
           "start": "14:00",
           "end": "14:25"
+        }
+      ]
+    },
+    {
+      "name": "Régis Haubourg",
+      "jobtitle": "Open source steward",
+      "company": "QGIS.ORG",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7011/conversions/11fb0a14-fdf5-4377-9fd1-80df9df24518-square.jpg?v=1796222433",
+      "sessions": [
+        {
+          "title": "Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience",
+          "date": "2026-12-03",
+          "start": "16:00",
+          "end": "16:30"
         }
       ]
     },
@@ -10796,6 +10797,21 @@
           "date": "2026-12-02",
           "start": "17:15",
           "end": "17:55"
+        }
+      ]
+    },
+    {
+      "name": "Setra Rakotomavo",
+      "jobtitle": "Head of IT Strategy Department",
+      "company": "La Poste",
+      "bio": "",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/7010/conversions/ead8cfa2-5732-457a-94f9-ba7e9151efc0-square.jpg?v=1796222173",
+      "sessions": [
+        {
+          "title": "Table ronde « Et si la prochaine coupure touchait la géostack ? »",
+          "date": "2026-12-03",
+          "start": "14:10",
+          "end": "15:30"
         }
       ]
     },
@@ -11784,7 +11800,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6473/conversions/048a0019-0134-4fa7-8830-aae8250fc59f-square.jpg?v=1795690884",
       "sessions": [
         {
-          "title": "Build creative, interactive apps & games",
+          "title": "The Digital Factory: Shipping Real Products with an AI Harness",
           "date": "2026-12-03",
           "start": "15:55",
           "end": "16:30"
@@ -12075,8 +12091,8 @@
         {
           "title": "Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience",
           "date": "2026-12-03",
-          "start": "15:05",
-          "end": "15:30"
+          "start": "16:00",
+          "end": "16:30"
         }
       ]
     },
@@ -12389,6 +12405,12 @@
           "date": "2026-12-01",
           "start": "15:00",
           "end": "15:55"
+        },
+        {
+          "title": "Ouverture, dans la suite de l’Appel de Tours",
+          "date": "2026-12-03",
+          "start": "14:00",
+          "end": "14:10"
         }
       ]
     },

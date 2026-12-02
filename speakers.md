@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-12-02T09:57:13+01:00
+> Last update: 2026-12-02T16:09:56+01:00
 
 All times are local Paris time.
 
@@ -637,6 +637,8 @@ Throughout my career I have worked closely with customers, partners, engineering
 
 - Job title: Professor of Law
 - Company: Edhec Business School
+- Sessions:
+  - Approche technoréaliste hardcore (2 December 2026, 15:30–16:00)
 
 ### Arnaud Serfaty
 
@@ -964,7 +966,7 @@ Co-founder of Hubblo, a cooperative providing intelligence and guidance for tech
 - Job title: Responsable plateformes open data et API
 - Company: SNCF
 - Sessions:
-  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:05)
+  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:30)
 
 ### Betty Beauge
 
@@ -1107,7 +1109,6 @@ Caroline Darmon est Directrice RSE de Publicis en France, 2 ème groupe mondial 
   - Opening DRE et BIS (2 December 2026, 09:15–09:20)
   - Opening Session (2 December 2026, 09:15–09:30)
   - Building with agents, building agents (3 December 2026, 11:20–11:55)
-  - Build creative, interactive apps & games (3 December 2026, 15:55–16:30)
 
 ### Cedric Pinson
 
@@ -1163,7 +1164,7 @@ Créateur du Baguette Index avec Louis-Marie Lorin.
   - AI model for Maps (1 December 2026, 12:30–12:30)
   - AI and sectorial commons: mapping stakeholders and issues (1 December 2026, 15:00–15:55)
   - Open source : la future clef de voûte de votre stratégie IT ? (3 December 2026, 09:30–11:15)
-  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:05)
+  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:30)
 
 ### Charlie Vernot-Rochey
 
@@ -1352,7 +1353,7 @@ Constance Lavergne is an expert in information security and digital trust who he
 
 - Job title: Vice présidente de la Région Pays de la Loire - Présidente d’Open Data France
 - Sessions:
-  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:05)
+  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:30)
 
 ### Corentin Dancette
 
@@ -1395,8 +1396,6 @@ Celya Gruson Daniel is an associate researcher in social sciences (COSTECH labor
 
 - Job title: CEO
 - Company: Scaleway
-- Sessions:
-  - Scaleway keynote with damien lucas (2 December 2026, 11:20–11:45)
 
 ### Damien Nierat
 
@@ -1621,7 +1620,7 @@ He writes a thought-leadership series on “data disorder”, on why data-rich c
 
 - Company: Geonovum
 - Sessions:
-  - How API and AI Tools work together across Netherlands Government (3 December 2026, 10:15–10:40)
+  - From Prompt to Production: A Compliant-by-Design Toolchain for Government APIs (3 December 2026, 10:15–10:40)
 
 ### Djalel Benbouzid
 
@@ -2253,7 +2252,7 @@ Frode Ettesvoll is the CEO of Compose Software, the Oslo-based low-code platform
 - Job title: Chef du département géospatial
 - Company: CampToCamp
 - Sessions:
-  - Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience (3 December 2026, 15:05–15:30)
+  - Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience (3 December 2026, 16:00–16:30)
 
 ### Frédéric Rivain
 
@@ -2290,6 +2289,13 @@ I'm a backend software engineer at Swapcard, an event technology platform used b
 
 Gaël is the founder of the Green IO podcast and eponymous conferences, empowering responsible technologists in building a greener digital world. He’s a former CTO in
 FinTech and PropTech and now does public speaking, teaching and, consulting in Tech Sustainability & Responsible AI.
+
+### Galaad Neau
+
+- Job title: Head of AI
+- Company: Celestory
+- Sessions:
+  - AI Needs a Harness: Creating Interactive Experiences Without Code (3 December 2026, 16:15–16:35)
 
 ### Galina Tuova
 
@@ -2938,6 +2944,7 @@ I have been thanked for my work around automation of processes allowing the comp
 - Sessions:
   - AI Edge for the AI Age: Streaming Data for Robots and Drones (1 December 2026, 11:30–11:55)
   - Secure Low-Latency Video & C2 (1 December 2026, 15:20–15:40)
+  - Entrepreneur, former DINUM advisor (2 December 2026, 11:20–11:45)
   - Fireside chat with Mehdi (2 December 2026, 11:20–11:45)
   - Opening et betisier (3 December 2026, 09:15–09:45)
   - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
@@ -3233,8 +3240,6 @@ Julien is the Engineering Lead for the collaboration with AI Frontier Labs. He h
 
 - Job title: Conférencier & Brainstormer
 - Company: AI Zenith
-- Sessions:
-  - Technoréalisme Bretagne (2 December 2026, 14:40–15:20)
 
 ### Julien Jardin
 
@@ -3569,8 +3574,6 @@ Ingénieure, spécialisée dans les enjeux du Numérique et de l'IA, Laure accom
 
 - Job title: Réserviste opérationnelle du numérique
 - Company: CND
-- Sessions:
-  - Intelligence animale, intelligence artificielle: tout pareil? (2 December 2026, 15:20–16:00)
 
 ### Lauren Ducrey
 
@@ -3856,7 +3859,7 @@ Lucas Mundinger is a Data Integration Project Manager at VINCI Construction. Ove
 - Job title: Directeur adjoint R&D et Directeur Open Source
 - Company: RTE
 - Sessions:
-  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:05)
+  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:30)
 
 ### Ludi Akué
 
@@ -4174,7 +4177,6 @@ Matthias is a techie at heart with a background in APIs, AI, security and softwa
 - Company: ADEO
 - Sessions:
   - Panel :CIOs on the front line of Digital Sovereignty (2 December 2026, 12:15–12:45)
-  - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Matthieu Lambda
 
@@ -4245,6 +4247,7 @@ President of Numeum, the French digital industry association, since July 2026. H
   - Opening DRE et BIS (2 December 2026, 09:15–09:20)
   - Welcome and Opening Remarks (2 December 2026, 09:15–09:30)
   - Welcoming address (2 December 2026, 11:10–11:20)
+  - Entrepreneur, former DINUM advisor (2 December 2026, 11:20–11:45)
   - Opening et betisier (3 December 2026, 09:15–09:45)
   - Dwich Quiz, le burger quizz à la French (3 December 2026, 11:30–12:00)
   - Annonces (3 December 2026, 12:45–13:00)
@@ -4769,6 +4772,7 @@ Nolwenn Godard was appointed by California's Governor to lead the Office of Data
 - Company: BPCE SI
 - Sessions:
   - Panel :CIOs on the front line of Digital Sovereignty (2 December 2026, 12:15–12:45)
+  - Sous l'emprise du code (2 December 2026, 12:50–13:00)
 
 Nouamane Cherkaoui started his career in venture capital and e-payment systems, founding his startup in 2001. He is an experienced Chief Information, Transformation, and Tech-Data Officer in financial services, having led IT transformation projects at major institutions. Since 2021, he has been leading Transformation & Strategy at BPCE SI within the BPCE Group. Nouamane is also an author, and a member of the Data & AI Think Tank, speaking on digital transformation, APIs, AI, and collaboration with tech startups.
 
@@ -4798,8 +4802,6 @@ Oliver Cronk (Architect Tomorrow) is an experienced and influential member of th
 
 - Job title: CEO
 - Company: Vates
-- Sessions:
-  - Stop Planting Only Corn: Why Resilient Infrastructure Needs Diversity (2 December 2026, 15:00–15:25)
 
 ### Olivier Poupeney
 
@@ -4841,7 +4843,7 @@ Over 20 years experience as a Software Developer and software architect on Micro
 - Job title: Technologist
 - Company: Sovereign Tech Agency
 - Sessions:
-  - In place of fountains, aqueducts. On public investment in open digital infrastructure. (2 December 2026, 17:30–17:55)
+  - In place of fountains, aqueducts. On public investment in open digital infrastructure. (2 December 2026, 17:00–17:25)
 
 ### Paolo Malinverno
 
@@ -4974,6 +4976,7 @@ Petar is a Software Engineer at Unikraft, building Kubernetes integration for Un
 - Company: Karate Labs
 - Sessions:
   - Karate Agent: what an agent can actually verify, and what it cannot (3 December 2026, 09:45–10:10)
+  - No AI without APIs: API Testing Made Simple (3 December 2026, 12:30–12:55)
   - Panel: Nobody read this code. Ship it? AI-generated code, human review, and who answers for the release (3 December 2026, 14:00–15:25)
   - Live coding: fixing a broken test suite, from contract to E2E (3 December 2026, 15:55–16:40)
 
@@ -5088,15 +5091,12 @@ Pierre-Elie Zipilivan is the co-founder and CEO of Plusmo Protect, providing cut
 
 - Job title: CEO
 - Company: Celestory
-- Sessions:
-  - Build creative, interactive apps & games (3 December 2026, 15:55–16:30)
 
-### PIerre Pezziardi
+### Pierre Pezziardi
 
-- Job title: Head of Product Management at France Travail, former DINUM advisor
-- Company: France Travail
+- Job title: Entrepreneur, former DINUM advisor
 - Sessions:
-  - Digital sovereignty : less plans, more products (2 December 2026, 17:00–17:25)
+  - Which future(s) for LaSuite ? (2 December 2026, 16:30–16:55)
   - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
 ### Pierre-Yves Ritschard
@@ -5195,7 +5195,6 @@ Quentin Pleplé is CTO AI Modernisation at Theodo, where he builds agentic facto
 - Job title: Gouvernance des savoirs
 - Company: Neuvlands
 - Sessions:
-  - "Entreprises au bord de l'amnésie : Stratégie pour lutter contre l'érosion des savoirs à l'ère de l'IA et des ruptures" (2 December 2026, 16:00–16:10)
   - IA : Entreprises au bord de l'amnésie (2 December 2026, 16:30–16:55)
 
 ### Radhouane Jrad
@@ -5460,8 +5459,6 @@ Roxane Laigle est cofondatrice et CEO de Lemrock, la plateforme qui permet aux m
 
 - Job title: Chef du département Innovation et Partenariats Industriels France / Europe
 - Company: IGN
-- Sessions:
-  - La Dynamique IGN dans Eurocomons (2 December 2026, 16:30–16:55)
 
 ### Ryan Lahfa
 
@@ -5469,6 +5466,13 @@ Roxane Laigle est cofondatrice et CEO de Lemrock, la plateforme qui permet aux m
 - Company: Omnicité
 - Sessions:
   - From Windows to a desktop you own (2 December 2026, 14:00–14:25)
+
+### Régis Haubourg
+
+- Job title: Open source steward
+- Company: QGIS.ORG
+- Sessions:
+  - Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience (3 December 2026, 16:00–16:30)
 
 ### Saad Amal
 
@@ -5642,6 +5646,13 @@ Ingénieure en informatique, spécialisée dans l’impact environnemental de l�
 - Company: NumSpot
 - Sessions:
   - Panel EU Tech 300 (2 December 2026, 17:15–17:55)
+
+### Setra Rakotomavo
+
+- Job title: Head of IT Strategy Department
+- Company: La Poste
+- Sessions:
+  - Table ronde « Et si la prochaine coupure touchait la géostack ? » (3 December 2026, 14:10–15:30)
 
 ### Shaharia Azam
 
@@ -6167,7 +6178,7 @@ Prior to this role, Tim served as the Global Vice President of Sales Engineering
 - Job title: Founder and CEO
 - Company: OhMyUnicorn
 - Sessions:
-  - Build creative, interactive apps & games (3 December 2026, 15:55–16:30)
+  - The Digital Factory: Shipping Real Products with an AI Harness (3 December 2026, 15:55–16:30)
 
 Timothée Le Borgne founded OhMyUnicorn, an AI app builder that turns one sentence into a web app ready to take payments. He previously led product as CPO of RATP Group, then at Jellysmack and Moments Lab, after being one of Doctolib’s first product directors.
 
@@ -6325,7 +6336,7 @@ For 15 years, at the French Center for Scientific Research (CNRS), he developed 
 - Job title: Président
 - Company: Oslandia
 - Sessions:
-  - Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience (3 December 2026, 15:05–15:30)
+  - Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience (3 December 2026, 16:00–16:30)
 
 ### Vincent Poncet
 
@@ -6491,6 +6502,7 @@ William founded Greenpixie to build data solutions to tackle the growing climate
 - Company: Eurocommons Program
 - Sessions:
   - AI and sectorial commons: mapping stakeholders and issues (1 December 2026, 15:00–15:55)
+  - Ouverture, dans la suite de l’Appel de Tours (3 December 2026, 14:00–14:10)
 
 ### Yann Gasté
 

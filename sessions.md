@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-12-02T09:57:13+01:00
+> Last update: 2026-12-02T16:09:56+01:00
 
 All times are local Paris time.
 
@@ -2616,6 +2616,15 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 
 <p>What if the most powerful digital innovation was simply making our devices last longer? For over a decade, HOP has challenged planned obsolescence through advocacy, legislation and groundbreaking legal action against tech giants such as Apple and Epson. Drawing on these battles, Laëtitia Vasseur will explore how we can shift from a throwaway digital economy to one built on longevity, repairability and consumer rights — and why changing the rules of the game is essential to making sustainable technology the norm.</p>
 
+### Entrepreneur, former DINUM advisor
+
+- Date: 2 December 2026
+- Time: 11:20–11:45
+- Room: Dragonnier 3
+- Conference: Build It Summit Paris 2026, Digital Resilience Europe
+- Type: Keynote
+- Speakers: Jean-Baptiste Kempf, Mehdi Medjaoui
+
 ### Explaining GraphQL Federation to my non-technical wife
 
 - Date: 2 December 2026
@@ -2722,15 +2731,6 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 
 <p>What holds back open European models and agents is less architecture than data. The knowledge industry needs sits in standards, technical documentation or domain specific ontologies across 24 languages, all mostly absent from web text. SYNTH treats synthetic data as a pipeline rather than a dataset, emulating documents and processes that could never be public through a combination of artifacts (selected seeds, synthetic personas, semantic data) and specialized generators.
 Originally designed for memorization with the initial release of Baguettotron (NeurIPS 2026), this approach is now expanding to multimodal and agentic environments.</p>
-
-### Scaleway keynote with damien lucas
-
-- Date: 2 December 2026
-- Time: 11:20–11:45
-- Room: Dragonnier 3
-- Conference: Build It Summit Paris 2026, Digital Resilience Europe
-- Type: Keynote
-- Speakers: Damien Lucas
 
 ### Streaming's Energy Use. Watts, Methods, and What the Industry Needs to Measure Next
 
@@ -3311,6 +3311,16 @@ From events to data products. Because every event has a well-defined contract, t
 → separate intent from execution
 → let observability emerge instead of imposing it</p>
 
+### Sous l'emprise du code
+
+- Date: 2 December 2026
+- Time: 12:50–13:00
+- Room: Partner's Village
+- Conference: Apidays
+- Track: Book Signing
+- Type: Talk
+- Speakers: Nouamane Cherkaoui
+
 ### Lunch Break / Networking / Expo
 
 - Date: 2 December 2026
@@ -3834,15 +3844,6 @@ vertical markets, and what each of them needs from builders.</p>
 - Type: Talk
 - Speakers: Jean Robino
 
-### Technoréalisme Bretagne
-
-- Date: 2 December 2026
-- Time: 14:40–15:20
-- Room: Davidia 3
-- Conference: Conférence des Technoréalistes
-- Type: Talk
-- Speakers: Julien Gosseaume
-
 ### Souveraineté de l’IA : qui gouverne les conditions de notre jugement ?
 
 - Date: 2 December 2026
@@ -4055,7 +4056,7 @@ occurred via supply chain weaknesses, including NPM, MCPs, or Docker images.</p>
 - Room: Dragonnier 3
 - Conference: Digital Resilience Europe
 - Type: Talk
-- Speakers: Olivier Lambert
+- Speakers: Jean Baptiste Piacentino
 
 <p>Nearly every digital service today runs on virtualization, yet many IT teams standardized on a single hypervisor, cloud or vendor to keep things simple. Recent licensing changes showed the price: when that one supplier changes the rules, there's no fallback and no quick exit. Based on real migrations away from proprietary virtualization, this talk explains why infrastructure diversity is worth the effort, why swapping one dominant platform for another just recreates the same risk, and what makes moving between platforms realistic.</p>
 
@@ -4154,15 +4155,6 @@ occurred via supply chain weaknesses, including NPM, MCPs, or Docker images.</p>
 - Speakers: Aurore Tual, Romain Bachelet, Marine Le Touzé, Rose Djagbre
 
 <p>Un jeu à nul autre pareil! Des entreprises européennes de référence concourent pour les meilleures pratiques eco-responsables et tentent de gagner le plus grand arbre de tous les temps!</p>
-
-### Intelligence animale, intelligence artificielle: tout pareil?
-
-- Date: 2 December 2026
-- Time: 15:20–16:00
-- Room: Davidia 3
-- Conference: Conférence des Technoréalistes
-- Type: Talk
-- Speakers: Laure Tabouy
 
 ### AI Can Play Anything. Who Writes the Song?
 
@@ -4355,6 +4347,15 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Type: Talk
 - Speakers: Jean Cattan
 
+### Approche technoréaliste hardcore
+
+- Date: 2 December 2026
+- Time: 15:30–16:00
+- Room: Davidia 3
+- Conference: Conférence des Technoréalistes
+- Type: Talk
+- Speakers: Arnaud Billion
+
 ### Debunking misconceptions about local AI: what you can actually build locally vs. the “fast-food model” race
 
 - Date: 2 December 2026
@@ -4371,16 +4372,6 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Talk
-
-### "Entreprises au bord de l'amnésie : Stratégie pour lutter contre l'érosion des savoirs à l'ère de l'IA et des ruptures"
-
-- Date: 2 December 2026
-- Time: 16:00–16:10
-- Room: Partner's Village
-- Conference: Apidays
-- Track: Book Signing
-- Type: Book signing
-- Speakers: Rachel Nullans
 
 ### Coffee Break / Networking / Expo
 
@@ -4516,15 +4507,6 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Type: Talk
 - Speakers: Rachel Nullans
 
-### La Dynamique IGN dans Eurocomons
-
-- Date: 2 December 2026
-- Time: 16:30–16:55
-- Room: Dattier 3
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: Rudy Cambier
-
 ### Never Forward, Always Rebuild: Zero-Trust Payloads for APIs
 
 - Date: 2 December 2026
@@ -4592,6 +4574,15 @@ We'll walk through a concrete example: a partner's JSON order enters, only appro
 - Speakers: Matthieu Croissant
 
 <p>Bringing order into your API landscape takes more than wishes, we will talk about our journey as the R&amp;D Unit of Roche to bring governance, better DX, and faster delivery to our latest integrations and scientific workflows.</p>
+
+### Which future(s) for LaSuite ?
+
+- Date: 2 December 2026
+- Time: 16:30–16:55
+- Room: Dattier 3
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Pierre Pezziardi
 
 ### Why Are We Still Governing AI Like Software?
 
@@ -4755,15 +4746,6 @@ Je vous donnerai ici des astuces pour capter l'attention et avoir un effet pére
 <p>This session explores the role of AsyncAPI within agentic workflows. We will begin by addressing a specific limitation: the request/response model of the Model Context Protocol (MCP) forces an agent to rely on polling, whereas event-driven architectures are asynchronous by nature. We will examine ongoing developments within the MCP specification—such as subscriptions and notifications—and explore how an AsyncAPI contract can support them. A live demo with the open source reShapr project and Kafka shows it working. We’ll also cover the open questions: delivery semantics, filtering, auditing, tracing and access control.</p>
 <p>You’ll leave with a practical lens on which events to expose to agents, and what your AsyncAPI contract needs to become an agent-ready on.</p>
 
-### Digital sovereignty : less plans, more products
-
-- Date: 2 December 2026
-- Time: 17:00–17:25
-- Room: Dattier 3
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: PIerre Pezziardi
-
 ### Green Architecture: less fat, more impact, more efficiency!
 
 - Date: 2 December 2026
@@ -4803,6 +4785,15 @@ Je vous donnerai ici des astuces pour capter l'attention et avoir un effet pére
 <p>AI agents can write code, run tests, and automate workflows. But what’s actually happening under the hood? Surprisingly, it starts with a while loop.</p>
 <p>Through step-by-step examples, we’ll see how it chooses an action, executes it, reads the result, and decides what to do next.</p>
 <p>You’ll leave with a practical mental model of how agents work, and how to move from using an agent as a black box to understanding, and building, one yourself.</p>
+
+### In place of fountains, aqueducts. On public investment in open digital infrastructure.
+
+- Date: 2 December 2026
+- Time: 17:00–17:25
+- Room: Dattier 3
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Paloma Oliveira
 
 ### Pourquoi une convention citoyenne sur l'IA?
 
@@ -4995,15 +4986,6 @@ You'll walk away with concrete frameworks and methodologies to build the platfor
 - Speakers: Elizabeth Zaslavsky
 
 <p>From a fragmented permission system (7 permission types, 17 endpoints, up to 3 weeks lead time) to a ReBAC platform built on OpenFGA — a progressive rewrite, no big bang, onboarding around thirty products and teams. When tech strategy serves a product vision and real business stakes.</p>
-
-### In place of fountains, aqueducts. On public investment in open digital infrastructure.
-
-- Date: 2 December 2026
-- Time: 17:30–17:55
-- Room: Dattier 3
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: Paloma Oliveira
 
 ### Making sense of the application Frankenstack in AI times
 
@@ -5710,6 +5692,19 @@ Digital sovereignty is not about choosing the “right” provider today. It is 
 <p>Attendees will learn how to identify their next bottleneck and build beyond &quot;everyone gets Copilot.&quot;</p>
 <p>Licences create activity. Software factories create durable advantage.</p>
 
+### From Prompt to Production: A Compliant-by-Design Toolchain for Government APIs
+
+- Date: 3 December 2026
+- Time: 10:15–10:40
+- Room: Aubépine 1
+- Conference: Europe API Conference
+- Type: Keynote
+- Speakers: Dimitri van Hees
+
+<p>Government standards only matter if developers actually apply them. At developer.overheid.nl, the Dutch government's developer platform, we made compliance a chain of connected tools and registries instead of a check at the end.</p>
+<p>This talk walks through that chain with a single API as the example. Coding agents pick up skills from our AI Skills register that lead them to the right standards. Reusable schemas come from the national schema register. Generated OpenAPI boilerplate and backend scaffolds follow the NL GOV API Design Rules, and a linter keeps them compliant during refinement. OSS documents such as publiccode.yml are generated and validated the same way. Finally, everything is published in the national API and OSS registers for others to reuse.</p>
+<p>You don't need an AI agent for any of it. Every step works just as well for a developer working without one.</p>
+
 ### Houston, We Have a Partial Response: GraphQL Error Handling
 
 - Date: 3 December 2026
@@ -5720,15 +5715,6 @@ Digital sovereignty is not about choosing the “right” provider today. It is 
 - Speakers: Željko Kozina
 
 <p>The difference is measurable. This talk walks through how workflow-backed MCP tools affect task completion rates, token efficiency and predictable execution cost compared to operation-by-operation exposure, and in a manner that can be verified across models, so the improvements hold regardless of which LLM is doing the work. Evals become more possible which turns &quot;it worked in testing&quot; into &quot;we know it works at the boundary, consistently and within budget.&quot;</p>
-
-### How API and AI Tools work together across Netherlands Government
-
-- Date: 3 December 2026
-- Time: 10:15–10:40
-- Room: Aubépine 1
-- Conference: Europe API Conference
-- Type: Keynote
-- Speakers: Dimitri van Hees
 
 ### How did the agents spread within Carrefour?
 
@@ -6865,14 +6851,6 @@ blob/main/README.md</p>
 <p>In this dual-perspective session, an Engineering Manager and a Lead Infrastructure Engineer will debate and dissect the &quot;Day 2&quot; realities of scaling agentic systems. We will show how to resolve the velocity versus control paradox by building an Agentic Paved Road powered by Istio Ambient Mesh.</p>
 <p>Together, we will demonstrate how to leverage Istio and eBPF to enforce zero-trust security on agent-to-agent traffic without the dreaded sidecar tax that starves GPU nodes of memory. The Engineering Manager will cover managing agentic debt, tracking ROI, and developer enablement. The Infrastructure Engineer will dive into the technical implementation. We will show how to deploy node-level ztunnels and L7 Waypoint proxies alongside the new Gateway API Inference Extension. You will learn how to rate-limit, audit, and secure MCP tool calls entirely at the platform layer, ensuring intelligent LLM inference routing without slowing down the development teams.</p>
 
-### I made the call: what I chose, and what I got wrong
-
-- Date: 3 December 2026
-- Time: 12:30–12:55
-- Room: Aubépine 7
-- Conference: Karate Labs 2nd User Conference
-- Type: Talk
-
 ### Less Status, More Signal: How AI Agents Changed Delivery Management
 
 - Date: 3 December 2026
@@ -6913,6 +6891,15 @@ blob/main/README.md</p>
 <p>BMAD was my answer: specialized Minions, each with a focused role and a clean artifact-based handoff to the next. No Minion inherits the full project history, only what it needs. It worked. Except the OpenTelemetry instrumentation was a mess: stale SDKs, broken trace propagation, wrong semantic conventions. So I added a dedicated Observability Engineer to the crew.</p>
 <p>Then I brought in OpenClaw as the boss Minion. I describe the goal, it drives the whole BMAD crew. Felt like Gru finally having a plan. Until I realized I was burning tokens just asking &quot;what's the status?&quot; I had zero visibility. Even Minions need supervision.</p>
 <p>That frustration led me to Paperclip, a framework that manages agents like a real organization: tickets, assignments, audit trail. I built the BMAD crew for Paperclip so my Minions work with real structure. Now they check out tickets, escalate blockers, and I can see exactly what the crew is up to.</p>
+
+### No AI without APIs: API Testing Made Simple
+
+- Date: 3 December 2026
+- Time: 12:30–12:55
+- Room: Aubépine 7
+- Conference: Karate Labs 2nd User Conference
+- Type: Talk
+- Speakers: Peter Thomas
 
 ### Panel: API use inside DSI
 
@@ -7123,9 +7110,10 @@ This serves the double purpose of showcasing ultimate performance and teaching t
 - Room: Dattier 1
 - Conference: La République des Cartes
 - Type: Opening remarks
-- Speakers: Sébastien Soriano
+- Speakers: Sébastien Soriano, Yael Azoulay
 
-<p>Sébastien Soriano, directeur général de l'IGN, dans la suite de l'Appel de Tours.</p>
+<p>Armement, numérique, médicaments, énergie… : pour nombre de nos approvisionnements essentiels, la France et l’Europe sont aujourd’hui à la merci des empires états-unien, chinois ou russe. Nous nous pensions autonomes. Depuis le Covid, la guerre en Ukraine et en Iran, nous nous découvrons dépendants. Le réveil est brutal. Si nous voulons rester maîtres de notre destin, il nous faut regagner en souveraineté.</p>
+<p>Cela suppose des capacités industrielles offrant, entre autres, une alternative aux Big Tech américaines ou aux conglomérats chinois. Pour les édifier, nous ne pourrons pas nous limiter aux outils qui n’ont pu enrayer notre déclassement. Subventionner ou réguler sera insuffisant. Partant de ce constat, il propose une méthode pour reconquérir notre souveraineté sans renoncer à nos valeurs démocratiques. Il faut inventer de nouvelles façons de faire coopérer l’État, les entreprises et les citoyens. Il serait absurde et inefficace que cette fabrique de la souveraineté emprunte la voie de l’autoritarisme. Elle doit nous ressembler, faire résonner nos valeurs démocratiques et humanistes.</p>
 
 ### Interlude interactif
 
@@ -7302,6 +7290,17 @@ For each one: the architecture (n8n, LangGraph, Google ADK, RAG, ElevenLabs), th
 - Type: Talk
 - Speakers: Frank Terpstra
 
+<p>&quot;&quot;AI Ready Standaarden &amp; CompliancePush&quot;&quot; is a Dutch government innovation project by Geonovum, Kadaster, the Ministry of the Interior (BZK) and Modeldesk. AI agents are becoming major users of standards, but standards are written for humans. Agents may pick the wrong version or misread the text. Keeping software compliant is also labour-intensive. This hurts interoperability, increases vendor lock-in and costs, and slows adoption.
+The project has two pillars. The first makes standards AI-ready, using:
+a standards manifest
+natural-language skills
+formal models (MIM, OWL, JSON Schema)
+MCP services
+conformance examples
+It is piloted on BGT|IMGeo and at least two other standards. The second pillar, CompliancePush, finds relevant software repositories and proposes changes through automatically generated pull requests, under human supervision. It uses a Software Bill of Standards (SBOS) to record which standards a project supports. A test harness will compare agent performance on prose-based and AI-ready standards.
+The timeline runs from October 2026 to Q3 2027. It moves from a first prototype, through machine-readable models and MCP services, to validation and open-source delivery.
+Early CompliancePush results show that using a skill raised the pass rate from 78% to 94%. Versions were found correctly and fields were filled in more completely. Next, metadata generation will become a standard Git workflow, tested on one Geonovum repository and then rolled out more widely.</p>
+
 ### Open Weight is not enough for Sovereign AI
 
 - Date: 3 December 2026
@@ -7409,11 +7408,11 @@ For each one: the architecture (n8n, LangGraph, Google ADK, RAG, ElevenLabs), th
 ### Table ronde « Et si la prochaine coupure touchait la géostack ? »
 
 - Date: 3 December 2026
-- Time: 14:10–15:05
+- Time: 14:10–15:30
 - Room: Dattier 1
 - Conference: La République des Cartes
 - Type: Panel discussion
-- Speakers: Charles-Pierre Astolfi, Constance Nebbula, Lucian Balea, Bertrand Billoud
+- Speakers: Charles-Pierre Astolfi, Constance Nebbula, Lucian Balea, Bertrand Billoud, Setra Rakotomavo
 
 <p>5 min pour définir la géostack, 30 min d’échanges sur scène, 15 min avec la salle</p>
 
@@ -7435,7 +7434,7 @@ For each one: the architecture (n8n, LangGraph, Google ADK, RAG, ElevenLabs), th
 - Room: Amphitheater
 - Conference: A La French Conf
 - Type: Talk
-- Speakers: Mehdi Medjaoui, Steeve Morin, Jean-Baptiste Kempf, Christophe Henner, Gaël Duval, Anastasia Stasenko, Sam Paccoud, PIerre Pezziardi, Bertille Mazari, Romain Taillade, Gilles Chehahe, Julien Mangeard, Meriem Berkane, Matthieu Grymonprez
+- Speakers: Mehdi Medjaoui, Steeve Morin, Jean-Baptiste Kempf, Christophe Henner, Gaël Duval, Anastasia Stasenko, Sam Paccoud, Pierre Pezziardi, Bertille Mazari, Romain Taillade, Gilles Chehahe, Julien Mangeard, Meriem Berkane
 
 ### An always-on agent is asleep most of the time
 
@@ -7869,17 +7868,6 @@ Architecting the &quot;Agent-Proof&quot; API: Practical blueprints for semantic 
 
 <p>The second edition of the book Data Centre Essentials: Design, Construction, and Operation of Data Centres for the Non-expert by Vincent Fogarty and Sophia Flucker was launched in November. The book provides a good overview of all things DC. Part of it is sustainability. This talk will focus on Chapter 9 - Sustainability and provide an overview of the sustainability landscape in data centres (regulations, considerations, methodology) and important aspects of AI and its impact.</p>
 
-### Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience
-
-- Date: 3 December 2026
-- Time: 15:05–15:30
-- Room: Dattier 1
-- Conference: La République des Cartes
-- Type: Talk
-- Speakers: Frédéric Jacon, Vincent Picavet
-
-<p>Celles et ceux qui accompagnent les migrations actuelles témoignent : où l'effort collectif devrait-il porter pour aller plus loin et plus vite ?</p>
-
 ### Make the change easy (warning: this may be hard), then make the easy change.
 
 - Date: 3 December 2026
@@ -8036,14 +8024,14 @@ Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, 
 
 <p>Technology now shapes how we speak, learn, work and vote. Yet the rules that govern it are increasingly written by a handful of powerful companies and governments, far from the citizens whose lives it shapes. How can Europe make sure that technology serves democracy, rather than the other way round? This talk will present the European Techno-Democracy Coalition, a multi-stakeholder initiative convened by the European Citizen Action Service (ECAS) and co-funded by the European Union’s CERV programme. It introduces the Coalition’s Techno-Democracy Blueprint, a framework built on three layers: the values technology must uphold, the institutions needed to guarantee them, and the design principles that turn them into everyday products. Drawing on the collaborative process behind the Blueprint (that include 24 articles developed by around 30 academics, NGOs and European tech companies), the talk explores concrete answers to some of today’s most pressing challenges. These include concentration of power, data exploitation, addictive design and the opacity of AI. It concludes with the Coalition’s European campaign running up to the next European Elections 2029, inviting citizens and organisations to support a democratic vision for Europe’s digital future.</p>
 
-### Build creative, interactive apps & games
+### The Digital Factory: Shipping Real Products with an AI Harness
 
 - Date: 3 December 2026
 - Time: 15:55–16:30
 - Room: Dragonnier 3
 - Conference: Build It Summit Paris 2026
 - Type: Panel discussion
-- Speakers: Pierre Lacombe, Timothée Le Borgne, Cedric Giorgi
+- Speakers: Timothée Le Borgne
 
 <p>AI Builders are no longer limited to forms and dashboards. Today you can go from one sentence to an interactive app, a story or a game, and even run it on AI that works locally, without a network connection. OhMyUnicorn and Celestory each open with a 5 to 7 minute demo, then discuss what changes when anyone can build interactive experiences: who builds them, what they are used for, and where the limits still are.</p>
 
@@ -8068,15 +8056,16 @@ Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, 
 <p>&quot;Unconference&quot; starts with U! Do you have a demo to share, an itch to scratch, ideas about where to take the conference? There's ample opportunity to bring your thoughts to the unconference table and seek or share feedback.</p>
 <p>The unconference agenda will be created onsite - stay tuned for more info about how you can add your topics.</p>
 
-### Échanges libres et témoignages
+### Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience
 
 - Date: 3 December 2026
-- Time: 16:00–16:25
+- Time: 16:00–16:30
 - Room: Dattier 1
 - Conference: La République des Cartes
 - Type: Talk
+- Speakers: Frédéric Jacon, Vincent Picavet, Régis Haubourg
 
-<p>Micro ouvert avec la salle</p>
+<p>Celles et ceux qui accompagnent les migrations actuelles témoignent : où l'effort collectif devrait-il porter pour aller plus loin et plus vite ?</p>
 
 ### Your Cloud May be Sovereign. But Is Your Network?
 
@@ -8088,6 +8077,15 @@ Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, 
 - Speakers: Federico Capoano
 
 <p>As European organizations move toward sovereign cloud infrastructure, one critical component is often overlooked: the network itself. Routers, access points, and network management systems frequently remain tied to proprietary technologies, vendor-controlled platforms, and external cloud services. This talk explores why network independence matters, the challenges of escaping vendor lock-in, and how open-source technologies like OpenWrt and OpenWISP can help organizations regain control of their network infrastructure.</p>
+
+### AI Needs a Harness: Creating Interactive Experiences Without Code
+
+- Date: 3 December 2026
+- Time: 16:15–16:35
+- Room: Dragonnier 3
+- Conference: Build It Summit Paris 2026
+- Type: Talk
+- Speakers: Galaad Neau
 
 ### How to get people on board with responsible tech ? From awareness to engagement
 
@@ -8171,7 +8169,7 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 - Type: Talk
 - Speakers: Tariq Krim
 
-### Et maintenant ?
+### Échanges libres et témoignages
 
 - Date: 3 December 2026
 - Time: 16:30–16:50
@@ -8179,7 +8177,7 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 - Conference: La République des Cartes
 - Type: Talk
 
-<p>Prochaines étapes et appel à participer au Jour de la Carte 2027</p>
+<p>Micro ouvert avec la salle</p>
 
 ### Close: conclusions from the day
 
@@ -8209,7 +8207,7 @@ This talk offers a practitioner's roadmap for responsible AI adoption: an AI vis
 ### Cérémonie de Remise des Prix
 
 - Date: 3 December 2026
-- Time: 17:15–17:45
+- Time: 17:15–17:30
 - Room: Amphitheater
 - Conference: A La French Conf
 - Type: Talk

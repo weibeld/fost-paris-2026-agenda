@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-02T09:57:13+01:00",
+  "extracted_at": "2026-12-02T16:09:56+01:00",
   "timezone": "Europe/Paris",
   "sessions": [
     {
@@ -5732,6 +5732,35 @@
       "description": "<p>What if the most powerful digital innovation was simply making our devices last longer? For over a decade, HOP has challenged planned obsolescence through advocacy, legislation and groundbreaking legal action against tech giants such as Apple and Epson. Drawing on these battles, Laëtitia Vasseur will explore how we can shift from a throwaway digital economy to one built on longevity, repairability and consumer rights — and why changing the rules of the game is essential to making sustainable technology the norm.</p>"
     },
     {
+      "id": "83bd295d-6544-4455-8053-e61fbf1fcad9",
+      "title": "Entrepreneur, former DINUM advisor",
+      "type": "Keynote",
+      "date": "2026-12-02",
+      "start": "11:20",
+      "end": "11:45",
+      "rooms": [
+        "Dragonnier 3"
+      ],
+      "conferences": [
+        "Build It Summit Paris 2026",
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Jean-Baptiste Kempf",
+          "jobtitle": "President, VideoLAN / CEO",
+          "company": "Kyber / Tech Fellow Scaleway"
+        },
+        {
+          "name": "Mehdi Medjaoui",
+          "jobtitle": "Author of Continuous API Management",
+          "company": "Founder and Chairman of Apidays Conferences"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "20a1daac-541d-4d05-ab96-38242cd4f094",
       "title": "Explaining GraphQL Federation to my non-technical wife",
       "type": "Talk",
@@ -5973,30 +6002,6 @@
         }
       ],
       "description": "<p>What holds back open European models and agents is less architecture than data. The knowledge industry needs sits in standards, technical documentation or domain specific ontologies across 24 languages, all mostly absent from web text. SYNTH treats synthetic data as a pipeline rather than a dataset, emulating documents and processes that could never be public through a combination of artifacts (selected seeds, synthetic personas, semantic data) and specialized generators.\nOriginally designed for memorization with the initial release of Baguettotron (NeurIPS 2026), this approach is now expanding to multimodal and agentic environments.</p>"
-    },
-    {
-      "id": "83bd295d-6544-4455-8053-e61fbf1fcad9",
-      "title": "Scaleway keynote with damien lucas",
-      "type": "Keynote",
-      "date": "2026-12-02",
-      "start": "11:20",
-      "end": "11:45",
-      "rooms": [
-        "Dragonnier 3"
-      ],
-      "conferences": [
-        "Build It Summit Paris 2026",
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Damien Lucas",
-          "jobtitle": "CEO",
-          "company": "Scaleway"
-        }
-      ],
-      "description": ""
     },
     {
       "id": "0a5ebd18-930a-4566-b16a-fc59d2818bcf",
@@ -7274,6 +7279,31 @@
       "description": "<p>In a business where speed has always been king, Decathlon runs across 70+ countries. AI can be our best employee — or our worst. What keeps us in the race? Coherence. Let's explore the recipes that keep us coherent at scale.</p>\n<p>In Tech in the Age of AI, I'll share how we:\n→ decentralize, because our scale demands it\n→ industrialize knowledge first\n→ build platforms before deploying agents\n→ separate intent from execution\n→ let observability emerge instead of imposing it</p>"
     },
     {
+      "id": "41a6f8e5-28b8-44be-a0c7-d8de2339ee6a",
+      "title": "Sous l'emprise du code",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "12:50",
+      "end": "13:00",
+      "rooms": [
+        "Partner's Village"
+      ],
+      "conferences": [
+        "Apidays"
+      ],
+      "tracks": [
+        "Book Signing"
+      ],
+      "speakers": [
+        {
+          "name": "Nouamane Cherkaoui",
+          "jobtitle": "Directeur de la Transformation et de la Stratégie",
+          "company": "BPCE SI"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "233bcf2f-c65a-4151-af90-088e7ef525fd",
       "title": "Lunch Break / Networking / Expo",
       "type": "Break",
@@ -8422,29 +8452,6 @@
       "description": ""
     },
     {
-      "id": "e7affe48-3510-41d3-b670-38309ef391ee",
-      "title": "Technoréalisme Bretagne",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "14:40",
-      "end": "15:20",
-      "rooms": [
-        "Davidia 3"
-      ],
-      "conferences": [
-        "Conférence des Technoréalistes"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Julien Gosseaume",
-          "jobtitle": "Conférencier & Brainstormer",
-          "company": "AI Zenith"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "bc36c4d4-7afa-4524-b1ae-d19f4fdb7c18",
       "title": "Souveraineté de l’IA : qui gouverne les conditions de notre jugement ?",
       "type": "Keynote",
@@ -8899,8 +8906,8 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Olivier Lambert",
-          "jobtitle": "CEO",
+          "name": "Jean Baptiste Piacentino",
+          "jobtitle": "VP Alliances",
           "company": "Vates"
         }
       ],
@@ -9166,29 +9173,6 @@
         }
       ],
       "description": "<p>Un jeu à nul autre pareil! Des entreprises européennes de référence concourent pour les meilleures pratiques eco-responsables et tentent de gagner le plus grand arbre de tous les temps!</p>"
-    },
-    {
-      "id": "d5eec2bc-7b24-42a5-b81d-52060e5a5569",
-      "title": "Intelligence animale, intelligence artificielle: tout pareil?",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "15:20",
-      "end": "16:00",
-      "rooms": [
-        "Davidia 3"
-      ],
-      "conferences": [
-        "Conférence des Technoréalistes"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Laure Tabouy",
-          "jobtitle": "Réserviste opérationnelle du numérique",
-          "company": "CND"
-        }
-      ],
-      "description": ""
     },
     {
       "id": "177c4664-d365-43de-8cf2-2a2afd4d9ed0",
@@ -9541,6 +9525,29 @@
       "description": ""
     },
     {
+      "id": "d5eec2bc-7b24-42a5-b81d-52060e5a5569",
+      "title": "Approche technoréaliste hardcore",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "15:30",
+      "end": "16:00",
+      "rooms": [
+        "Davidia 3"
+      ],
+      "conferences": [
+        "Conférence des Technoréalistes"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Arnaud Billion",
+          "jobtitle": "Professor of Law",
+          "company": "Edhec Business School"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "ef3cfee9-d6ae-4915-ac00-18fdf56de657",
       "title": "Debunking misconceptions about local AI: what you can actually build locally vs. the “fast-food model” race",
       "type": "Talk",
@@ -9579,31 +9586,6 @@
       ],
       "tracks": [],
       "speakers": [],
-      "description": ""
-    },
-    {
-      "id": "475ac0f7-2425-4049-bd3b-c75b0c705ae9",
-      "title": "\"Entreprises au bord de l'amnésie : Stratégie pour lutter contre l'érosion des savoirs à l'ère de l'IA et des ruptures\"",
-      "type": "Book signing",
-      "date": "2026-12-02",
-      "start": "16:00",
-      "end": "16:10",
-      "rooms": [
-        "Partner's Village"
-      ],
-      "conferences": [
-        "Apidays"
-      ],
-      "tracks": [
-        "Book Signing"
-      ],
-      "speakers": [
-        {
-          "name": "Rachel Nullans",
-          "jobtitle": "Gouvernance des savoirs",
-          "company": "Neuvlands"
-        }
-      ],
       "description": ""
     },
     {
@@ -9894,29 +9876,6 @@
       "description": ""
     },
     {
-      "id": "22a3aeaf-9af8-4b1a-8467-b581694bc6c5",
-      "title": "La Dynamique IGN dans Eurocomons",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "16:30",
-      "end": "16:55",
-      "rooms": [
-        "Dattier 3"
-      ],
-      "conferences": [
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Rudy Cambier",
-          "jobtitle": "Chef du département Innovation et Partenariats Industriels France / Europe",
-          "company": "IGN"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "e0641a1d-503b-4201-9ab0-d6ee16051d7b",
       "title": "Never Forward, Always Rebuild: Zero-Trust Payloads for APIs",
       "type": "Talk",
@@ -10094,6 +10053,29 @@
         }
       ],
       "description": "<p>Bringing order into your API landscape takes more than wishes, we will talk about our journey as the R&amp;D Unit of Roche to bring governance, better DX, and faster delivery to our latest integrations and scientific workflows.</p>"
+    },
+    {
+      "id": "a7810cdc-8238-4a54-a7d8-6f4eb7b6a723",
+      "title": "Which future(s) for LaSuite ?",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "16:30",
+      "end": "16:55",
+      "rooms": [
+        "Dattier 3"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Pierre Pezziardi",
+          "jobtitle": "Entrepreneur, former DINUM advisor",
+          "company": ""
+        }
+      ],
+      "description": ""
     },
     {
       "id": "7a07f093-c56d-4b62-81e4-87b8e18e372a",
@@ -10432,29 +10414,6 @@
       "description": "<p>AI agents can call your APIs, but they are blind to what happens in your system. Meanwhile, your Kafka topics, message queues, and AsyncAPI contracts already provide a precise description of everything that happens and everything that can be triggered. So, how do you connect the two?</p>\n<p>This session explores the role of AsyncAPI within agentic workflows. We will begin by addressing a specific limitation: the request/response model of the Model Context Protocol (MCP) forces an agent to rely on polling, whereas event-driven architectures are asynchronous by nature. We will examine ongoing developments within the MCP specification—such as subscriptions and notifications—and explore how an AsyncAPI contract can support them. A live demo with the open source reShapr project and Kafka shows it working. We’ll also cover the open questions: delivery semantics, filtering, auditing, tracing and access control.</p>\n<p>You’ll leave with a practical lens on which events to expose to agents, and what your AsyncAPI contract needs to become an agent-ready on.</p>"
     },
     {
-      "id": "a7810cdc-8238-4a54-a7d8-6f4eb7b6a723",
-      "title": "Digital sovereignty : less plans, more products",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "17:00",
-      "end": "17:25",
-      "rooms": [
-        "Dattier 3"
-      ],
-      "conferences": [
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "PIerre Pezziardi",
-          "jobtitle": "Head of Product Management at France Travail, former DINUM advisor",
-          "company": "France Travail"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "d75ec983-42ff-4729-b87b-e7da32acef41",
       "title": "Green Architecture: less fat, more impact, more efficiency!",
       "type": "Talk",
@@ -10503,6 +10462,29 @@
         }
       ],
       "description": "<p>AI agents can write code, run tests, and automate workflows. But what’s actually happening under the hood? Surprisingly, it starts with a while loop.</p>\n<p>Through step-by-step examples, we’ll see how it chooses an action, executes it, reads the result, and decides what to do next.</p>\n<p>You’ll leave with a practical mental model of how agents work, and how to move from using an agent as a black box to understanding, and building, one yourself.</p>"
+    },
+    {
+      "id": "35bbe535-768d-4262-aecf-d26be51d691a",
+      "title": "In place of fountains, aqueducts. On public investment in open digital infrastructure.",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "17:00",
+      "end": "17:25",
+      "rooms": [
+        "Dattier 3"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Paloma Oliveira",
+          "jobtitle": "Technologist",
+          "company": "Sovereign Tech Agency"
+        }
+      ],
+      "description": ""
     },
     {
       "id": "baf8e30e-baff-4fd3-a290-451806677cc2",
@@ -10954,29 +10936,6 @@
         }
       ],
       "description": "<p>From a fragmented permission system (7 permission types, 17 endpoints, up to 3 weeks lead time) to a ReBAC platform built on OpenFGA — a progressive rewrite, no big bang, onboarding around thirty products and teams. When tech strategy serves a product vision and real business stakes.</p>"
-    },
-    {
-      "id": "35bbe535-768d-4262-aecf-d26be51d691a",
-      "title": "In place of fountains, aqueducts. On public investment in open digital infrastructure.",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "17:30",
-      "end": "17:55",
-      "rooms": [
-        "Dattier 3"
-      ],
-      "conferences": [
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Paloma Oliveira",
-          "jobtitle": "Technologist",
-          "company": "Sovereign Tech Agency"
-        }
-      ],
-      "description": ""
     },
     {
       "id": "8fbd96c7-9fa4-4b3e-b84a-acc4a68e8f22",
@@ -12381,6 +12340,29 @@
       "description": "<p>AI coding tools make developers faster, but they do not automatically make organisations ship faster. PR volume rises, review queues grow, tests weaken, and context, security, and platform bottlenecks become visible. AI does not remove the constraint; it moves it.</p>\n<p>This talk combines the AI Adoption Ladder with the emerging architecture of software factories. It shows how teams progress from first licences to agentic delivery, and the six systems required to scale safely: orchestration, sandboxes, context, validation, governance, and learning loops.</p>\n<p>Attendees will learn how to identify their next bottleneck and build beyond &quot;everyone gets Copilot.&quot;</p>\n<p>Licences create activity. Software factories create durable advantage.</p>"
     },
     {
+      "id": "f20337a1-2ac4-4a14-97de-7304f001220b",
+      "title": "From Prompt to Production: A Compliant-by-Design Toolchain for Government APIs",
+      "type": "Keynote",
+      "date": "2026-12-03",
+      "start": "10:15",
+      "end": "10:40",
+      "rooms": [
+        "Aubépine 1"
+      ],
+      "conferences": [
+        "Europe API Conference"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Dimitri van Hees",
+          "jobtitle": "",
+          "company": "Geonovum"
+        }
+      ],
+      "description": "<p>Government standards only matter if developers actually apply them. At developer.overheid.nl, the Dutch government's developer platform, we made compliance a chain of connected tools and registries instead of a check at the end.</p>\n<p>This talk walks through that chain with a single API as the example. Coding agents pick up skills from our AI Skills register that lead them to the right standards. Reusable schemas come from the national schema register. Generated OpenAPI boilerplate and backend scaffolds follow the NL GOV API Design Rules, and a linter keeps them compliant during refinement. OSS documents such as publiccode.yml are generated and validated the same way. Finally, everything is published in the national API and OSS registers for others to reuse.</p>\n<p>You don't need an AI agent for any of it. Every step works just as well for a developer working without one.</p>"
+    },
+    {
       "id": "ede1e899-31ed-487c-8432-e407445679d7",
       "title": "Houston, We Have a Partial Response: GraphQL Error Handling",
       "type": "Talk",
@@ -12402,29 +12384,6 @@
         }
       ],
       "description": "<p>The difference is measurable. This talk walks through how workflow-backed MCP tools affect task completion rates, token efficiency and predictable execution cost compared to operation-by-operation exposure, and in a manner that can be verified across models, so the improvements hold regardless of which LLM is doing the work. Evals become more possible which turns &quot;it worked in testing&quot; into &quot;we know it works at the boundary, consistently and within budget.&quot;</p>"
-    },
-    {
-      "id": "f20337a1-2ac4-4a14-97de-7304f001220b",
-      "title": "How API and AI Tools work together across Netherlands Government",
-      "type": "Keynote",
-      "date": "2026-12-03",
-      "start": "10:15",
-      "end": "10:40",
-      "rooms": [
-        "Aubépine 1"
-      ],
-      "conferences": [
-        "Europe API Conference"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Dimitri van Hees",
-          "jobtitle": "",
-          "company": "Geonovum"
-        }
-      ],
-      "description": ""
     },
     {
       "id": "fca40897-3cbb-4c2b-8e10-53f4a9e093a8",
@@ -14681,23 +14640,6 @@
       "description": "<p>When rolling out agentic AI and Model Context Protocol (MCP) servers across an enterprise, a natural tension emerges. Engineering Managers want velocity. They push to integrate multi-agent swarms with internal APIs to accelerate feature delivery. Meanwhile, Infrastructure Engineers are staring down an operational nightmare. Rogue agents hammer internal databases, token spend becomes unpredictable, and massive new attack vectors bypass traditional network perimeters.</p>\n<p>In this dual-perspective session, an Engineering Manager and a Lead Infrastructure Engineer will debate and dissect the &quot;Day 2&quot; realities of scaling agentic systems. We will show how to resolve the velocity versus control paradox by building an Agentic Paved Road powered by Istio Ambient Mesh.</p>\n<p>Together, we will demonstrate how to leverage Istio and eBPF to enforce zero-trust security on agent-to-agent traffic without the dreaded sidecar tax that starves GPU nodes of memory. The Engineering Manager will cover managing agentic debt, tracking ROI, and developer enablement. The Infrastructure Engineer will dive into the technical implementation. We will show how to deploy node-level ztunnels and L7 Waypoint proxies alongside the new Gateway API Inference Extension. You will learn how to rate-limit, audit, and secure MCP tool calls entirely at the platform layer, ensuring intelligent LLM inference routing without slowing down the development teams.</p>"
     },
     {
-      "id": "92690f4d-b8e2-495e-8139-338de47b5a73",
-      "title": "I made the call: what I chose, and what I got wrong",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:30",
-      "end": "12:55",
-      "rooms": [
-        "Aubépine 7"
-      ],
-      "conferences": [
-        "Karate Labs 2nd User Conference"
-      ],
-      "tracks": [],
-      "speakers": [],
-      "description": ""
-    },
-    {
       "id": "7558ac75-8118-45a6-8f82-4c3f3800d763",
       "title": "Less Status, More Signal: How AI Agents Changed Delivery Management",
       "type": "Talk",
@@ -14769,6 +14711,29 @@
         }
       ],
       "description": "<p>One Minion doing everything solo sounds efficient until it drowns in context and starts hallucinating migrations for the wrong database. You wouldn't send Kevin alone to steal the moon. You need a crew.</p>\n<p>BMAD was my answer: specialized Minions, each with a focused role and a clean artifact-based handoff to the next. No Minion inherits the full project history, only what it needs. It worked. Except the OpenTelemetry instrumentation was a mess: stale SDKs, broken trace propagation, wrong semantic conventions. So I added a dedicated Observability Engineer to the crew.</p>\n<p>Then I brought in OpenClaw as the boss Minion. I describe the goal, it drives the whole BMAD crew. Felt like Gru finally having a plan. Until I realized I was burning tokens just asking &quot;what's the status?&quot; I had zero visibility. Even Minions need supervision.</p>\n<p>That frustration led me to Paperclip, a framework that manages agents like a real organization: tickets, assignments, audit trail. I built the BMAD crew for Paperclip so my Minions work with real structure. Now they check out tickets, escalate blockers, and I can see exactly what the crew is up to.</p>"
+    },
+    {
+      "id": "92690f4d-b8e2-495e-8139-338de47b5a73",
+      "title": "No AI without APIs: API Testing Made Simple",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "12:30",
+      "end": "12:55",
+      "rooms": [
+        "Aubépine 7"
+      ],
+      "conferences": [
+        "Karate Labs 2nd User Conference"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Peter Thomas",
+          "jobtitle": "Co-Founder & CTO",
+          "company": "Karate Labs"
+        }
+      ],
+      "description": ""
     },
     {
       "id": "44c75ff2-6726-44cb-a2da-1919360069a9",
@@ -15169,9 +15134,14 @@
           "name": "Sébastien Soriano",
           "jobtitle": "Directeur Général",
           "company": "IGN 🇫🇷"
+        },
+        {
+          "name": "Yael Azoulay",
+          "jobtitle": "Head of Strategy",
+          "company": "Eurocommons Program"
         }
       ],
-      "description": "<p>Sébastien Soriano, directeur général de l'IGN, dans la suite de l'Appel de Tours.</p>"
+      "description": "<p>Armement, numérique, médicaments, énergie… : pour nombre de nos approvisionnements essentiels, la France et l’Europe sont aujourd’hui à la merci des empires états-unien, chinois ou russe. Nous nous pensions autonomes. Depuis le Covid, la guerre en Ukraine et en Iran, nous nous découvrons dépendants. Le réveil est brutal. Si nous voulons rester maîtres de notre destin, il nous faut regagner en souveraineté.</p>\n<p>Cela suppose des capacités industrielles offrant, entre autres, une alternative aux Big Tech américaines ou aux conglomérats chinois. Pour les édifier, nous ne pourrons pas nous limiter aux outils qui n’ont pu enrayer notre déclassement. Subventionner ou réguler sera insuffisant. Partant de ce constat, il propose une méthode pour reconquérir notre souveraineté sans renoncer à nos valeurs démocratiques. Il faut inventer de nouvelles façons de faire coopérer l’État, les entreprises et les citoyens. Il serait absurde et inefficace que cette fabrique de la souveraineté emprunte la voie de l’autoritarisme. Elle doit nous ressembler, faire résonner nos valeurs démocratiques et humanistes.</p>"
     },
     {
       "id": "b28ce718-ab59-46d1-b11d-f4f983cb397b",
@@ -15482,7 +15452,7 @@
           "company": "Geonovum"
         }
       ],
-      "description": ""
+      "description": "<p>&quot;&quot;AI Ready Standaarden &amp; CompliancePush&quot;&quot; is a Dutch government innovation project by Geonovum, Kadaster, the Ministry of the Interior (BZK) and Modeldesk. AI agents are becoming major users of standards, but standards are written for humans. Agents may pick the wrong version or misread the text. Keeping software compliant is also labour-intensive. This hurts interoperability, increases vendor lock-in and costs, and slows adoption.\nThe project has two pillars. The first makes standards AI-ready, using:\na standards manifest\nnatural-language skills\nformal models (MIM, OWL, JSON Schema)\nMCP services\nconformance examples\nIt is piloted on BGT|IMGeo and at least two other standards. The second pillar, CompliancePush, finds relevant software repositories and proposes changes through automatically generated pull requests, under human supervision. It uses a Software Bill of Standards (SBOS) to record which standards a project supports. A test harness will compare agent performance on prose-based and AI-ready standards.\nThe timeline runs from October 2026 to Q3 2027. It moves from a first prototype, through machine-readable models and MCP services, to validation and open-source delivery.\nEarly CompliancePush results show that using a skill raised the pass rate from 78% to 94%. Versions were found correctly and fields were filled in more completely. Next, metadata generation will become a standard Git workflow, tested on one Geonovum repository and then rolled out more widely.</p>"
     },
     {
       "id": "bb4bca03-513c-48e7-9cd6-05b0f9f00d5e",
@@ -15734,7 +15704,7 @@
       "type": "Panel discussion",
       "date": "2026-12-03",
       "start": "14:10",
-      "end": "15:05",
+      "end": "15:30",
       "rooms": [
         "Dattier 1"
       ],
@@ -15762,6 +15732,11 @@
           "name": "Bertrand Billoud",
           "jobtitle": "Responsable plateformes open data et API",
           "company": "SNCF"
+        },
+        {
+          "name": "Setra Rakotomavo",
+          "jobtitle": "Head of IT Strategy Department",
+          "company": "La Poste"
         }
       ],
       "description": "<p>5 min pour définir la géostack, 30 min d’échanges sur scène, 15 min avec la salle</p>"
@@ -15840,9 +15815,9 @@
           "company": "La Suite"
         },
         {
-          "name": "PIerre Pezziardi",
-          "jobtitle": "Head of Product Management at France Travail, former DINUM advisor",
-          "company": "France Travail"
+          "name": "Pierre Pezziardi",
+          "jobtitle": "Entrepreneur, former DINUM advisor",
+          "company": ""
         },
         {
           "name": "Bertille Mazari",
@@ -15867,11 +15842,6 @@
         {
           "name": "Meriem Berkane",
           "jobtitle": "Global CTO",
-          "company": "ADEO"
-        },
-        {
-          "name": "Matthieu Grymonprez",
-          "jobtitle": "Group CIO and CDO",
           "company": "ADEO"
         }
       ],
@@ -16742,34 +16712,6 @@
       "description": "<p>The second edition of the book Data Centre Essentials: Design, Construction, and Operation of Data Centres for the Non-expert by Vincent Fogarty and Sophia Flucker was launched in November. The book provides a good overview of all things DC. Part of it is sustainability. This talk will focus on Chapter 9 - Sustainability and provide an overview of the sustainability landscape in data centres (regulations, considerations, methodology) and important aspects of AI and its impact.</p>"
     },
     {
-      "id": "cd871310-eae8-4052-a316-cea12c2601e1",
-      "title": "Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "15:05",
-      "end": "15:30",
-      "rooms": [
-        "Dattier 1"
-      ],
-      "conferences": [
-        "La République des Cartes"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Frédéric Jacon",
-          "jobtitle": "Chef du département géospatial",
-          "company": "CampToCamp"
-        },
-        {
-          "name": "Vincent Picavet",
-          "jobtitle": "Président",
-          "company": "Oslandia"
-        }
-      ],
-      "description": "<p>Celles et ceux qui accompagnent les migrations actuelles témoignent : où l'effort collectif devrait-il porter pour aller plus loin et plus vite ?</p>"
-    },
-    {
       "id": "f67285a1-d0bc-45d6-8e4d-7215d50f6d5c",
       "title": "Make the change easy (warning: this may be hard), then make the easy change.",
       "type": "Talk",
@@ -17093,7 +17035,7 @@
     },
     {
       "id": "0168d53c-bf70-49cd-b40f-9220ff0ee8cb",
-      "title": "Build creative, interactive apps & games",
+      "title": "The Digital Factory: Shipping Real Products with an AI Harness",
       "type": "Panel discussion",
       "date": "2026-12-03",
       "start": "15:55",
@@ -17107,19 +17049,9 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Pierre Lacombe",
-          "jobtitle": "CEO",
-          "company": "Celestory"
-        },
-        {
           "name": "Timothée Le Borgne",
           "jobtitle": "Founder and CEO",
           "company": "OhMyUnicorn"
-        },
-        {
-          "name": "Cedric Giorgi",
-          "jobtitle": "Head of Content",
-          "company": "Build It Summit"
         }
       ],
       "description": "<p>AI Builders are no longer limited to forms and dashboards. Today you can go from one sentence to an interactive app, a story or a game, and even run it on AI that works locally, without a network connection. OhMyUnicorn and Celestory each open with a 5 to 7 minute demo, then discuss what changes when anyone can build interactive experiences: who builds them, what they are used for, and where the limits still are.</p>"
@@ -17186,12 +17118,12 @@
       "description": "<p>&quot;Unconference&quot; starts with U! Do you have a demo to share, an itch to scratch, ideas about where to take the conference? There's ample opportunity to bring your thoughts to the unconference table and seek or share feedback.</p>\n<p>The unconference agenda will be created onsite - stay tuned for more info about how you can add your topics.</p>"
     },
     {
-      "id": "5df40896-27f0-4039-a9b6-e6a8a94a9d94",
-      "title": "Échanges libres et témoignages",
+      "id": "cd871310-eae8-4052-a316-cea12c2601e1",
+      "title": "Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "16:00",
-      "end": "16:25",
+      "end": "16:30",
       "rooms": [
         "Dattier 1"
       ],
@@ -17199,8 +17131,24 @@
         "La République des Cartes"
       ],
       "tracks": [],
-      "speakers": [],
-      "description": "<p>Micro ouvert avec la salle</p>"
+      "speakers": [
+        {
+          "name": "Frédéric Jacon",
+          "jobtitle": "Chef du département géospatial",
+          "company": "CampToCamp"
+        },
+        {
+          "name": "Vincent Picavet",
+          "jobtitle": "Président",
+          "company": "Oslandia"
+        },
+        {
+          "name": "Régis Haubourg",
+          "jobtitle": "Open source steward",
+          "company": "QGIS.ORG"
+        }
+      ],
+      "description": "<p>Celles et ceux qui accompagnent les migrations actuelles témoignent : où l'effort collectif devrait-il porter pour aller plus loin et plus vite ?</p>"
     },
     {
       "id": "7bc8d7ad-0466-4f25-9edc-c95913f74e8e",
@@ -17224,6 +17172,29 @@
         }
       ],
       "description": "<p>As European organizations move toward sovereign cloud infrastructure, one critical component is often overlooked: the network itself. Routers, access points, and network management systems frequently remain tied to proprietary technologies, vendor-controlled platforms, and external cloud services. This talk explores why network independence matters, the challenges of escaping vendor lock-in, and how open-source technologies like OpenWrt and OpenWISP can help organizations regain control of their network infrastructure.</p>"
+    },
+    {
+      "id": "7c1203da-90d1-4fa6-8375-6666a278784e",
+      "title": "AI Needs a Harness: Creating Interactive Experiences Without Code",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "16:15",
+      "end": "16:35",
+      "rooms": [
+        "Dragonnier 3"
+      ],
+      "conferences": [
+        "Build It Summit Paris 2026"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Galaad Neau",
+          "jobtitle": "Head of AI",
+          "company": "Celestory"
+        }
+      ],
+      "description": ""
     },
     {
       "id": "a42f2c7c-1928-49b1-8f5a-550214238d15",
@@ -17404,8 +17375,8 @@
       "description": ""
     },
     {
-      "id": "3043962b-e0bc-43ba-95b4-06abc05cc3b6",
-      "title": "Et maintenant ?",
+      "id": "5df40896-27f0-4039-a9b6-e6a8a94a9d94",
+      "title": "Échanges libres et témoignages",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "16:30",
@@ -17418,7 +17389,7 @@
       ],
       "tracks": [],
       "speakers": [],
-      "description": "<p>Prochaines étapes et appel à participer au Jour de la Carte 2027</p>"
+      "description": "<p>Micro ouvert avec la salle</p>"
     },
     {
       "id": "a0de6dd7-40fa-4d87-802b-9acc80af5da1",
@@ -17507,7 +17478,7 @@
       "type": "Talk",
       "date": "2026-12-03",
       "start": "17:15",
-      "end": "17:45",
+      "end": "17:30",
       "rooms": [
         "Amphitheater"
       ],
