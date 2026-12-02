@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-12-02T16:09:56+01:00
+> Last update: 2026-12-02T22:16:04+01:00
 
 All times are local Paris time.
 
@@ -488,13 +488,6 @@ CEO of Climate Collective. 20 years in climate tech, 10 years on applied AI for 
   - Content Factory: What It Actually Takes to Build One - with Accor & Vivatech (2 December 2026, 10:30–11:00)
 
 Anna Logacheva has helped numerous marketing teams implement AI: Publicis, L'Oréal, Doctolib, iBanFirst, iad, among others. She has also built content factories directly inside companies, most recently running one live for the entire VivaTech event. Founder of Spicy Lemon, she previously served as Head of Content at Nabla. A graduate of ENS and the X-HEC Grande École program with a specialization in AI, her philosophy: teach clearly, stay concrete, and put people at the heart of the system.
-
-### Anna Maj
-
-- Job title: CEO
-- Company: Bridge API
-- Sessions:
-  - MCP: is it a new API paradigm? From a connectivity layer to a distribution strategy. (3 December 2026, 11:30–11:55)
 
 ### Anna Medan
 
@@ -2249,8 +2242,7 @@ Frode Ettesvoll is the CEO of Compose Software, the Oslo-based low-code platform
 
 ### Frédéric Jacon
 
-- Job title: Chef du département géospatial
-- Company: CampToCamp
+- Job title: Directeur Camptocamp France, Chef du département Géospatial
 - Sessions:
   - Les verrous à lever : où porter l’effort collectif ? Premier retour d’expérience (3 December 2026, 16:00–16:30)
 
@@ -4405,6 +4397,15 @@ Internationally known author and speaker Mike Amundsen consults with organizatio
 Amundsen has authored numerous books and papers. He recently published an AI research paper “Bounded Autonomy Through Environmental Composition” (2026) and is currently working on a new book: “AI-Driven API Design” slated for release in early 2027. Amundsen’s most recent release is "RESTful Web API Patterns and Practices Cookbook" (2022). His "Design and Build Great APIs" (2020) is a popular developer-centric book. Amundsen also
 contributed to the book, "Continuous API Management" (2020, 2018). His "RESTful Web Clients", was published in February 2017 and he co-authored "Microservice Architecture" (June 2016).
 
+### Mike Goerlich
+
+- Job title: IAM and API Access Lead
+- Company: Curity
+- Sessions:
+  - Secure the Chain: Continuous authorizatiuon for autonomous action (3 December 2026, 11:30–11:55)
+
+Mike Goerlich works internationally with organizations on API security, identity and modern access-control architectures. Since 2011, he has worked across integration, API management, API governance and API security, including Layer7, Akana, Nevatech, Tyk, Gravitee and Curity. His focus is on standards-based API security, OAuth, OpenID Connect, token intelligence, runtime authorization and access control across APIs, applications, services, workloads and AI-agent scenarios in hybrid, multi-cloud and multi-platform environments.
+
 ### Miriam Greis
 
 - Job title: Principal Integration Architect.
@@ -5252,7 +5253,6 @@ At Datadog, I collaborate with cross-functional teams, including Account Executi
 ### Raphael Javaux
 
 - Job title: Senior Engineer
-- Company: Citi
 - Sessions:
   - Scheduling AI workloads with High Performance Computing (3 December 2026, 15:55–16:20)
 

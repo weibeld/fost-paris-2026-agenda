@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-02T16:09:56+01:00",
+  "extracted_at": "2026-12-02T22:16:04+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -958,21 +958,6 @@
           "date": "2026-12-02",
           "start": "10:30",
           "end": "11:00"
-        }
-      ]
-    },
-    {
-      "name": "Anna Maj",
-      "jobtitle": "CEO",
-      "company": "Bridge API",
-      "bio": "",
-      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6548/conversions/2382f9f1-eb8c-4f88-8b33-26241ad33922-square.jpg?v=1795690352",
-      "sessions": [
-        {
-          "title": "MCP: is it a new API paradigm? From a connectivity layer to a distribution strategy.",
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "11:55"
         }
       ]
     },
@@ -4317,8 +4302,8 @@
     },
     {
       "name": "Frédéric Jacon",
-      "jobtitle": "Chef du département géospatial",
-      "company": "CampToCamp",
+      "jobtitle": "Directeur Camptocamp France, Chef du département Géospatial",
+      "company": "",
       "bio": "",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/6882/conversions/d0cc2b23-aa83-488c-a147-c876ee164ee2-square.jpg?v=1795690966",
       "sessions": [
@@ -8405,6 +8390,21 @@
       ]
     },
     {
+      "name": "Mike Goerlich",
+      "jobtitle": "IAM and API Access Lead",
+      "company": "Curity",
+      "bio": "Mike Goerlich works internationally with organizations on API security, identity and modern access-control architectures. Since 2011, he has worked across integration, API management, API governance and API security, including Layer7, Akana, Nevatech, Tyk, Gravitee and Curity. His focus is on standards-based API security, OAuth, OpenID Connect, token intelligence, runtime authorization and access control across APIs, applications, services, workloads and AI-agent scenarios in hybrid, multi-cloud and multi-platform environments.",
+      "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/5589/conversions/998be69b-a6db-4da1-90a8-10e270c52d93-square.jpg?v=1795690896",
+      "sessions": [
+        {
+          "title": "Secure the Chain: Continuous authorizatiuon for autonomous action",
+          "date": "2026-12-03",
+          "start": "11:30",
+          "end": "11:55"
+        }
+      ]
+    },
+    {
       "name": "Miriam Greis",
       "jobtitle": "Principal Integration Architect.",
       "company": "adorsys GmbH + Co. KG",
@@ -10022,9 +10022,9 @@
     {
       "name": "Raphael Javaux",
       "jobtitle": "Senior Engineer",
-      "company": "Citi",
+      "company": "",
       "bio": "",
-      "avatar": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzAwIDMwMCI+CjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxNiIgcnk9IjE2IiBmaWxsPSIjZDc0MmMwIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTIlIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZiwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIKICAgICAgICBmb250LXNpemU9IjY0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj4KICAgIFJKCjwvdGV4dD4KPC9zdmc+",
+      "avatar": "https://secure.gravatar.com/avatar/7194166571292c6f2f3113347d7d1a3edbdfe3ec152fe22acdc9501861efd511.jpg?s=120&d=mp&r=g",
       "sessions": [
         {
           "title": "Scheduling AI workloads with High Performance Computing",

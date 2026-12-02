@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-12-02T16:09:56+01:00
+> Last update: 2026-12-02T22:16:04+01:00
 
 All times are local Paris time.
 
@@ -6318,24 +6318,6 @@ As failures that are public are necessarily huge scale, and with end-user impact
 
 <p>Lasuite.coop</p>
 
-### MCP: is it a new API paradigm? From a connectivity layer to a distribution strategy.
-
-- Date: 3 December 2026
-- Time: 11:30–11:55
-- Room: Baobab 3
-- Conference: Apidays
-- Track: New Paradigms
-- Type: Talk
-- Speakers: Anna Maj
-
-<p>Over 25 years in payments and fintech, I have seen connectivity evolve from proprietary integrations to open APIs—and become a strategic driver of new business models.</p>
-<p>Open Banking enabled access to banking information and payment initiation.
-Open Finance expanded the data opportunity to other financial services.
-Embedded Finance brought financial services into other customer journeys, having enabled non-financial verticals.</p>
-<p>Now, Model Context Protocol (MCP) adds another dimension: connecting financial data, tools and services to AI assistants and agents.
-I see this as a new API paradigm: a standardised way for AI applications to discover and use capabilities exposed by financial providers, often through their existing APIs.</p>
-<p>🎯  From a connectivity layer to a distribution channel - a key shift here.</p>
-
 ### Navigating the Agentic stack on Kubernetes: a layer-by-layer architectural guide
 
 - Date: 3 December 2026
@@ -6397,6 +6379,16 @@ blob/main/README.md</p>
 - Speakers: Carsten Waldeck
 
 <p>If you can't control and trust the physical device in your hand and at the edge, your sovereign software stack is built on borrowed ground. Real resilience requires open firmware/OS decoupling, long-term repairability, and circular electronics.</p>
+
+### Secure the Chain: Continuous authorizatiuon for autonomous action
+
+- Date: 3 December 2026
+- Time: 11:30–11:55
+- Room: Baobab 3
+- Conference: Apidays
+- Track: New Paradigms
+- Type: Talk
+- Speakers: Mike Goerlich
 
 ### Spec Driven Development
 
