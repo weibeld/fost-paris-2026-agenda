@@ -43,4 +43,5 @@ The most straightforward usage is to run the `update.py` script to re-fetch the 
 python3 scripts/update.py
 ```
 
-Since the agenda data is gradually being completed as the conference approaches, the data should be repeatedly re-extracted.
+This is supposed to be run repeatedly before and during the conference to pick up any short-term changes to the agenda. The changes can then be committed according to the instructions that Claud Code has (`CLAUDE.md`).
+
