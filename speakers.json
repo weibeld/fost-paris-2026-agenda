@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-01T21:43:00+01:00",
+  "extracted_at": "2026-12-02T09:57:13+01:00",
   "timezone": "Europe/Paris",
   "speakers": [
     {
@@ -1028,14 +1028,7 @@
       "company": "La Poste",
       "bio": "Référente sobriété numérique au sein d'i-TEAM, la DSI des services IT transverses du groupe La Poste. En charge du projet d'outillage de la mesure d'empreinte environnementale de l'IT pour le groupe.",
       "avatar": "https://secure.gravatar.com/avatar/8c44ae412b8f87e862f2c09700878dda587b8eeb3b460e4ba47d707864307cea.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "La Poste: Establishing Consistent Footprint Measurement Across Multi-Entity Environments",
-          "date": "2026-12-03",
-          "start": "11:50",
-          "end": "12:15"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Annie Talvasto",
@@ -1250,12 +1243,6 @@
       "bio": "Défenseur de la souveraineté numérique, expert des enjeux digitaux. Conseille les décideurs publics et privés sur les enjeux de numérique de confiance (Cloud-Data-IA). \n\nPendant quinze ans, Arno Pons a accompagné les grands groupes et institutions publiques dans leurs stratégies de communication digitale, d'influence, et de transformation numérique en tant que dirigeant d’agences conseils (DGA Saatchi & Saatchi, DG 5eme Gauche, puis VP Herezie Group). \n\nEn 2017, il prend la direction du think-tank \"Digital New Deal Foundation\" en tant que délégué général, et fonde en 2021 son activité \"Do Tank\", offre d'intelligence économique dédiée aux enjeux de coopérations technologiques (accompagner les entreprises à structurer les filières en écosystèmes digitaux via des initiatives communes).\n\nDepuis 2015, il enseigne à Sciences Po Paris, à l'Ecole du Management et de l'Innovation, sur les enjeux de souveraineté technologique liés à la centralisation des pouvoirs politiques et économiques par les Big Tech.\n\nAuteur de plusieurs livres blancs pour le Gouvernement, notamment \"Cloud de confiance\" pour Bercy, \"IA de confiance\" pour Matignon, et \"Data de confiance\"dans le cadre de la \"Data strategy\" de la Commission européenne.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/280/conversions/ecdf6088-4d3d-44e6-b61f-4abc17c65e22-square.jpg?v=1795690394",
       "sessions": [
-        {
-          "title": "Digital Resilience Index",
-          "date": "2026-12-02",
-          "start": "11:20",
-          "end": "11:45"
-        },
         {
           "title": "Annonce aDRI",
           "date": "2026-12-02",
@@ -1789,14 +1776,7 @@
       "company": "CodeCarbon",
       "bio": "Benoît Courty is a seasoned data scientist with over 25 years of experience at the intersection of technology, public policy, and innovation. He serves as an in-house data scientist at the French National Assembly, where he contributes to the open-source Assembly’s online policy simulator.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/3125/conversions/02e8b1db-9e76-42f5-91f8-e840af4244fa-square.jpg?v=1795690719",
-      "sessions": [
-        {
-          "title": "Measuring the impact of coding agents with agentic-footprint",
-          "date": "2026-12-03",
-          "start": "15:55",
-          "end": "16:15"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Benoit Petit",
@@ -2098,7 +2078,14 @@
       "company": "Publicis",
       "bio": "Caroline Darmon est Directrice RSE de Publicis en France, 2 ème groupe mondial et leader français du marketing, de la communication et de la transformation digitale des entreprises.",
       "avatar": "https://secure.gravatar.com/avatar/d7d251b1adabe16a653a3c418097875da35b983eb59df910828485e80aa5f105.jpg?s=120&d=mp&r=g",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Empreinte environnementale de l'IA Gen en open source : chercheurs et entreprises ensemble pour le bien commun",
+          "date": "2026-12-02",
+          "start": "14:50",
+          "end": "15:15"
+        }
+      ]
     },
     {
       "name": "Carsten Waldeck",
@@ -2341,7 +2328,7 @@
         {
           "title": "Welcoming address",
           "date": "2026-12-02",
-          "start": "11:15",
+          "start": "11:10",
           "end": "11:20"
         }
       ]
@@ -2463,7 +2450,14 @@
       "company": "Crédit Agricole Technologies et Services",
       "bio": "Sustainable IT expert, in charge of Crédit Agricole Technologies and Services’ Sustainable IT strategy. Contributor to AFNOR SPEC 2201, and to its transformation into ISO TS 20125-1 Digital Services Ecodesign. Convenor for ISO SC39 / WG4 Digital Services and Software Sustainability.",
       "avatar": "https://secure.gravatar.com/avatar/98a3b5cff5cf79217c7cbf10e29120b12b21eef7163012f1b2656656186bc883.jpg?s=120&d=mp&r=g",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Building the essential, efficiently: Eco-Design redefines our Digital Services",
+          "date": "2026-12-02",
+          "start": "16:30",
+          "end": "16:55"
+        }
+      ]
     },
     {
       "name": "Christophe Lalevée",
@@ -4880,14 +4874,7 @@
       "company": "Green Web Foundation",
       "bio": "Hannah Smith is the Director of Operations for Green Web Foundation, a non-profit with a clear mission: to see a fossil free internet by 2030.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/3113/conversions/8e6de687-c917-4701-ae2c-c480da5fdcfa-square.jpg?v=1795690716",
-      "sessions": [
-        {
-          "title": "Leave no stone unturned: assessing the full impacts of your organisation’s digital tech using DIST",
-          "date": "2026-12-03",
-          "start": "11:25",
-          "end": "11:50"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Hans Stokking",
@@ -5300,14 +5287,7 @@
       "company": "Adora Foundation",
       "bio": "He is a PhD AI researcher at the Glasgow School of Computing Science. He is also a Software engineer, researcher, community builder and policy shaper with 30 years in sustainability, seeking technical depth with heart.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/1548/conversions/2594d783-c3d5-4e5e-a1fa-5b1e2687e924-square.jpg?v=1795690422",
-      "sessions": [
-        {
-          "title": "TokenOps: Trends, Metrics and Best Practices for Navigating the Energy Constraints, Costs and Impacts of Agentic AI",
-          "date": "2026-12-03",
-          "start": "15:10",
-          "end": "15:30"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Ismail Barkani",
@@ -5632,6 +5612,12 @@
           "date": "2026-12-01",
           "start": "15:20",
           "end": "15:40"
+        },
+        {
+          "title": "Fireside chat with Mehdi",
+          "date": "2026-12-02",
+          "start": "11:20",
+          "end": "11:45"
         },
         {
           "title": "Opening et betisier",
@@ -6371,20 +6357,7 @@
       "company": "ACT4CHANGE",
       "bio": "Depuis peu je me suis orienté vers la sensibilisation Low Carbon des mobilités et du numérique.\nAnimations professionnelles pour la mobilité des personnes",
       "avatar": "https://secure.gravatar.com/avatar/c1f0c47a1c200fc1eab7aa366580de7e94fd72c4699c1df9afbe041c5f5fd030.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "The Digital Quiz, par La Fresque du Numérique",
-          "date": "2026-12-02",
-          "start": "10:35",
-          "end": "11:00"
-        },
-        {
-          "title": "How to get people on board with responsible tech ? From awareness to engagement",
-          "date": "2026-12-03",
-          "start": "16:15",
-          "end": "16:40"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Kai Levin",
@@ -6900,7 +6873,7 @@
       "jobtitle": "Green IT Manager",
       "company": "Worldline",
       "bio": "Sustainability advocate at Worldline, driving eco-design for digital services to cut environmental impact.",
-      "avatar": "https://secure.gravatar.com/avatar/ef68099b6739b85aa858c77fd16f0c5547ec0679c46462e9dc274f936e215417.jpg?s=120&d=mp&r=g",
+      "avatar": "https://secure.gravatar.com/avatar/0ac4e16c52665b6c2f9facb69f63fc1f27f7a89aedf8f728dff3fcf95696c475.jpg?s=120&d=mp&r=g",
       "sessions": [
         {
           "title": "Building the essential, efficiently: Eco-Design redefines our Digital Services",
@@ -7701,6 +7674,12 @@
           "end": "14:25"
         },
         {
+          "title": "API Protection in the Agentic Ecosystem",
+          "date": "2026-12-02",
+          "start": "14:30",
+          "end": "14:55"
+        },
+        {
           "title": "European Commission's API Framework for Digital Governments: 5 Years Later",
           "date": "2026-12-03",
           "start": "14:30",
@@ -8095,7 +8074,7 @@
         {
           "title": "Welcoming address",
           "date": "2026-12-02",
-          "start": "11:15",
+          "start": "11:10",
           "end": "11:20"
         },
         {
@@ -11063,14 +11042,7 @@
       "company": "dotEnvironment",
       "bio": "Stani joined the DC industry in 2020 as sustainability researcher examining the DC life cycle impact and assessing potential industrial symbioses based on excess heat. She is passionate about sustainability beyond energy efficiency and CO2 emissions.",
       "avatar": "https://secure.gravatar.com/avatar/53d6c27aace6e4bf4c1dcf151e8807fe5551cf3b555370222de7ee600005ffc4.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "Data Centre Essentials - Sustainability in DCs",
-          "date": "2026-12-03",
-          "start": "15:05",
-          "end": "15:30"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Stanislas Bernard",
@@ -11416,14 +11388,7 @@
       "company": "VINCI Energies",
       "bio": "Sustainable IT Project Manager at VINCI Energies Systèmes d'Information",
       "avatar": "https://secure.gravatar.com/avatar/c3cd464323e8e309ae149f4b7cb9918eea48782becc145e393179d7ce2936f2b.jpg?s=120&d=mp&r=g",
-      "sessions": [
-        {
-          "title": "Building the essential, efficiently: Eco-Design redefines our Digital Services",
-          "date": "2026-12-02",
-          "start": "16:30",
-          "end": "16:55"
-        }
-      ]
+      "sessions": []
     },
     {
       "name": "Tariq Krim",
@@ -11433,7 +11398,7 @@
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/1701/conversions/3ca7d1f5-6749-451c-82f1-13a50912b2fa-square.jpg?v=1795690548",
       "sessions": [
         {
-          "title": "TBA",
+          "title": "Singularity or Sovereignty: In 2027, Europe Will Have to Choose",
           "date": "2026-12-02",
           "start": "09:20",
           "end": "09:45"
@@ -11787,6 +11752,12 @@
           "date": "2026-12-02",
           "start": "12:20",
           "end": "12:45"
+        },
+        {
+          "title": "API Protection in the Agentic Ecosystem",
+          "date": "2026-12-02",
+          "start": "14:30",
+          "end": "14:55"
         }
       ]
     },
@@ -11841,7 +11812,14 @@
       "company": "Wholegrain Digital",
       "bio": "Tom Greenwood is co-founder of B Corp digital agency Wholegrain Digital. He wrote the book 'Sustainable Web Design' and his new book 'Overton’s Garden' invites you to discover radical possibilities for sustainability and hope.",
       "avatar": "https://apidays.s3.fr-par.scw.cloud/medias/1668/conversions/dbde78a5-17f9-4947-bad6-30a60f8a4a46-square.jpg?v=1795690546",
-      "sessions": []
+      "sessions": [
+        {
+          "title": "Salt, Fat, Sugar, Data",
+          "date": "2026-12-03",
+          "start": "09:30",
+          "end": "10:05"
+        }
+      ]
     },
     {
       "name": "Tom Lucas",

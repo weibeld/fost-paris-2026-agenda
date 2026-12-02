@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-01T21:43:00+01:00",
+  "extracted_at": "2026-12-02T09:57:13+01:00",
   "timezone": "Europe/Paris",
   "sessions": [
     {
@@ -4944,7 +4944,7 @@
     },
     {
       "id": "56f959c3-ebe9-4393-b5ee-ab7aae0404d6",
-      "title": "TBA",
+      "title": "Singularity or Sovereignty: In 2027, Europe Will Have to Choose",
       "type": "Talk",
       "date": "2026-12-02",
       "start": "09:20",
@@ -5530,13 +5530,7 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [
-        {
-          "name": "Jérôme Vigogne",
-          "jobtitle": "Consultant",
-          "company": "ACT4CHANGE"
-        }
-      ],
+      "speakers": [],
       "description": "<p>Workshop lead in French, translated in-time in English. You use AI without knowing its environmental impacts? Discover impacts of AI through the digital life cycle. The Digital Quiz is a 20’ demo of our 3h workshop The Digital Collage. +180 000 people took part — why not you? — Vous déployez l’IA sans connaître ses impacts environnementaux ? Venez découvrir les impacts de l’IA au travers du cycle de vie du numérique. Le Quiz Numérique est une démonstration de 20’ de l’atelier de 3h La Fresque du Numérique. +180 000 personnes sensibilisées, pourquoi pas vous ?</p>"
     },
     {
@@ -5618,7 +5612,7 @@
       "title": "Welcoming address",
       "type": "Opening remarks",
       "date": "2026-12-02",
-      "start": "11:15",
+      "start": "11:10",
       "end": "11:20",
       "rooms": [
         "Amphitheater"
@@ -5738,29 +5732,6 @@
       "description": "<p>What if the most powerful digital innovation was simply making our devices last longer? For over a decade, HOP has challenged planned obsolescence through advocacy, legislation and groundbreaking legal action against tech giants such as Apple and Epson. Drawing on these battles, Laëtitia Vasseur will explore how we can shift from a throwaway digital economy to one built on longevity, repairability and consumer rights — and why changing the rules of the game is essential to making sustainable technology the norm.</p>"
     },
     {
-      "id": "d20a9577-a639-47ee-936c-63c4033fc8b2",
-      "title": "Digital Resilience Index",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "11:20",
-      "end": "11:45",
-      "rooms": [
-        "Dattier 2"
-      ],
-      "conferences": [
-        "Digital Resilience Europe"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Arno Pons",
-          "jobtitle": "Président",
-          "company": "aDRI"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "20a1daac-541d-4d05-ab96-38242cd4f094",
       "title": "Explaining GraphQL Federation to my non-technical wife",
       "type": "Talk",
@@ -5779,6 +5750,29 @@
           "name": "David Stutt",
           "jobtitle": "Senior Founding Engineer",
           "company": "WunderGraph"
+        }
+      ],
+      "description": ""
+    },
+    {
+      "id": "d20a9577-a639-47ee-936c-63c4033fc8b2",
+      "title": "Fireside chat with Mehdi",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "11:20",
+      "end": "11:45",
+      "rooms": [
+        "Dattier 2"
+      ],
+      "conferences": [
+        "Digital Resilience Europe"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Jean-Baptiste Kempf",
+          "jobtitle": "President, VideoLAN / CEO",
+          "company": "Kyber / Tech Fellow Scaleway"
         }
       ],
       "description": ""
@@ -8044,6 +8038,36 @@
       "description": "<p>AI agents are moving from experimentation to production, but their costs are becoming increasingly unpredictable. Token consumption, model reasoning, agent loops, tool calls and autonomous workflows can make traditional cloud-cost controls ineffective.</p>\n<p>This talk presents a practical FinOps framework for AI agents: how to measure cost per agent/task, set budgets and guardrails, choose models intelligently, detect runaway workloads, and connect AI spend to business value. Attendees will leave with concrete techniques for controlling AI costs that saves them for bad surpirses.</p>"
     },
     {
+      "id": "b58bd446-cc3b-4abf-b92f-2efca00ef4dd",
+      "title": "API Protection in the Agentic Ecosystem",
+      "type": "Talk",
+      "date": "2026-12-02",
+      "start": "14:30",
+      "end": "14:55",
+      "rooms": [
+        "Aubépine 6/7"
+      ],
+      "conferences": [
+        "Apidays"
+      ],
+      "tracks": [
+        "API Security for AI"
+      ],
+      "speakers": [
+        {
+          "name": "Tim Chang",
+          "jobtitle": "VP of Application Security Products",
+          "company": "Thales"
+        },
+        {
+          "name": "Mark Boyd",
+          "jobtitle": "Director",
+          "company": "Platformable"
+        }
+      ],
+      "description": ""
+    },
+    {
       "id": "82581230-3f6b-4212-a847-1f7199dace7d",
       "title": "Beyond Faster Coding: Building the AI Software Factory",
       "type": "Talk",
@@ -8238,25 +8262,6 @@
         }
       ],
       "description": "<p>Europe doesn’t have an innovation problem in sovereign technologies. DINUM’s LaSuite runs the French state’s collaboration, Germany’s openDesk is in production across public administration, and grid operators are moving substation protection onto the open SEAPATH platform. The stacks exist and they work. What Europe has not yet built is the industrial layer that turns a successful reference deployment into millions of supported, secured and maintained ones: hardened and signed builds, lifecycle management across fleets of sites, European support teams accountable for production, and a partner channel that can deliver the same solution in every Member State. This talk asks what that layer requires and who provides it, drawing on SUSE’s experience as Europe’s largest open source company in taking community innovation into production for governments, utilities and banks.</p>"
-    },
-    {
-      "id": "b58bd446-cc3b-4abf-b92f-2efca00ef4dd",
-      "title": "Thales security white paper launch",
-      "type": "Talk",
-      "date": "2026-12-02",
-      "start": "14:30",
-      "end": "14:55",
-      "rooms": [
-        "Aubépine 6/7"
-      ],
-      "conferences": [
-        "Apidays"
-      ],
-      "tracks": [
-        "API Security for AI"
-      ],
-      "speakers": [],
-      "description": ""
     },
     {
       "id": "3955a3b0-15fe-466d-8d2b-a65f1a224bcd",
@@ -8509,7 +8514,13 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Caroline Darmon",
+          "jobtitle": "CSR Director",
+          "company": "Publicis"
+        }
+      ],
       "description": "<p>Face aux manques de données disponibles sur cet impact, Publicis a créé avec les membres fondateurs AXA, Engie et le Groupe La Poste/ La Banque Postale, l'alliance &quot;GenAI footprint&quot; en association avec des chercheurs de Sustainable AI Group dont Sasha Luccioni et EcoLogits. L’objectif : quantifier et partager des données fiables sur l'empreinte CO2 des modèles GenAI pour la production de contenus.  Ces données alimentent un outil open source conçu par Publicis Sapient qui inclut déjà les données pour estimer texte et vidéo permettant de partager des premiers résultats. FDJ United, Accor, L’Oréal, Orange et Renault Group ​sont également membres partenaires de cette alliance, qui reste ouverte à d’autres, pour continuer de financer les travaux en cours et à venir sur l’image, le son (…) et l’impact au delà du CO2.</p>"
     },
     {
@@ -9735,9 +9746,9 @@
           "company": "Thales"
         },
         {
-          "name": "Tala Awada",
-          "jobtitle": "Sustainable IT Project Manager",
-          "company": "VINCI Energies"
+          "name": "Christophe Hirotani",
+          "jobtitle": "Référent Numérique Responsable CA-TS",
+          "company": "Crédit Agricole Technologies et Services"
         }
       ],
       "description": "<p>As digital usage booming across sector, how do we create high-value digital services while minimizing environmental impact? ISO/IEC 20125-1:2026, the first international eco-design standard for digital services (Feb 27, 2026), provides a clear lifecycle sustainability framework. In this conference you’ll discover: origins and implications of the standard; case studies from Worldline, Crédit Agricole, Thales, VINCI Energies; how to embed eco-design in your product; future standards. For developers, PMs, service managers, CIOs. Build more value, not just more.</p>"
@@ -11663,7 +11674,13 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Tom Greenwood",
+          "jobtitle": "Co-founder",
+          "company": "Wholegrain Digital"
+        }
+      ],
       "description": "<p>For the first time in history, humans now live in a food system designed not for health or sustainability, but for addiction and profit. Fast food is engineered to stimulate a dopamine response through the constant drip of refined salt, sugars, and fats, stimulating our cravings for instant pleasure and contributing to a myriad of chronic health conditions. This pattern is mirrored in our digital world that now erodes our mental and societal wellbeing. This talk will explore how the industrialisation of food is now mirrored in the industrialisation of information, and what we can do about it.</p>"
     },
     {
@@ -13366,11 +13383,6 @@
           "name": "Oliver Cronk",
           "jobtitle": "Founder",
           "company": "Architect Tomorrow | Green Web Foundation"
-        },
-        {
-          "name": "Hannah Smith",
-          "jobtitle": "Director of Operations",
-          "company": "Green Web Foundation"
         }
       ],
       "description": "<p>Frugal, sustainable and efficient tech must account for the entire IT supply chain, from manufacturing and operational use to e-waste and end-user outcomes. This means looking beyond carbon to include other environmental impacts, such as water use and biodiversity, to build truly resilient, frugal and fair tech.</p>\n<p>In this interactive workshop, we’ll explore how DIST, an open-source project stewarded by Green Web Foundation, provides accessible, standards-aligned guidance for more comprehensive digital tech reporting. We’ll also explore ways to contribute to the project, whether you’re new to digital sustainability or an experienced practitioner.</p>"
@@ -13925,11 +13937,6 @@
           "name": "Matthieu Poulard",
           "jobtitle": "CEO",
           "company": "Aguaro"
-        },
-        {
-          "name": "Annick Lebreton",
-          "jobtitle": "Référente Sobriété Numérique",
-          "company": "La Poste"
         }
       ],
       "description": "<p>As the first French public-sector &quot;entreprise à mission&quot; (purpose-driven company), commitment is embedded in the DNA of La Poste, from the Group level down to all its subsidiaries. As part of its Level 2 Sustainable IT policy, the Group is leading the implementation of IT footprint measurement across a complex landscape of multiple entities and diverse tools. In an organization of over 200,000 employees, ensuring long-term accuracy, traceability, and auditability requires a robust and resilient approach. Join us to discover how La Poste leverages Aguaro to consolidate data flows and guarantee measurement consistency, while empowering its Sustainable IT teams to remain autonomous.</p>"
@@ -16731,13 +16738,7 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [
-        {
-          "name": "Stani Borisová",
-          "jobtitle": "Sustainability consultant",
-          "company": "dotEnvironment"
-        }
-      ],
+      "speakers": [],
       "description": "<p>The second edition of the book Data Centre Essentials: Design, Construction, and Operation of Data Centres for the Non-expert by Vincent Fogarty and Sophia Flucker was launched in November. The book provides a good overview of all things DC. Part of it is sustainability. This talk will focus on Chapter 9 - Sustainability and provide an overview of the sustainability landscape in data centres (regulations, considerations, methodology) and important aspects of AI and its impact.</p>"
     },
     {
@@ -16767,29 +16768,6 @@
         }
       ],
       "description": "<p>Celles et ceux qui accompagnent les migrations actuelles témoignent : où l'effort collectif devrait-il porter pour aller plus loin et plus vite ?</p>"
-    },
-    {
-      "id": "73d0b53d-98c9-42c8-84ca-3e0cf555434c",
-      "title": "TokenOps: Trends, Metrics and Best Practices for Navigating the Energy Constraints, Costs and Impacts of Agentic AI",
-      "type": "Workshop",
-      "date": "2026-12-03",
-      "start": "15:10",
-      "end": "15:30",
-      "rooms": [
-        "Davidia 1"
-      ],
-      "conferences": [
-        "GreenIO"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Ismael Velasco",
-          "jobtitle": "CEO",
-          "company": "Adora Foundation"
-        }
-      ],
-      "description": "<p>This workshop introduces trends, metrics and tools for more frugal, effective and sustainable AI: multi-model orchestration, effort tuning, prompt and harness optimisation, cache-first design and systematic evaluation. It demos tools that model planetary energy constraints and agentic consumption trends, pointing to rising compute scarcity and costs, and a custom instrumentation of OpenAI's Codex harness tracking token intensity turn by turn, session by session and model by model. It ends with tooling for a full lifecycle assessment of the non-AI compute behind our digital products.</p>"
     },
     {
       "id": "f67285a1-d0bc-45d6-8e4d-7215d50f6d5c",
@@ -16915,11 +16893,6 @@
           "name": "Amine Saboni",
           "jobtitle": "ML Engineer",
           "company": "Code Carbon"
-        },
-        {
-          "name": "Benoit Courty",
-          "jobtitle": "President",
-          "company": "CodeCarbon"
         }
       ],
       "description": "<p>The recent development of agentic based systems have grown the LLM usage by orders of magnitude. This growth has been measurable at the macro level with the deployment of datacenters full of GPUs, but at the local level, developers have few options to understand the impact of using tools such as Claude Code or other coding agents.\nDuring this workshop we will see how the agentic-footprint package combines the estimation of remote APIs using EcoLogits, with CodeCarbon to measure the consumption of local runtime of those agents and monitor those local use cases with popular coding agents.</p>"
@@ -17267,11 +17240,6 @@
       ],
       "tracks": [],
       "speakers": [
-        {
-          "name": "Jérôme Vigogne",
-          "jobtitle": "Consultant",
-          "company": "ACT4CHANGE"
-        },
         {
           "name": "Sandra Sydow",
           "jobtitle": "President & Cofounder",

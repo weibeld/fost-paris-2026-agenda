@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-12-01T21:43:00+01:00
+> Last update: 2026-12-02T09:57:13+01:00
 
 All times are local Paris time.
 
@@ -528,8 +528,6 @@ Founder & CEO of Elementyl Intelligence, an AI consultancy focused on voice syst
 
 - Job title: Référente Sobriété Numérique
 - Company: La Poste
-- Sessions:
-  - La Poste: Establishing Consistent Footprint Measurement Across Multi-Entity Environments (3 December 2026, 11:50–12:15)
 
 Référente sobriété numérique au sein d'i-TEAM, la DSI des services IT transverses du groupe La Poste. En charge du projet d'outillage de la mesure d'empreinte environnementale de l'IT pour le groupe.
 
@@ -654,7 +652,6 @@ Arnaud Serfaty is Head of Fund Controlling at Everstone REM, an independent real
 - Job title: Président
 - Company: aDRI
 - Sessions:
-  - Digital Resilience Index (2 December 2026, 11:20–11:45)
   - Annonce aDRI (2 December 2026, 12:10–12:15)
 
 Défenseur de la souveraineté numérique, expert des enjeux digitaux. Conseille les décideurs publics et privés sur les enjeux de numérique de confiance (Cloud-Data-IA). 
@@ -935,8 +932,6 @@ President of GoS, measuring streaming’s real energy cost. Ex-Orange IPTV, Ex-d
 
 - Job title: President
 - Company: CodeCarbon
-- Sessions:
-  - Measuring the impact of coding agents with agentic-footprint (3 December 2026, 15:55–16:15)
 
 Benoît Courty is a seasoned data scientist with over 25 years of experience at the intersection of technology, public policy, and innovation. He serves as an in-house data scientist at the French National Assembly, where he contributes to the open-source Assembly’s online policy simulator.
 
@@ -1092,6 +1087,8 @@ Caroline Charra leads product at H Company, the Paris-based company building AI 
 
 - Job title: CSR Director
 - Company: Publicis
+- Sessions:
+  - Empreinte environnementale de l'IA Gen en open source : chercheurs et entreprises ensemble pour le bien commun (2 December 2026, 14:50–15:15)
 
 Caroline Darmon est Directrice RSE de Publicis en France, 2 ème groupe mondial et leader français du marketing, de la communication et de la transformation digitale des entreprises.
 
@@ -1207,7 +1204,7 @@ At the same time, she is a sponsor in the context of the Lycées de la Réussite
 - Job title: Ambassador
 - Company: Cloud Native Computing Foundation
 - Sessions:
-  - Welcoming address (2 December 2026, 11:15–11:20)
+  - Welcoming address (2 December 2026, 11:10–11:20)
 
 ### Christian Grothoff
 
@@ -1264,6 +1261,8 @@ Dr. Christoph Breidert is Co-Founder of 1xINTERNET and Product Lead of the Drupa
 
 - Job title: Référent Numérique Responsable CA-TS
 - Company: Crédit Agricole Technologies et Services
+- Sessions:
+  - Building the essential, efficiently: Eco-Design redefines our Digital Services (2 December 2026, 16:30–16:55)
 
 Sustainable IT expert, in charge of Crédit Agricole Technologies and Services’ Sustainable IT strategy. Contributor to AFNOR SPEC 2201, and to its transformation into ISO TS 20125-1 Digital Services Ecodesign. Convenor for ISO SC39 / WG4 Digital Services and Software Sustainability.
 
@@ -2543,8 +2542,6 @@ She remains an active mentor, technical writer, and international speaker dedica
 
 - Job title: Director of Operations
 - Company: Green Web Foundation
-- Sessions:
-  - Leave no stone unturned: assessing the full impacts of your organisation’s digital tech using DIST (3 December 2026, 11:25–11:50)
 
 Hannah Smith is the Director of Operations for Green Web Foundation, a non-profit with a clear mission: to see a fossil free internet by 2030.
 
@@ -2767,8 +2764,6 @@ Isabelle Mauny is a technologist at heart. She worked at IBM, 42Crunch and Chore
 
 - Job title: CEO
 - Company: Adora Foundation
-- Sessions:
-  - TokenOps: Trends, Metrics and Best Practices for Navigating the Energy Constraints, Costs and Impacts of Agentic AI (3 December 2026, 15:10–15:30)
 
 He is a PhD AI researcher at the Glasgow School of Computing Science. He is also a Software engineer, researcher, community builder and policy shaper with 30 years in sustainability, seeking technical depth with heart.
 
@@ -2943,6 +2938,7 @@ I have been thanked for my work around automation of processes allowing the comp
 - Sessions:
   - AI Edge for the AI Age: Streaming Data for Robots and Drones (1 December 2026, 11:30–11:55)
   - Secure Low-Latency Video & C2 (1 December 2026, 15:20–15:40)
+  - Fireside chat with Mehdi (2 December 2026, 11:20–11:45)
   - Opening et betisier (3 December 2026, 09:15–09:45)
   - Ils sont passés dans "à la French" Ou en sont ils? (3 December 2026, 14:15–15:00)
 
@@ -3334,9 +3330,6 @@ Journalist and Founder of EcranMobile.Fr
 
 - Job title: Consultant
 - Company: ACT4CHANGE
-- Sessions:
-  - The Digital Quiz, par La Fresque du Numérique (2 December 2026, 10:35–11:00)
-  - How to get people on board with responsible tech ? From awareness to engagement (3 December 2026, 16:15–16:40)
 
 Depuis peu je me suis orienté vers la sensibilisation Low Carbon des mobilités et du numérique.
 Animations professionnelles pour la mobilité des personnes
@@ -4060,6 +4053,7 @@ Marion de Robillard is CMO at PayFit, Europe's payroll and HR platform for SMBs.
 - Company: Platformable
 - Sessions:
   - Boomi Panel: State of the API Economy 2026 (2 December 2026, 14:00–14:25)
+  - API Protection in the Agentic Ecosystem (2 December 2026, 14:30–14:55)
   - European Commission's API Framework for Digital Governments: 5 Years Later (3 December 2026, 14:30–14:55)
   - Notes from a Tech Futurist: Mapping the next five years in software technologies (3 December 2026, 15:55–16:20)
 
@@ -4250,7 +4244,7 @@ President of Numeum, the French digital industry association, since July 2026. H
   - Welcome and Opening Remarks (1 December 2026, 08:50–09:00)
   - Opening DRE et BIS (2 December 2026, 09:15–09:20)
   - Welcome and Opening Remarks (2 December 2026, 09:15–09:30)
-  - Welcoming address (2 December 2026, 11:15–11:20)
+  - Welcoming address (2 December 2026, 11:10–11:20)
   - Opening et betisier (3 December 2026, 09:15–09:45)
   - Dwich Quiz, le burger quizz à la French (3 December 2026, 11:30–12:00)
   - Annonces (3 December 2026, 12:45–13:00)
@@ -5778,8 +5772,6 @@ I am the perfect combination between the rigor of a research scientist, thanks t
 
 - Job title: Sustainability consultant
 - Company: dotEnvironment
-- Sessions:
-  - Data Centre Essentials - Sustainability in DCs (3 December 2026, 15:05–15:30)
 
 Stani joined the DC industry in 2020 as sustainability researcher examining the DC life cycle impact and assessing potential industrial symbioses based on excess heat. She is passionate about sustainability beyond energy efficiency and CO2 emissions.
 
@@ -5953,8 +5945,6 @@ Usman is a Staff Developer Advocate at Grafana Labs from Nuremberg, Germany. He 
 
 - Job title: Sustainable IT Project Manager
 - Company: VINCI Energies
-- Sessions:
-  - Building the essential, efficiently: Eco-Design redefines our Digital Services (2 December 2026, 16:30–16:55)
 
 Sustainable IT Project Manager at VINCI Energies Systèmes d'Information
 
@@ -5963,7 +5953,7 @@ Sustainable IT Project Manager at VINCI Energies Systèmes d'Information
 - Job title: Founder
 - Company: Cybenetica.fr
 - Sessions:
-  - TBA (2 December 2026, 09:20–09:45)
+  - Singularity or Sovereignty: In 2027, Europe Will Have to Choose (2 December 2026, 09:20–09:45)
   - Keynotre "La Belle éposue de la tech est de retour" (3 December 2026, 16:30–16:45)
 
 ### Thibaud Guilpain
@@ -6160,6 +6150,7 @@ Delivery and custom success manager chez Sopht I B Corp certified
 - Company: Thales
 - Sessions:
   - The Holiday Checkout Has No Human (2 December 2026, 12:20–12:45)
+  - API Protection in the Agentic Ecosystem (2 December 2026, 14:30–14:55)
 
 Tim Chang is Global Vice President and General Manager of Application Security for the Cyber Security Products business line at Thales. In this role, Tim is responsible for leading the global product team and go-to-market strategy of the application security portfolio. Tim is a seasoned cyber security professional with a focus on staying at the forefront of the latest technologies and cybersecurity trends to enable customers and partners to defend against complex threats with effective, efficient and innovative application security solutions.
 Prior to this role, Tim served as the Global Vice President of Sales Engineering at Imperva, where he led a team of experts responsible for driving the revenue growth of Imperva’s industry leading Web Application and API security solutions. Before Imperva, Tim was a team lead at HPE supporting the growth of HPE’s big data technologies and machine learning based information governance solutions. Tim is based in the U.S. and is a graduate of Stanford University.
@@ -6191,6 +6182,8 @@ Timothée Le Borgne founded OhMyUnicorn, an AI app builder that turns one senten
 
 - Job title: Co-founder
 - Company: Wholegrain Digital
+- Sessions:
+  - Salt, Fat, Sugar, Data (3 December 2026, 09:30–10:05)
 
 Tom Greenwood is co-founder of B Corp digital agency Wholegrain Digital. He wrote the book 'Sustainable Web Design' and his new book 'Overton’s Garden' invites you to discover radical possibilities for sustainability and hope.
 

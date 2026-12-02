@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-12-01T21:43:00+01:00
+> Last update: 2026-12-02T09:57:13+01:00
 
 All times are local Paris time.
 
@@ -2288,7 +2288,7 @@ Community learning that can continue after Paris</p>
 - Type: Talk
 - Speakers: Fabien Rault
 
-### TBA
+### Singularity or Sovereignty: In 2027, Europe Will Have to Choose
 
 - Date: 2 December 2026
 - Time: 09:20–09:45
@@ -2528,7 +2528,6 @@ Prioriser les risques réellement critiques pour l'entreprise.</p>
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Workshop
-- Speakers: Jérôme Vigogne
 
 <p>Workshop lead in French, translated in-time in English. You use AI without knowing its environmental impacts? Discover impacts of AI through the digital life cycle. The Digital Quiz is a 20’ demo of our 3h workshop The Digital Collage. +180 000 people took part — why not you? — Vous déployez l’IA sans connaître ses impacts environnementaux ? Venez découvrir les impacts de l’IA au travers du cycle de vie du numérique. Le Quiz Numérique est une démonstration de 20’ de l’atelier de 3h La Fresque du Numérique. +180 000 personnes sensibilisées, pourquoi pas vous ?</p>
 
@@ -2563,7 +2562,7 @@ Prioriser les risques réellement critiques pour l'entreprise.</p>
 ### Welcoming address
 
 - Date: 2 December 2026
-- Time: 11:15–11:20
+- Time: 11:10–11:20
 - Room: Amphitheater
 - Conference: Cloud Native AI Summit
 - Type: Opening remarks
@@ -2617,15 +2616,6 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 
 <p>What if the most powerful digital innovation was simply making our devices last longer? For over a decade, HOP has challenged planned obsolescence through advocacy, legislation and groundbreaking legal action against tech giants such as Apple and Epson. Drawing on these battles, Laëtitia Vasseur will explore how we can shift from a throwaway digital economy to one built on longevity, repairability and consumer rights — and why changing the rules of the game is essential to making sustainable technology the norm.</p>
 
-### Digital Resilience Index
-
-- Date: 2 December 2026
-- Time: 11:20–11:45
-- Room: Dattier 2
-- Conference: Digital Resilience Europe
-- Type: Talk
-- Speakers: Arno Pons
-
 ### Explaining GraphQL Federation to my non-technical wife
 
 - Date: 2 December 2026
@@ -2634,6 +2624,15 @@ API Developer Experience is not a &quot;&quot;nice to have&quot;&quot;, but a st
 - Conference: API Standards Conference
 - Type: Talk
 - Speakers: David Stutt
+
+### Fireside chat with Mehdi
+
+- Date: 2 December 2026
+- Time: 11:20–11:45
+- Room: Dattier 2
+- Conference: Digital Resilience Europe
+- Type: Talk
+- Speakers: Jean-Baptiste Kempf
 
 ### How Back Market scaled from 0 to 320 engineers on Coding Agents
 
@@ -3656,6 +3655,16 @@ Renforcer la résilience sans freiner l'innovation.</p>
 <p>AI agents are moving from experimentation to production, but their costs are becoming increasingly unpredictable. Token consumption, model reasoning, agent loops, tool calls and autonomous workflows can make traditional cloud-cost controls ineffective.</p>
 <p>This talk presents a practical FinOps framework for AI agents: how to measure cost per agent/task, set budgets and guardrails, choose models intelligently, detect runaway workloads, and connect AI spend to business value. Attendees will leave with concrete techniques for controlling AI costs that saves them for bad surpirses.</p>
 
+### API Protection in the Agentic Ecosystem
+
+- Date: 2 December 2026
+- Time: 14:30–14:55
+- Room: Aubépine 6/7
+- Conference: Apidays
+- Track: API Security for AI
+- Type: Talk
+- Speakers: Tim Chang, Mark Boyd
+
 ### Beyond Faster Coding: Building the AI Software Factory
 
 - Date: 2 December 2026
@@ -3760,15 +3769,6 @@ The goal isn't just to ship faster. It's to make sure our engineering platforms,
 
 <p>Europe doesn’t have an innovation problem in sovereign technologies. DINUM’s LaSuite runs the French state’s collaboration, Germany’s openDesk is in production across public administration, and grid operators are moving substation protection onto the open SEAPATH platform. The stacks exist and they work. What Europe has not yet built is the industrial layer that turns a successful reference deployment into millions of supported, secured and maintained ones: hardened and signed builds, lifecycle management across fleets of sites, European support teams accountable for production, and a partner channel that can deliver the same solution in every Member State. This talk asks what that layer requires and who provides it, drawing on SUSE’s experience as Europe’s largest open source company in taking community innovation into production for governments, utilities and banks.</p>
 
-### Thales security white paper launch
-
-- Date: 2 December 2026
-- Time: 14:30–14:55
-- Room: Aubépine 6/7
-- Conference: Apidays
-- Track: API Security for AI
-- Type: Talk
-
 ### The AI Control Layer Europe is Missing
 
 - Date: 2 December 2026
@@ -3868,6 +3868,7 @@ vertical markets, and what each of them needs from builders.</p>
 - Room: Dragonnier 5
 - Conference: GreenIO
 - Type: Talk
+- Speakers: Caroline Darmon
 
 <p>Face aux manques de données disponibles sur cet impact, Publicis a créé avec les membres fondateurs AXA, Engie et le Groupe La Poste/ La Banque Postale, l'alliance &quot;GenAI footprint&quot; en association avec des chercheurs de Sustainable AI Group dont Sasha Luccioni et EcoLogits. L’objectif : quantifier et partager des données fiables sur l'empreinte CO2 des modèles GenAI pour la production de contenus.  Ces données alimentent un outil open source conçu par Publicis Sapient qui inclut déjà les données pour estimer texte et vidéo permettant de partager des premiers résultats. FDJ United, Accor, L’Oréal, Orange et Renault Group ​sont également membres partenaires de cette alliance, qui reste ouverte à d’autres, pour continuer de financer les travaux en cours et à venir sur l’image, le son (…) et l’impact au delà du CO2.</p>
 
@@ -4439,7 +4440,7 @@ Not fought with weapons, but through the tools we adopt every day.</p>
 - Room: Dragonnier 5
 - Conference: GreenIO
 - Type: Talk
-- Speakers: Laurent David, Aurore Tual, Tala Awada
+- Speakers: Laurent David, Aurore Tual, Christophe Hirotani
 
 <p>As digital usage booming across sector, how do we create high-value digital services while minimizing environmental impact? ISO/IEC 20125-1:2026, the first international eco-design standard for digital services (Feb 27, 2026), provides a clear lifecycle sustainability framework. In this conference you’ll discover: origins and implications of the standard; case studies from Worldline, Crédit Agricole, Thales, VINCI Energies; how to embed eco-design in your product; future standards. For developers, PMs, service managers, CIOs. Build more value, not just more.</p>
 
@@ -5339,6 +5340,7 @@ We're also open-sourcing our solution, so you'll walk away with a concrete examp
 - Room: Dragonnier 6
 - Conference: GreenIO
 - Type: Keynote
+- Speakers: Tom Greenwood
 
 <p>For the first time in history, humans now live in a food system designed not for health or sustainability, but for addiction and profit. Fast food is engineered to stimulate a dopamine response through the constant drip of refined salt, sugars, and fats, stimulating our cravings for instant pleasure and contributing to a myriad of chronic health conditions. This pattern is mirrored in our digital world that now erodes our mental and societal wellbeing. This talk will explore how the industrialisation of food is now mirrored in the industrialisation of information, and what we can do about it.</p>
 
@@ -6196,7 +6198,7 @@ The central claim is simple: every naming decision, every event you make explici
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Workshop
-- Speakers: Oliver Cronk, Hannah Smith
+- Speakers: Oliver Cronk
 
 <p>Frugal, sustainable and efficient tech must account for the entire IT supply chain, from manufacturing and operational use to e-waste and end-user outcomes. This means looking beyond carbon to include other environmental impacts, such as water use and biodiversity, to build truly resilient, frugal and fair tech.</p>
 <p>In this interactive workshop, we’ll explore how DIST, an open-source project stewarded by Green Web Foundation, provides accessible, standards-aligned guidance for more comprehensive digital tech reporting. We’ll also explore ways to contribute to the project, whether you’re new to digital sustainability or an experienced practitioner.</p>
@@ -6507,7 +6509,7 @@ blob/main/README.md</p>
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Workshop
-- Speakers: Matthieu Poulard, Annick Lebreton
+- Speakers: Matthieu Poulard
 
 <p>As the first French public-sector &quot;entreprise à mission&quot; (purpose-driven company), commitment is embedded in the DNA of La Poste, from the Group level down to all its subsidiaries. As part of its Level 2 Sustainable IT policy, the Group is leading the implementation of IT footprint measurement across a complex landscape of multiple entities and diverse tools. In an organization of over 200,000 employees, ensuring long-term accuracy, traceability, and auditability requires a robust and resilient approach. Join us to discover how La Poste leverages Aguaro to consolidate data flows and guarantee measurement consistency, while empowering its Sustainable IT teams to remain autonomous.</p>
 
@@ -7864,7 +7866,6 @@ Architecting the &quot;Agent-Proof&quot; API: Practical blueprints for semantic 
 - Room: Dragonnier 6
 - Conference: GreenIO
 - Type: Talk
-- Speakers: Stani Borisová
 
 <p>The second edition of the book Data Centre Essentials: Design, Construction, and Operation of Data Centres for the Non-expert by Vincent Fogarty and Sophia Flucker was launched in November. The book provides a good overview of all things DC. Part of it is sustainability. This talk will focus on Chapter 9 - Sustainability and provide an overview of the sustainability landscape in data centres (regulations, considerations, methodology) and important aspects of AI and its impact.</p>
 
@@ -7878,17 +7879,6 @@ Architecting the &quot;Agent-Proof&quot; API: Practical blueprints for semantic 
 - Speakers: Frédéric Jacon, Vincent Picavet
 
 <p>Celles et ceux qui accompagnent les migrations actuelles témoignent : où l'effort collectif devrait-il porter pour aller plus loin et plus vite ?</p>
-
-### TokenOps: Trends, Metrics and Best Practices for Navigating the Energy Constraints, Costs and Impacts of Agentic AI
-
-- Date: 3 December 2026
-- Time: 15:10–15:30
-- Room: Davidia 1
-- Conference: GreenIO
-- Type: Workshop
-- Speakers: Ismael Velasco
-
-<p>This workshop introduces trends, metrics and tools for more frugal, effective and sustainable AI: multi-model orchestration, effort tuning, prompt and harness optimisation, cache-first design and systematic evaluation. It demos tools that model planetary energy constraints and agentic consumption trends, pointing to rising compute scarcity and costs, and a custom instrumentation of OpenAI's Codex harness tracking token intensity turn by turn, session by session and model by model. It ends with tooling for a full lifecycle assessment of the non-AI compute behind our digital products.</p>
 
 ### Make the change easy (warning: this may be hard), then make the easy change.
 
@@ -7946,7 +7936,7 @@ This proposal is part of the SUPERstack track.</p>
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Workshop
-- Speakers: Amine Saboni, Benoit Courty
+- Speakers: Amine Saboni
 
 <p>The recent development of agentic based systems have grown the LLM usage by orders of magnitude. This growth has been measurable at the macro level with the deployment of datacenters full of GPUs, but at the local level, developers have few options to understand the impact of using tools such as Claude Code or other coding agents.
 During this workshop we will see how the agentic-footprint package combines the estimation of remote APIs using EcoLogits, with CodeCarbon to measure the consumption of local runtime of those agents and monitor those local use cases with popular coding agents.</p>
@@ -8106,7 +8096,7 @@ Cette présentation démontre concrètement comment l'IA ne remplace pas la QA, 
 - Room: Davidia 1
 - Conference: GreenIO
 - Type: Workshop
-- Speakers: Jérôme Vigogne, Sandra Sydow
+- Speakers: Sandra Sydow
 
 <p>We'll share with you key insights on how to improve people's engagement on adopting responsible tech practices. At Planet On Stage, with more than 6 years of experience in running awareness programmes in companies, universities and communities worldwide, we have managed to engage 25k+ people on the difficult topics related to environmental challenges. How did we achieve this? Combining powerful visual storytelling and collective experiences through our unique Digital Impact Pitch format, with Communication with Impact Masterclasses that equip people with the soft skills to inspire change. Join us to discover how to make responsible tech everyone’s business!</p>
 
