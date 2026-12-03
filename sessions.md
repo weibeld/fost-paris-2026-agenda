@@ -1,6 +1,6 @@
 # FOST Paris 2026: Sessions
 
-> Last update: 2026-12-03T17:06:51+01:00
+> Last update: 2026-12-03T19:26:49+01:00
 
 All times are local Paris time.
 
