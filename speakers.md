@@ -1,6 +1,6 @@
 # FOST Paris 2026: Speakers
 
-> Last update: 2026-12-02T22:16:04+01:00
+> Last update: 2026-12-03T17:06:51+01:00
 
 All times are local Paris time.
 
@@ -61,8 +61,6 @@ Adel Noureddine is a full professor of computer science at University Paris Nant
 
 - Job title: Generative AI Plateforme Manager for the DGFiP
 - Company: Direction Generale des Finances Publiques
-- Sessions:
-  - Generative AI Plateforme Programm, transform the public sector (3 December 2026, 11:00–11:25)
 
 ### Adrien Maret
 
@@ -205,7 +203,7 @@ Community leader and CNCF ambassador, Alessandro has spent the last few years bu
 - Job title: Enterprise Architect im Föderalen IT-Architekturmanagement
 - Company: Föderale IT-Kooperation (FITKO)
 - Sessions:
-  - Register Once, Integrate Everywhere: FAPI 2.0 and a Federated Authorization Foundation for Public-Sector APIs (3 December 2026, 11:30–11:55)
+  - Register Once, Integrate Everywhere: FAPI 2.0 and a Federated Authorization Foundation for Public-Sector APIs (3 December 2026, 11:00–11:25)
 
 ### Alexandre Bergere
 
@@ -493,6 +491,8 @@ Anna Logacheva has helped numerous marketing teams implement AI: Publicis, L'Or�
 
 - Job title: Standardization Project Manager, Artificial Intelligence
 - Company: AFNOR
+- Sessions:
+  - IA frugale : de l'AFNOR Spec à la norme européenne, et comment y contribuer (3 December 2026, 14:50–15:10)
 
 ### Anna Shara
 
@@ -521,6 +521,8 @@ Founder & CEO of Elementyl Intelligence, an AI consultancy focused on voice syst
 
 - Job title: Référente Sobriété Numérique
 - Company: La Poste
+- Sessions:
+  - La Poste: Establishing Consistent Footprint Measurement Across Multi-Entity Environments (3 December 2026, 11:50–12:15)
 
 Référente sobriété numérique au sein d'i-TEAM, la DSI des services IT transverses du groupe La Poste. En charge du projet d'outillage de la mesure d'empreinte environnementale de l'IT pour le groupe.
 
@@ -927,6 +929,8 @@ President of GoS, measuring streaming’s real energy cost. Ex-Orange IPTV, Ex-d
 
 - Job title: President
 - Company: CodeCarbon
+- Sessions:
+  - Measuring the impact of coding agents with agentic-footprint (3 December 2026, 15:55–16:15)
 
 Benoît Courty is a seasoned data scientist with over 25 years of experience at the intersection of technology, public policy, and innovation. He serves as an in-house data scientist at the French National Assembly, where he contributes to the open-source Assembly’s online policy simulator.
 
@@ -1554,7 +1558,7 @@ David is one of the four founding engineers at WunderGraph who collectively buil
 - Job title: DevOps Engineer
 - Company: Kre8 Tech
 - Sessions:
-  - Less Searching. More Shipping. Accelerating Kubernetes Operations with kagent (3 December 2026, 12:00–12:25)
+  - Less Searching. More Shipping. Accelerating Kubernetes Operations with kagent (3 December 2026, 12:30–12:55)
 
 Desislava is a certified DevOps engineer with over five years of progressive experience helping teams build scalable, reliable infrastructure in cloud-native environments.
 
@@ -1715,8 +1719,6 @@ Today I am back at Red Hat where I joined the AI Engineering organization to wor
 
 - Job title: Sr. Circular Procurement Advisor
 - Company: Circular and Fair ICT (CFIT) Pact Secretariat, Ministry of Economic Affairs and Climate Policy
-- Sessions:
-  - Green IT in Europe: How policy, transparency and procurement can shape a sustainable Tech future (3 December 2026, 14:00–14:40)
 
 Ekaterina Smid Gankin bridges policy, procurement and sustainable digital infrastructure. Through the Circular & Fair ICT Pact, she develops recommendations with governments internationally, looking beyond what they buy to the markets they shape.
 
@@ -1879,7 +1881,7 @@ Emmanuelle Olivié-Paul is the founder of AdVaes, a market intelligence and advi
 - Job title: API designer & IT project leader
 - Company: CEA
 - Sessions:
-  - Panel: API use inside DSI (3 December 2026, 12:30–12:55)
+  - Panel: API use inside DSI (3 December 2026, 12:00–12:55)
 
 ### Engin Diri
 
@@ -2053,8 +2055,6 @@ Fabrizio Lazzaretti is a Senior Managing Consultant at Wavestone and CNCF Ambass
 
 - Job title: Enterprise Process and AI Innovation Lead
 - Company: Mer
-- Sessions:
-  - Piloting EU-Hosted AI for EV Charging Customer Service (3 December 2026, 15:55–16:20)
 
 Digital transformation leader passionate about technology to drive sustainable impact. After management consulting and 10+ years at BMW, I moved to greentech at Mer to unite innovation, people, technology and purpose and accelerate business change.
 
@@ -2540,6 +2540,8 @@ She remains an active mentor, technical writer, and international speaker dedica
 
 - Job title: Director of Operations
 - Company: Green Web Foundation
+- Sessions:
+  - Leave no stone unturned: assessing the full impacts of your organisation’s digital tech using DIST (3 December 2026, 11:25–11:50)
 
 Hannah Smith is the Director of Operations for Green Web Foundation, a non-profit with a clear mission: to see a fossil free internet by 2030.
 
@@ -2725,8 +2727,6 @@ Iliass Ayaou is Chief Research Officer at GroupBees, where he leads the design o
 
 - Job title: Staff Developer Advocate
 - Company: Grafana Labs
-- Sessions:
-  - Building a Self-Service Observability Platform with OpenTelemetry (3 December 2026, 11:30–11:55)
 
 Imma is a Staff Developer Advocate at Grafana Labs and an OTel maintainer for the Spanish localization, passionate about simplifying Observability, OpenTelemetry, and Cloud-Native architectures.
 
@@ -2755,6 +2755,7 @@ You will find her organizing Grafana, AI Socratic, Cloud Native, DevOpsDays, and
 - Sessions:
   - Scale your AI agents, Keep control: A Live Demo from foundation to production (1 December 2026, 14:00–14:55)
   - Securing the Supply Chain : A Practical Guide (2 December 2026, 15:00–15:25)
+  - Agents: from concept to deployment without losing sleep (3 December 2026, 12:00–12:25)
 
 Isabelle Mauny is a technologist at heart. She worked at IBM, 42Crunch and Choreo Labs, formerly WSO2 across a variety of roles, helping large enterprises design and implement integration solutions. At 42Crunch, Isabelle managed customer POCs, partners integrations and product training. She is now a Field CTO at Choreo Labs where she uses her 30 years of experience in security and enterprise integration to support large enterprises to define their technical strategy. She is a frequent speaker at conferences and a published author. Isabelle is passionate about technology and enjoys sharing her experience in events such as this one!
 
@@ -2769,6 +2770,8 @@ He is a PhD AI researcher at the Glasgow School of Computing Science. He is also
 
 - Job title: SRE
 - Company: Criteo
+- Sessions:
+  - One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch (3 December 2026, 11:30–11:55)
 
 ### Italo Vietro
 
@@ -2852,8 +2855,6 @@ James Martin is a renowned expert on the impacts and risks of technology - and h
 
 - Job title: Product Owner - Sustainable IT
 - Company: ABN AMRO Bank
-- Sessions:
-  - How to Unlock the Double-Wins of AI and Cloud Sustainability (2 December 2026, 14:00–14:40)
 
 Over 20 years in banking at ABN AMRO, mainly transaction banking, as process manager, scrum master and product owner. Now product owner of the Sustainable IT Dashboard, tracking IT carbon emissions and circularity in the IT department.
 
@@ -3173,8 +3174,6 @@ José Carlos Chávez is a Security Software Engineer at Okta and an OWASP Coraza
 
 - Job title: Directrice
 - Company: La French Tech
-- Sessions:
-  - Une certaine idée de la Tech en Terrasse (3 December 2026, 12:00–12:45)
 
 ### Julie Hunter
 
@@ -3327,6 +3326,9 @@ Journalist and Founder of EcranMobile.Fr
 
 - Job title: Consultant
 - Company: ACT4CHANGE
+- Sessions:
+  - The Digital Quiz, par La Fresque du Numérique (2 December 2026, 10:35–11:00)
+  - How to get people on board with responsible tech ? From awareness to engagement (3 December 2026, 16:15–16:40)
 
 Depuis peu je me suis orienté vers la sensibilisation Low Carbon des mobilités et du numérique.
 Animations professionnelles pour la mobilité des personnes
@@ -3624,8 +3626,6 @@ My thing is audits (RGESN is my kink). It's only a trick to help implement susta
 
 - Job title: Solutions Architect
 - Company: Google
-- Sessions:
-  - Navigating the Agentic stack on Kubernetes: a layer-by-layer architectural guide (3 December 2026, 11:30–11:55)
 
 Laurent Grangeau is a Solutions Architect at Google. He is also the organiser of the Serverless Paris meetup, as well as co-organiser of the Kubernetes and Docker Paris meetups. He has developed in several languages, mainly object-oriented like Java or C#. For several years, he has been helping companies to adopt the Cloud, as well as DevOps principles. He has experience building microservices and distributed systems. He loves to automate things and run distributed applications at scale.
 
@@ -3857,8 +3857,6 @@ Lucas Mundinger is a Data Integration Project Manager at VINCI Construction. Ove
 
 - Job title: Chief Technology Officer
 - Company: Bpifrance
-- Sessions:
-  - Sustainable Digital Challenge : la finale et la remise des prix (3 December 2026, 14:50–15:30)
 
 CTO at Bpifrance Digital, driving the technical vision and execution of 30+ financial products across a 200+ person technology organization. Bpifrance Digital pairs the product speed of a fintech with the infrastructure, risk capabilities and reach of an established bank.
 
@@ -4402,7 +4400,7 @@ contributed to the book, "Continuous API Management" (2020, 2018). His "RESTful 
 - Job title: IAM and API Access Lead
 - Company: Curity
 - Sessions:
-  - Secure the Chain: Continuous authorizatiuon for autonomous action (3 December 2026, 11:30–11:55)
+  - Secure the Chain: Continuous Authorisation at the API Boundary (3 December 2026, 11:30–11:55)
 
 Mike Goerlich works internationally with organizations on API security, identity and modern access-control architectures. Since 2011, he has worked across integration, API management, API governance and API security, including Layer7, Akana, Nevatech, Tyk, Gravitee and Curity. His focus is on standards-based API security, OAuth, OpenID Connect, token intelligence, runtime authorization and access control across APIs, applications, services, workloads and AI-agent scenarios in hybrid, multi-cloud and multi-platform environments.
 
@@ -4466,8 +4464,6 @@ Terraform Associate (June 2025), and the CNCF’s Introduction to GitOp  course 
 
 - Job title: Staff Engineer
 - Company: Form3
-- Sessions:
-  - Boring Work Is Where Agents Actually Start Paying Rent (3 December 2026, 12:00–12:25)
 
 Moritz is a platform architect, Open Source maintainer and contributor in the Kubernetes Ecosystem with a strong interest in information security and automation. He's employed at Form3 and currently operating a true multi-cloud Kubernetes platform across three cloud providers and bare-metal.
 
@@ -4612,8 +4608,6 @@ Founded Kyutai in Paris. Previously Staff Research Scientist at Google DeepMind.
 
 - Job title: Director of optimisation
 - Company: Nuitée
-- Sessions:
-  - The Hidden Complexity of Aggregated APIs: Lessons from Optimizing a Global Hotel Distribution Platform (3 December 2026, 11:30–11:55)
 
 ### Nicolas Comestaz
 
@@ -5694,7 +5688,7 @@ Shawn Perritt is an award-winning international Brand Strategist, Creative Direc
 
 ### Siham Boutayeb
 
-- Job title: Sr Principal Solutions Engineer
+- Job title: Engineer with extensive experience in cloud architecture, security and data resilience.
 - Sessions:
   - Risk is Governed. Data Resilience is Architected. (3 December 2026, 10:15–10:40)
 
@@ -5725,7 +5719,7 @@ Shawn Perritt is an award-winning international Brand Strategist, Creative Direc
 - Job title: OpenFeature Maintainer & CNCF Ambassador
 - Company: Flagsmith
 - Sessions:
-  - Two Standards Walk Into an Agent: Runtime Agent Control with OpenTelemetry and OpenFeature (3 December 2026, 12:30–12:55)
+  - Two Standards Walk Into an Agent: Runtime Agent Control with OpenTelemetry and OpenFeature (3 December 2026, 12:00–12:25)
 
 I help teams release faster and with more confidence — through open standards, feature flagging, and the communities that make both possible.
 
@@ -5783,6 +5777,8 @@ I am the perfect combination between the rigor of a research scientist, thanks t
 
 - Job title: Sustainability consultant
 - Company: dotEnvironment
+- Sessions:
+  - Data Centre Essentials - Sustainability in DCs (3 December 2026, 15:05–15:30)
 
 Stani joined the DC industry in 2020 as sustainability researcher examining the DC life cycle impact and assessing potential industrial symbioses based on excess heat. She is passionate about sustainability beyond energy efficiency and CO2 emissions.
 
@@ -5797,6 +5793,8 @@ Stani joined the DC industry in 2020 as sustainability researcher examining the 
 
 - Job title: Staff SRE Lead
 - Company: Criteo
+- Sessions:
+  - One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch (3 December 2026, 11:30–11:55)
 
 ### Steeve Morin
 
@@ -5902,7 +5900,7 @@ Stéphie Herlin is a researcher on AI’s impact on children and co-founder of K
 
 ### Susan Haimet
 
-- Job title: Symphony
+- Job title: Saavvy AI
 - Company: FINOS Ambassador
 - Sessions:
   - Introduction: Open source and FINOS (3 December 2026, 14:00–14:15)
@@ -5956,6 +5954,8 @@ Usman is a Staff Developer Advocate at Grafana Labs from Nuremberg, Germany. He 
 
 - Job title: Sustainable IT Project Manager
 - Company: VINCI Energies
+- Sessions:
+  - Building the essential, efficiently: Eco-Design redefines our Digital Services (2 December 2026, 16:30–16:55)
 
 Sustainable IT Project Manager at VINCI Energies Systèmes d'Information
 

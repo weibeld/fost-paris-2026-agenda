@@ -1,6 +1,6 @@
 {
   "source": "https://joinfost.io/events/paris#agenda",
-  "extracted_at": "2026-12-02T22:16:04+01:00",
+  "extracted_at": "2026-12-03T17:06:51+01:00",
   "timezone": "Europe/Paris",
   "sessions": [
     {
@@ -29,7 +29,7 @@
     {
       "id": "f9a20f3c-aa6c-43a2-bc44-a1dedc90405d",
       "title": "Welcome and Opening Remarks",
-      "type": "Opening remarks",
+      "type": "Keynote",
       "date": "2026-12-01",
       "start": "08:50",
       "end": "09:00",
@@ -5530,7 +5530,13 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Jérôme Vigogne",
+          "jobtitle": "Consultant",
+          "company": "ACT4CHANGE"
+        }
+      ],
       "description": "<p>Workshop lead in French, translated in-time in English. You use AI without knowing its environmental impacts? Discover impacts of AI through the digital life cycle. The Digital Quiz is a 20’ demo of our 3h workshop The Digital Collage. +180 000 people took part — why not you? — Vous déployez l’IA sans connaître ses impacts environnementaux ? Venez découvrir les impacts de l’IA au travers du cycle de vie du numérique. Le Quiz Numérique est une démonstration de 20’ de l’atelier de 3h La Fresque du Numérique. +180 000 personnes sensibilisées, pourquoi pas vous ?</p>"
     },
     {
@@ -7785,11 +7791,6 @@
           "company": "Greenpixie"
         },
         {
-          "name": "Jasper Behnken",
-          "jobtitle": "Product Owner - Sustainable IT",
-          "company": "ABN AMRO Bank"
-        },
-        {
           "name": "Mickaël Guevorkian Babaev",
           "jobtitle": "AI & Cloud Cost Control Executive",
           "company": "CloudHealth"
@@ -9731,6 +9732,11 @@
           "name": "Christophe Hirotani",
           "jobtitle": "Référent Numérique Responsable CA-TS",
           "company": "Crédit Agricole Technologies et Services"
+        },
+        {
+          "name": "Tala Awada",
+          "jobtitle": "Sustainable IT Project Manager",
+          "company": "VINCI Energies"
         }
       ],
       "description": "<p>As digital usage booming across sector, how do we create high-value digital services while minimizing environmental impact? ISO/IEC 20125-1:2026, the first international eco-design standard for digital services (Feb 27, 2026), provides a clear lifecycle sustainability framework. In this conference you’ll discover: origins and implications of the standard; case studies from Worldline, Crédit Agricole, Thales, VINCI Energies; how to embed eco-design in your product; future standards. For developers, PMs, service managers, CIOs. Build more value, not just more.</p>"
@@ -11087,7 +11093,7 @@
     {
       "id": "31d16bfa-e1e7-4ab3-889d-4e11eb6b6eb0",
       "title": "Accueil & Warm-up",
-      "type": "Opening remarks",
+      "type": "Talk",
       "date": "2026-12-03",
       "start": "09:00",
       "end": "09:15",
@@ -11584,7 +11590,7 @@
     {
       "id": "7e86620f-6bfd-425b-aa4a-5c7a626a9ca0",
       "title": "Opening et betisier",
-      "type": "Opening remarks",
+      "type": "Talk",
       "date": "2026-12-03",
       "start": "09:15",
       "end": "09:45",
@@ -12528,7 +12534,7 @@
       "speakers": [
         {
           "name": "Siham Boutayeb",
-          "jobtitle": "Sr Principal Solutions Engineer",
+          "jobtitle": "Engineer with extensive experience in cloud architecture, security and data resilience.",
           "company": ""
         }
       ],
@@ -13052,29 +13058,6 @@
       "description": "<p>Taiga is a Spanish open-source project management software created in 2014 and designed specifically for agile teams.\nAfter achieving success with over 20 million users, a rewrite is started in 2021 in order to modernise the application. However, this initiative was halted partway through: the original team is no longer able to continue.\nSo, after 10 years of development and with many users eagerly awaiting this sequel, is this the end?</p>\n<p>Thanks to the magic of open source, the adventure continues. A French cooperative that was also working on Taiga, took the project under its wing, ready to start afresh.</p>\n<p>Join us to discover the story behind Tenzu (formerly Taiga-Next) and find out more about the project’s current status and future plans.</p>"
     },
     {
-      "id": "d5337ef0-038a-4225-9353-033e849a6f75",
-      "title": "Generative AI Plateforme Programm, transform the public sector",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "11:00",
-      "end": "11:25",
-      "rooms": [
-        "Aubépine 1"
-      ],
-      "conferences": [
-        "Europe API Conference"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Adrien Benamira Carrie",
-          "jobtitle": "Generative AI Plateforme Manager for the DGFiP",
-          "company": "Direction Generale des Finances Publiques"
-        }
-      ],
-      "description": ""
-    },
-    {
       "id": "00606e00-7f7d-423a-bc8d-6165890e93ab",
       "title": "In the search of Datacenters and their footprint with the DCWatch project",
       "type": "Talk",
@@ -13119,6 +13102,29 @@
         }
       ],
       "description": ""
+    },
+    {
+      "id": "f5e7e1ac-71aa-43a2-82f3-7ce563907d46",
+      "title": "Register Once, Integrate Everywhere: FAPI 2.0 and a Federated Authorization Foundation for Public-Sector APIs",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "11:00",
+      "end": "11:25",
+      "rooms": [
+        "Aubépine 1"
+      ],
+      "conferences": [
+        "Europe API Conference"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Alexander Hoose",
+          "jobtitle": "Enterprise Architect im Föderalen IT-Architekturmanagement",
+          "company": "Föderale IT-Kooperation (FITKO)"
+        }
+      ],
+      "description": "<p>Public-sector APIs are becoming critical infrastructure for digital governments. Yet in federated environments, services define their own authorization models, registration processes and security requirements. This leads to duplicated integration effort, inconsistent permission models and fragmented security across the public-sector API landscape.\nThe Federal API Authorization Infrastructure project, developed by Saxony-Anhalt and FITKO on behalf of the German IT Planning Council, addresses this challenge by defining uniform security requirements and a target architecture for federal API authorization.\nThe approach is based on established open standards such as OAuth 2.0, OpenID Connect, the FAPI 2.0 Security Profile and AuthZEN, rather than introducing a bespoke authorization scheme.\nThe talk presents the architectural vision, scope and key design decisions. We explain how the architecture structures API provision, integration and usage across federal base services, and how the Federal Platform Directory acts as a central self-service\ncomponent for registration, API-client onboarding and managing authorization attributes and policies.\nWe will discuss selected trade-offs, including sender-constrained tokens, client authentication, signed software statements, attribute-based authorization and the balance between centrally governed policies and decentralized execution and enforcement. The session also shows how reusable architecture artifacts, security requirements and migration paths support operators, developers and security teams in building more secure, interoperable and economically viable API ecosystems in\nfederated public administration.\nAll artifacts — security requirements, requirements documents, architecture decision records, and the target architecture — are published openly on OpenCode:\n<a href=\"https://gitlab.opencode.de/sachsen-anhalt/mid/foederale-apiautorisierungsinfrastruktur/-/\">https://gitlab.opencode.de/sachsen-anhalt/mid/foederale-apiautorisierungsinfrastruktur/-/</a>\nblob/main/README.md</p>"
     },
     {
       "id": "c06ab57d-8f3b-47df-ab7f-11375a8877ab",
@@ -13342,6 +13348,11 @@
           "name": "Oliver Cronk",
           "jobtitle": "Founder",
           "company": "Architect Tomorrow | Green Web Foundation"
+        },
+        {
+          "name": "Hannah Smith",
+          "jobtitle": "Director of Operations",
+          "company": "Green Web Foundation"
         }
       ],
       "description": "<p>Frugal, sustainable and efficient tech must account for the entire IT supply chain, from manufacturing and operational use to e-waste and end-user outcomes. This means looking beyond carbon to include other environmental impacts, such as water use and biodiversity, to build truly resilient, frugal and fair tech.</p>\n<p>In this interactive workshop, we’ll explore how DIST, an open-source project stewarded by Green Web Foundation, provides accessible, standards-aligned guidance for more comprehensive digital tech reporting. We’ll also explore ways to contribute to the project, whether you’re new to digital sustainability or an experienced practitioner.</p>"
@@ -13442,29 +13453,6 @@
         }
       ],
       "description": "<p>Coding agents can rewrite an ML pipeline in minutes. The harder problem is running those changes against real data and distributed compute without slow CI/CD for every experiment—or giving an unattended agent broader access than its human owner.</p>\n<p>We show how we built an agent-ready Flyte platform on Kubernetes that overlays changed source files across a workflow's Python-project dependency graph. Engineers and agents can modify workflow orchestration, shared libraries, and model components together, then run the full pipeline remotely without rebuilding an image after every eligible change.</p>\n<p>Lifecycle-aware skills guide agents through workflow creation, execution, failure diagnosis, and experiment comparison. A read-only MCP interface provides execution context, while persistent development environments enable unattended experiment loops under the requesting human's identity.</p>\n<p>We then explain the security model that allows this workflow to scale across enterprise teams: trusted human-to-workload identity propagation, team-scoped permissions, separate production execution identities, and onboarding through existing directory groups.</p>\n<p>We close with the hardening that makes these boundaries hold—approved images, scoped secrets, workload isolation, and reviewed production promotion. In the latest four-week period, successful top-level workflow executions reached more than 24,000—nearly triple the preceding four weeks. Attendees will leave with practical patterns for fast agentic experimentation without surrendering enterprise control.</p>"
-    },
-    {
-      "id": "b63917c9-54d1-4d33-82e1-797e873d3e01",
-      "title": "Building a Self-Service Observability Platform with OpenTelemetry",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "11:30",
-      "end": "11:55",
-      "rooms": [
-        "Acacia 4"
-      ],
-      "conferences": [
-        "Cloud Native AI Summit"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Imma Valls",
-          "jobtitle": "Staff Developer Advocate",
-          "company": "Grafana Labs"
-        }
-      ],
-      "description": "<p>On an AI-native platform, humans are not the only ones who read and write telemetry. LLM applications and agents add new workloads to observe, and AI that investigates incidents and supports operational decisions also becomes a telemetry consumer.</p>\n<p>This session shows how a platform team can build a common observability platform with OpenTelemetry as the shared language, so that development teams get consistent telemetry through self-service. It covers three building blocks: an SDK distribution with zero-code instrumentation, the OpenTelemetry Collector layer and its fleet management, and governance of semantic conventions. For each, it explains what developers set up themselves and what the platform controls. It then extends the same foundation to AI workloads with GenAI semantic conventions and to AI agents that participate in incident investigation.</p>"
     },
     {
       "id": "fabf5bed-d90a-4ad4-8148-88e254024088",
@@ -13594,7 +13582,7 @@
     },
     {
       "id": "84ed84ab-9593-4061-b08f-87acec93ec9d",
-      "title": "Navigating the Agentic stack on Kubernetes: a layer-by-layer architectural guide",
+      "title": "One SRE, One Banana: Internal Multi-Cloud FinOps Platform from Scratch",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "11:30",
@@ -13608,12 +13596,34 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Laurent Grangeau",
-          "jobtitle": "Solutions Architect",
-          "company": "Google"
+          "name": "Ismail Barkani",
+          "jobtitle": "SRE",
+          "company": "Criteo"
+        },
+        {
+          "name": "Stanislav Glukhov",
+          "jobtitle": "Staff SRE Lead",
+          "company": "Criteo"
         }
       ],
-      "description": "<p>This case study describes how we built Banana, an internal multi-cloud FinOps platform designed to bring budgeting, cost control and FinOps maturity to an environment with hundreds of projects across four cloud providers as well as SaaS data platforms such as Snowflake.</p>\n<p>One of the main challenges is that a single business application can span several clouds. Its infrastructure may run partly in GCP, AWS, Azure or Nebius, while the application owner still needs one consolidated budget and one clear view of total spending. Banana brings these costs together and makes it possible to plan and track budgets at the application and ownership level instead of looking at every cloud independently.</p>\n<p>Cloud providers also generate a large number of native FinOps and cost-optimization recommendations. In practice, many of them cannot be applied directly in production because they do not understand internal architecture, reliability requirements or application-specific rules. Banana adds an internal filtering and validation layer so that engineering teams receive only recommendations that are relevant and actionable.</p>\n<p>Another important part of the platform is automated investigation. Budget violations and cost anomalies are analyzed by AI agents that collect the relevant billing, ownership and infrastructure context, identify likely causes and deliver the investigation directly to the responsible production team.</p>\n<p>The key idea behind Banana is to enrich generic cloud billing data and provider recommendations with internal context that public cloud platforms cannot know: application ownership, architecture constraints and company-wide budgets. This context makes reports and recommendations more relevant, while anomalies and optimization opportunities are continuously monitored, investigated and routed directly to the engineers who can act on them.</p>"
+      "description": ""
+    },
+    {
+      "id": "452d802f-f6f6-4c09-93dd-ed4f5d21b63c",
+      "title": "Open discussion on open source",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "11:30",
+      "end": "11:55",
+      "rooms": [
+        "Aubépine 1"
+      ],
+      "conferences": [
+        "Europe API Conference"
+      ],
+      "tracks": [],
+      "speakers": [],
+      "description": ""
     },
     {
       "id": "e9384b8d-7b18-4d0c-9315-337bd20fae09",
@@ -13637,29 +13647,6 @@
         }
       ],
       "description": "<p>Over the last decade, Platform Engineering has focused on empowering human developers through self-service infrastructure, Internal Developer Platforms (IDPs), GitOps workflows, and Kubernetes-based golden paths.</p>\n<p>As organizations adopt AI agents for coding, operations, support, and automation, a new challenge emerges: AI agents are becoming platform users too.</p>\n<p>How do we provision, secure, govern, observe, and manage autonomous workloads at scale?</p>\n<p>This talk explores the next evolution of Platform Engineering: building platforms designed not only for human developers, but also for AI agents operating in production environments.</p>\n<p>Through a practical cloud-native architecture, we will demonstrate how Platform Engineering concepts such as GitOps, Backstage, Kubernetes, policy-as-code, observability, and Model Context Protocol (MCP) can be combined to create safe and scalable golden paths for autonomous workloads.</p>\n<p>Attendees will learn why AI agents should be treated as first-class platform consumers and how platform teams can prepare for the emerging era of agent-enabled software delivery and operations.</p>"
-    },
-    {
-      "id": "f5e7e1ac-71aa-43a2-82f3-7ce563907d46",
-      "title": "Register Once, Integrate Everywhere: FAPI 2.0 and a Federated Authorization Foundation for Public-Sector APIs",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "11:30",
-      "end": "11:55",
-      "rooms": [
-        "Aubépine 1"
-      ],
-      "conferences": [
-        "Europe API Conference"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Alexander Hoose",
-          "jobtitle": "Enterprise Architect im Föderalen IT-Architekturmanagement",
-          "company": "Föderale IT-Kooperation (FITKO)"
-        }
-      ],
-      "description": "<p>Public-sector APIs are becoming critical infrastructure for digital governments. Yet in federated environments, services define their own authorization models, registration processes and security requirements. This leads to duplicated integration effort, inconsistent permission models and fragmented security across the public-sector API landscape.\nThe Federal API Authorization Infrastructure project, developed by Saxony-Anhalt and FITKO on behalf of the German IT Planning Council, addresses this challenge by defining uniform security requirements and a target architecture for federal API authorization.\nThe approach is based on established open standards such as OAuth 2.0, OpenID Connect, the FAPI 2.0 Security Profile and AuthZEN, rather than introducing a bespoke authorization scheme.\nThe talk presents the architectural vision, scope and key design decisions. We explain how the architecture structures API provision, integration and usage across federal base services, and how the Federal Platform Directory acts as a central self-service\ncomponent for registration, API-client onboarding and managing authorization attributes and policies.\nWe will discuss selected trade-offs, including sender-constrained tokens, client authentication, signed software statements, attribute-based authorization and the balance between centrally governed policies and decentralized execution and enforcement. The session also shows how reusable architecture artifacts, security requirements and migration paths support operators, developers and security teams in building more secure, interoperable and economically viable API ecosystems in\nfederated public administration.\nAll artifacts — security requirements, requirements documents, architecture decision records, and the target architecture — are published openly on OpenCode:\n<a href=\"https://gitlab.opencode.de/sachsen-anhalt/mid/foederale-apiautorisierungsinfrastruktur/-/\">https://gitlab.opencode.de/sachsen-anhalt/mid/foederale-apiautorisierungsinfrastruktur/-/</a>\nblob/main/README.md</p>"
     },
     {
       "id": "73315300-e845-4aa8-ae34-34bb2c002aa8",
@@ -13686,7 +13673,7 @@
     },
     {
       "id": "4f5bc9eb-b4c8-43e3-8598-f0622b2c65a8",
-      "title": "Secure the Chain: Continuous authorizatiuon for autonomous action",
+      "title": "Secure the Chain: Continuous Authorisation at the API Boundary",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "11:30",
@@ -13707,7 +13694,7 @@
           "company": "Curity"
         }
       ],
-      "description": ""
+      "description": "<p>An AI agent can present a valid token and still make a request the business should reject. Imagine an agent preparing a supplier payment. The payment is approved, but the supplier’s bank details change before execution. What tells the payments API to pause and ask for approval again?</p>\n<p>This session uses that example to show how APIs become execution contracts: the interface describes how to make a request, while authorisation determines whether that specific action may proceed under the current grant and context.</p>\n<p>Secure the Chain sets the boundaries before execution: what can be delegated, which APIs the agent can call, and where decisions can be enforced. During execution, Observe and Authorise record what happened and reassess permission at consequential transitions. Break Points give the gateway, API or service a way to pause, constrain or reject the affected action before it takes effect.</p>\n<p>Attendees will learn where short-lived, target-specific tokens and token exchange help, and where the API needs a fresh decision. The goal: keep control of what agents may do with the organisation that owns the business rules, wherever the agents run.</p>"
     },
     {
       "id": "6644a763-86db-46cd-b215-2feedb942c31",
@@ -13754,31 +13741,6 @@
         }
       ],
       "description": ""
-    },
-    {
-      "id": "f5c27158-d1fb-4eb2-b394-3d421124200d",
-      "title": "The Hidden Complexity of Aggregated APIs: Lessons from Optimizing a Global Hotel Distribution Platform",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "11:30",
-      "end": "11:55",
-      "rooms": [
-        "Aubépine 6"
-      ],
-      "conferences": [
-        "Apidays"
-      ],
-      "tracks": [
-        "API Lifecycle and Architecture"
-      ],
-      "speakers": [
-        {
-          "name": "Nermine Reyadh",
-          "jobtitle": "Director of optimisation",
-          "company": "Nuitée"
-        }
-      ],
-      "description": "<p>APIs look clean on paper: structured contracts, predictable responses, elegant documentation. But when you aggregate dozens of third-party suppliers into a single global platform, the reality is far messier.</p>\n<p>In this talk, I’ll share practical lessons from optimizing a large-scale hotel distribution API powering search, prebook, and booking flows across multiple suppliers and markets. Behind every “200 OK” lies a complex ecosystem of inconsistent rate structures, mapping mismatches, duplicate properties, timeout constraints, rate violations, and fragile upstream systems.</p>\n<p>We’ll explore what really happens when you try to guarantee performance and reliability in an environment you don’t fully control. How do you handle supplier instability without degrading user experience? How do you design around strict booking SLAs (search → prebook → book) under heavy traffic? How do you balance latency, accuracy, cost, and margin?</p>\n<p>This session is not about theory or API design patterns in isolation. It’s about operating aggregated APIs in the real world — where commercial impact, infrastructure constraints, and ecosystem chaos intersect.</p>\n<p>If you work with third-party integrations at scale, this talk will give you practical frameworks and battle-tested insights you can apply immediately.</p>"
     },
     {
       "id": "6b5af904-af55-453d-9089-05de7b427ef4",
@@ -13896,6 +13858,11 @@
           "name": "Matthieu Poulard",
           "jobtitle": "CEO",
           "company": "Aguaro"
+        },
+        {
+          "name": "Annick Lebreton",
+          "jobtitle": "Référente Sobriété Numérique",
+          "company": "La Poste"
         }
       ],
       "description": "<p>As the first French public-sector &quot;entreprise à mission&quot; (purpose-driven company), commitment is embedded in the DNA of La Poste, from the Group level down to all its subsidiaries. As part of its Level 2 Sustainable IT policy, the Group is leading the implementation of IT footprint measurement across a complex landscape of multiple entities and diverse tools. In an organization of over 200,000 employees, ensuring long-term accuracy, traceability, and auditability requires a robust and resilient approach. Join us to discover how La Poste leverages Aguaro to consolidate data flows and guarantee measurement consistency, while empowering its Sustainable IT teams to remain autonomous.</p>"
@@ -14018,14 +13985,14 @@
       "description": "<p>The interesting question about AI agents is no longer what they can do. It is what they can reach. An agent is only as useful as the APIs it can call, and only as trustworthy as the contracts behind them.</p>\n<p>In this session I will share how I approach API design when the consumer is an agent rather than a developer with a debugger. We will look at what agent-ready APIs need that human-facing APIs did not: precise schemas, honest error messages, idempotent operations, and usage limits that assume the caller retries at machine speed. I will show how open protocols like MCP keep an ecosystem independent, so your agents are not locked into one model or vendor, and how Azure API Management and Azure API Center help you govern the whole estate.</p>\n<p>I work with enterprises moving agents from pilot to production, and I started my career running DevOps in insurance, where an API that lies about its errors ruins your weekend. You will leave with design rules for APIs that agents can trust, and that you can trust agents with.</p>"
     },
     {
-      "id": "d8fe67a8-9e28-49da-b5ad-dae7e990d573",
-      "title": "Boring Work Is Where Agents Actually Start Paying Rent",
+      "id": "6dba7e4b-d0f4-4447-b9fd-abdac2090da0",
+      "title": "Agents: from concept to deployment without losing sleep",
       "type": "Talk",
       "date": "2026-12-03",
       "start": "12:00",
       "end": "12:25",
       "rooms": [
-        "Acacia 2"
+        "Acacia 1"
       ],
       "conferences": [
         "Cloud Native AI Summit"
@@ -14033,12 +14000,12 @@
       "tracks": [],
       "speakers": [
         {
-          "name": "Moritz Johner",
-          "jobtitle": "Staff Engineer",
-          "company": "Form3"
+          "name": "Isabelle Mauny",
+          "jobtitle": "Field CTO",
+          "company": "Choreo Labs, formerly WSO2"
         }
       ],
-      "description": "<p>The best enterprise use case for agents is not glamorous. It is the work every engineer agrees matters, every team deprioritizes, and every security review eventually drags back into the room.</p>\n<p>CVE remediation is the perfect example because the small-scale story is so seductive: bump the dependency, run CI, merge the PR and move on. That story collapses when you own thousands of repositories. Now the hard part is not the patch. It is finding the right artifact, proving the right fix, reconciling CI, containing the agent, and producing enough evidence and observability for people to trust the outcome.</p>\n<p>This talk is a production case study of PatchPilot, an agentic remediation platform built in a regulated industry. I will show how we moved from prototype to production with controller loops, remediation agents, CI reconciliation, approval boundaries, egress controls, observability, and metrics that proved whether the system was creating value or just burning tokens.</p>\n<p>The hard part was not getting an agent to open a pull request. The hard part was making it constrained enough for infosec and useful enough for engineers. This is the story of what failed, what changed, and why boring work might be the best place for agents to prove they belong.</p>"
+      "description": ""
     },
     {
       "id": "0a1bc826-2ae1-43ae-8a94-f0515b4b9e9a",
@@ -14223,63 +14190,6 @@
       "description": ""
     },
     {
-      "id": "1e2614a7-67c6-4ff9-a7bf-3f5a19663c9d",
-      "title": "Less Searching. More Shipping. Accelerating Kubernetes Operations with kagent",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:00",
-      "end": "12:25",
-      "rooms": [
-        "Acacia 3"
-      ],
-      "conferences": [
-        "Cloud Native AI Summit"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Desislava Todorova",
-          "jobtitle": "DevOps Engineer",
-          "company": "Kre8 Tech"
-        }
-      ],
-      "description": "<p>Most of us have copied pod logs, events or YAML into ChatGPT or Claude at some point, hoping to get to the root cause faster. It works, but it also means constantly switching tools, providing context, and potentially exposing information that should never leave the cluster.</p>\n<p>In this lightning talk, I’ll show how to bring an AI-powered Kubernetes agent into the cluster with kagent. Whether using a local model with Ollama or a hosted model like ChatGPT or Claude, kagent investigates issues using the cluster’s own context instead of relying on endless copy-pasting.</p>\n<p>We’ll also look at Human-in-the-Loop and Agent-to-Agent - two concepts that make AI useful without giving up control - and introduce Khook, which can automatically trigger AI investigations when something goes wrong in the cluster. Along the way, we’ll discuss where these approaches shine, where they don’t, and how they can help platform teams spend less time troubleshooting and more time delivering software.</p>"
-    },
-    {
-      "id": "452d802f-f6f6-4c09-93dd-ed4f5d21b63c",
-      "title": "Open discussion on open source",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:00",
-      "end": "12:25",
-      "rooms": [
-        "Aubépine 1"
-      ],
-      "conferences": [
-        "Europe API Conference"
-      ],
-      "tracks": [],
-      "speakers": [],
-      "description": ""
-    },
-    {
-      "id": "6dba7e4b-d0f4-4447-b9fd-abdac2090da0",
-      "title": "Session to be confirmed",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:00",
-      "end": "12:25",
-      "rooms": [
-        "Acacia 1"
-      ],
-      "conferences": [
-        "Cloud Native AI Summit"
-      ],
-      "tracks": [],
-      "speakers": [],
-      "description": ""
-    },
-    {
       "id": "1674499e-fdb1-4eb9-847d-961117cd99d7",
       "title": "Stewards, Not Manufacturers: Open Source Under the Cyber Resilience Act",
       "type": "Talk",
@@ -14379,6 +14289,29 @@
       "description": "<p>Every organisation wants AI. Very few know whether their data can survive it. Before a single model reaches production, the real blocker is almost always the same: no source cartography, no lineage, no way to prove, to a regulator or to yourself, where a number came from.</p>\n<p>This talk introduces ODMS, the Organizational Data Maturity Score, an open source framework Devoteam drives with customers, and it's already running in production at regulated customers in Luxembourg (not a theory, a reference).</p>\n<p>ODMS scores an organisation's data capability across 8 dimensions, from source cartography to measured business value, assessed against the existing state with a full open source software stack.</p>\n<p>Each dimension is then read through the DORA, EU AI Act, and Solvency II lens, showing exactly where auditability already holds and where the evidence would collapse under scrutiny.</p>\n<p>We'll walk through the real case: an air-gapped, sovereign lakehouse built entirely on open source foundations (Kubernetes, open table formats, open governance tooling) with roadmap to improve the DORA score.</p>\n<p>Attendees will leave with the 8-dimension maturity model itself, a way to translate &quot;we have a data problem&quot; into a funded, sequenced roadmap, and a concrete example of digital sovereignty applied to data, not infrastructure, for regulated environments where the audit trail is the product.</p>"
     },
     {
+      "id": "e2bc5a98-398f-42bd-8f0e-5f5d12beaec4",
+      "title": "Two Standards Walk Into an Agent: Runtime Agent Control with OpenTelemetry and OpenFeature",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "12:00",
+      "end": "12:25",
+      "rooms": [
+        "Acacia 3"
+      ],
+      "conferences": [
+        "Cloud Native AI Summit"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Simon Schrottner",
+          "jobtitle": "OpenFeature Maintainer & CNCF Ambassador",
+          "company": "Flagsmith"
+        }
+      ],
+      "description": "<p>Autonomous agents are being deployed without runtime control. No open, vendor-neutral way to change what they do. No visibility into why they decided. We can fix that. A physical party game. A Raspberry Pi. An agent that adapts and evolves the game in real time. Without a single proprietary platform.</p>\n<p>Sounds fun. But it's also the argument. We've been here before.</p>\n<p>Every vendor built their own observability stack. We paid the price - so we built OpenTelemetry. Same with feature flags - we built OpenFeature.</p>\n<p>Now agents are here. The control layer is emerging again, often as vendor-specific infrastructure.</p>\n<p>Nobody designed OpenTelemetry to be an agent's eyes. Nobody designed OpenFeature to be its conscience. Turns out they work anyway: OpenTelemetry becomes observation, OpenFeature becomes control.</p>\n<p>This talk explores agent control on open standards — physical system control, infrastructure management, live model switching, permission changes, and rollback without redeployment.</p>\n<p>Every autonomous agent needs a control layer. Vendors are racing to own it. You already have it.</p>"
+    },
+    {
       "id": "ac143e58-d416-4b32-8837-0f42201377d7",
       "title": "Une certaine idée de la Tech en Terrasse",
       "type": "Talk",
@@ -14414,17 +14347,35 @@
           "company": "Drysdale Ventures"
         },
         {
-          "name": "Julie Huguet",
-          "jobtitle": "Directrice",
-          "company": "La French Tech"
-        },
-        {
           "name": "Nicolas Princen",
           "jobtitle": "Founder & ex-Ceo",
           "company": "Glose"
         }
       ],
       "description": ""
+    },
+    {
+      "id": "44c75ff2-6726-44cb-a2da-1919360069a9",
+      "title": "Panel: API use inside DSI",
+      "type": "Panel discussion",
+      "date": "2026-12-03",
+      "start": "12:00",
+      "end": "12:55",
+      "rooms": [
+        "Aubépine 1"
+      ],
+      "conferences": [
+        "Europe API Conference"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Emna Trigui",
+          "jobtitle": "API designer & IT project leader",
+          "company": "CEA"
+        }
+      ],
+      "description": "<p>I wand to contribute at rond table our workshop session at french about differents topic around API use Case at DIS, API future in the IA Agent area.</p>"
     },
     {
       "id": "7f5924f7-53d5-4b99-bfa8-a2435a28e356",
@@ -14640,6 +14591,29 @@
       "description": "<p>When rolling out agentic AI and Model Context Protocol (MCP) servers across an enterprise, a natural tension emerges. Engineering Managers want velocity. They push to integrate multi-agent swarms with internal APIs to accelerate feature delivery. Meanwhile, Infrastructure Engineers are staring down an operational nightmare. Rogue agents hammer internal databases, token spend becomes unpredictable, and massive new attack vectors bypass traditional network perimeters.</p>\n<p>In this dual-perspective session, an Engineering Manager and a Lead Infrastructure Engineer will debate and dissect the &quot;Day 2&quot; realities of scaling agentic systems. We will show how to resolve the velocity versus control paradox by building an Agentic Paved Road powered by Istio Ambient Mesh.</p>\n<p>Together, we will demonstrate how to leverage Istio and eBPF to enforce zero-trust security on agent-to-agent traffic without the dreaded sidecar tax that starves GPU nodes of memory. The Engineering Manager will cover managing agentic debt, tracking ROI, and developer enablement. The Infrastructure Engineer will dive into the technical implementation. We will show how to deploy node-level ztunnels and L7 Waypoint proxies alongside the new Gateway API Inference Extension. You will learn how to rate-limit, audit, and secure MCP tool calls entirely at the platform layer, ensuring intelligent LLM inference routing without slowing down the development teams.</p>"
     },
     {
+      "id": "1e2614a7-67c6-4ff9-a7bf-3f5a19663c9d",
+      "title": "Less Searching. More Shipping. Accelerating Kubernetes Operations with kagent",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "12:30",
+      "end": "12:55",
+      "rooms": [
+        "Acacia 3"
+      ],
+      "conferences": [
+        "Cloud Native AI Summit"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Desislava Todorova",
+          "jobtitle": "DevOps Engineer",
+          "company": "Kre8 Tech"
+        }
+      ],
+      "description": "<p>Most of us have copied pod logs, events or YAML into ChatGPT or Claude at some point, hoping to get to the root cause faster. It works, but it also means constantly switching tools, providing context, and potentially exposing information that should never leave the cluster.</p>\n<p>In this lightning talk, I’ll show how to bring an AI-powered Kubernetes agent into the cluster with kagent. Whether using a local model with Ollama or a hosted model like ChatGPT or Claude, kagent investigates issues using the cluster’s own context instead of relying on endless copy-pasting.</p>\n<p>We’ll also look at Human-in-the-Loop and Agent-to-Agent - two concepts that make AI useful without giving up control - and introduce Khook, which can automatically trigger AI investigations when something goes wrong in the cluster. Along the way, we’ll discuss where these approaches shine, where they don’t, and how they can help platform teams spend less time troubleshooting and more time delivering software.</p>"
+    },
+    {
       "id": "7558ac75-8118-45a6-8f82-4c3f3800d763",
       "title": "Less Status, More Signal: How AI Agents Changed Delivery Management",
       "type": "Talk",
@@ -14734,29 +14708,6 @@
         }
       ],
       "description": ""
-    },
-    {
-      "id": "44c75ff2-6726-44cb-a2da-1919360069a9",
-      "title": "Panel: API use inside DSI",
-      "type": "Panel discussion",
-      "date": "2026-12-03",
-      "start": "12:30",
-      "end": "12:55",
-      "rooms": [
-        "Aubépine 1"
-      ],
-      "conferences": [
-        "Europe API Conference"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Emna Trigui",
-          "jobtitle": "API designer & IT project leader",
-          "company": "CEA"
-        }
-      ],
-      "description": "<p>I wand to contribute at rond table our workshop session at french about differents topic around API use Case at DIS, API future in the IA Agent area.</p>"
     },
     {
       "id": "db1e46bb-f749-4d2a-89d3-6c0eb4a12d5b",
@@ -14904,29 +14855,6 @@
         }
       ],
       "description": "<p>Integration projects fail. Not because the technology doesn't work—it almost always does. They fail because communication patterns are picked based on habit rather than need. &quot;&quot;What did we use last time? REST? Great, let's do that again.&quot;&quot; These reflexes and other influences lead to the same issue: systems that may technically function but fundamentally misunderstand the business requirements. This leads to operational problems, incorrect outcomes, scaling issues, high costs, and migration efforts.</p>\n<p>We've spent years helping organizations untangle these messes across industries. The pattern is always the same: a mismatch between what the business needs from an interaction and what the technical implementation delivers. A synchronous call that would benefit from eventual consistency for resilience. An event stream where a simple request-response would suffice. Fire-and-forget where guaranteed delivery matters.</p>\n<p>In this session, we'll share what usually goes wrong when teams default to familiar patterns without examining requirements. We'll take you on a tour through the landscape of communication styles—synchronous and asynchronous, commands and events, orchestration and choreography—not as abstract theory but as tools with specific trade-offs. Most importantly, we'll give you a practical framework to diagnose what your current integration scenario actually demands.</p>\n<p>You'll leave with a decision model that starts with business intent rather than technology preference. Because the goal isn't to use Kafka everywhere—or REST everywhere—but to choose the pattern that makes your systems genuinely talk the way your business needs them to.</p>"
-    },
-    {
-      "id": "e2bc5a98-398f-42bd-8f0e-5f5d12beaec4",
-      "title": "Two Standards Walk Into an Agent: Runtime Agent Control with OpenTelemetry and OpenFeature",
-      "type": "Talk",
-      "date": "2026-12-03",
-      "start": "12:30",
-      "end": "12:55",
-      "rooms": [
-        "Acacia 3"
-      ],
-      "conferences": [
-        "Cloud Native AI Summit"
-      ],
-      "tracks": [],
-      "speakers": [
-        {
-          "name": "Simon Schrottner",
-          "jobtitle": "OpenFeature Maintainer & CNCF Ambassador",
-          "company": "Flagsmith"
-        }
-      ],
-      "description": "<p>Autonomous agents are being deployed without runtime control. No open, vendor-neutral way to change what they do. No visibility into why they decided. We can fix that. A physical party game. A Raspberry Pi. An agent that adapts and evolves the game in real time. Without a single proprietary platform.</p>\n<p>Sounds fun. But it's also the argument. We've been here before.</p>\n<p>Every vendor built their own observability stack. We paid the price - so we built OpenTelemetry. Same with feature flags - we built OpenFeature.</p>\n<p>Now agents are here. The control layer is emerging again, often as vendor-specific infrastructure.</p>\n<p>Nobody designed OpenTelemetry to be an agent's eyes. Nobody designed OpenFeature to be its conscience. Turns out they work anyway: OpenTelemetry becomes observation, OpenFeature becomes control.</p>\n<p>This talk explores agent control on open standards — physical system control, infrastructure management, live model switching, permission changes, and rollback without redeployment.</p>\n<p>Every autonomous agent needs a control layer. Vendors are racing to own it. You already have it.</p>"
     },
     {
       "id": "a751fe0c-fbe6-45dc-9787-da753c02ee58",
@@ -15090,6 +15018,25 @@
       "description": ""
     },
     {
+      "id": "8876714a-1132-4c6b-96e2-ae35c5ac1dbf",
+      "title": "\"Manufacturing European Software\"",
+      "type": "Talk",
+      "date": "2026-12-03",
+      "start": "12:50",
+      "end": "13:00",
+      "rooms": [
+        "Partner's Village"
+      ],
+      "conferences": [
+        "Apidays"
+      ],
+      "tracks": [
+        "Book Signing"
+      ],
+      "speakers": [],
+      "description": ""
+    },
+    {
       "id": "2fa70bdc-202c-4730-9a8e-f2e5e622a3c4",
       "title": "Lunch Break / Networking / Expo",
       "type": "Break",
@@ -15177,7 +15124,7 @@
       "speakers": [
         {
           "name": "Susan Haimet",
-          "jobtitle": "Symphony",
+          "jobtitle": "Saavvy AI",
           "company": "FINOS Ambassador"
         }
       ],
@@ -15641,11 +15588,6 @@
           "name": "Pieke Hezemans",
           "jobtitle": "Project Advisor Public Affairs & Online Communication",
           "company": "Dutch National Coalition for Sustainable Digitalisation"
-        },
-        {
-          "name": "Ekaterina Smid-Gankin",
-          "jobtitle": "Sr. Circular Procurement Advisor",
-          "company": "Circular and Fair ICT (CFIT) Pact Secretariat, Ministry of Economic Affairs and Climate Policy"
         },
         {
           "name": "Analivia Brouwer",
@@ -16386,6 +16328,29 @@
       "description": "<p>Users can truly adopt a product only when it's properly localized; quality translation makes the relationship work. Many technologies may promise you simplicity, but their quality varies a lot, and your control matters. I will tell you how to build on the power of the open-source localization platform made in Europe: Weblate. You will learn about effective localization workflows comfortable for everyone involved and how to keep your project sovereign even when benefiting from AI-powered translations.\nWeblate is a proud member of SUPERstack.</p>"
     },
     {
+      "id": "c4cc6fcb-6038-417e-9e85-f4805cc8ac03",
+      "title": "IA frugale : de l'AFNOR Spec à la norme européenne, et comment y contribuer",
+      "type": "Workshop",
+      "date": "2026-12-03",
+      "start": "14:50",
+      "end": "15:10",
+      "rooms": [
+        "Davidia 1"
+      ],
+      "conferences": [
+        "GreenIO"
+      ],
+      "tracks": [],
+      "speakers": [
+        {
+          "name": "Anna Medan",
+          "jobtitle": "Standardization Project Manager, Artificial Intelligence",
+          "company": "AFNOR"
+        }
+      ],
+      "description": "<p>Les organisations cherchent des bonnes pratiques et des métriques concrètes pour leur politique d'IA frugale, les cabinets de conseil des méthodes d'ACV comparables, et les pouvoirs publics des outils de pilotage exigeants mais proches du terrain. Coécrites par toutes les parties prenantes, les normes répondent à ces trois besoins. Nous verrons comment l'AFNOR Spec « IA frugale » devient en ce moment une norme européenne, et comment vous pouvez y contribuer.</p>"
+    },
+    {
       "id": "c7146e3d-7f23-4264-8faa-fd0fa67f07b8",
       "title": "Sustainable Digital Challenge : la finale et la remise des prix",
       "type": "Talk",
@@ -16419,11 +16384,6 @@
           "name": "Amine Saboni",
           "jobtitle": "ML Engineer",
           "company": "Code Carbon"
-        },
-        {
-          "name": "Ludi Akué",
-          "jobtitle": "Chief Technology Officer",
-          "company": "Bpifrance"
         }
       ],
       "description": "<p>Annonce des lauréats du Sustainable Digital Challenge et remise des prix, avec photo des équipes. Organisé par The Green Compagnon.</p>"
@@ -16708,8 +16668,31 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [],
+      "speakers": [
+        {
+          "name": "Stani Borisová",
+          "jobtitle": "Sustainability consultant",
+          "company": "dotEnvironment"
+        }
+      ],
       "description": "<p>The second edition of the book Data Centre Essentials: Design, Construction, and Operation of Data Centres for the Non-expert by Vincent Fogarty and Sophia Flucker was launched in November. The book provides a good overview of all things DC. Part of it is sustainability. This talk will focus on Chapter 9 - Sustainability and provide an overview of the sustainability landscape in data centres (regulations, considerations, methodology) and important aspects of AI and its impact.</p>"
+    },
+    {
+      "id": "d51740a0-1f37-416c-8997-a5f391b24563",
+      "title": "Le code caché par la fresque du sexisme",
+      "type": "Workshop",
+      "date": "2026-12-03",
+      "start": "15:10",
+      "end": "15:30",
+      "rooms": [
+        "Davidia 1"
+      ],
+      "conferences": [
+        "GreenIO"
+      ],
+      "tracks": [],
+      "speakers": [],
+      "description": ""
     },
     {
       "id": "f67285a1-d0bc-45d6-8e4d-7215d50f6d5c",
@@ -16835,6 +16818,11 @@
           "name": "Amine Saboni",
           "jobtitle": "ML Engineer",
           "company": "Code Carbon"
+        },
+        {
+          "name": "Benoit Courty",
+          "jobtitle": "President",
+          "company": "CodeCarbon"
         }
       ],
       "description": "<p>The recent development of agentic based systems have grown the LLM usage by orders of magnitude. This growth has been measurable at the macro level with the deployment of datacenters full of GPUs, but at the local level, developers have few options to understand the impact of using tools such as Claude Code or other coding agents.\nDuring this workshop we will see how the agentic-footprint package combines the estimation of remote APIs using EcoLogits, with CodeCarbon to measure the consumption of local runtime of those agents and monitor those local use cases with popular coding agents.</p>"
@@ -16978,13 +16966,7 @@
         "GreenIO"
       ],
       "tracks": [],
-      "speakers": [
-        {
-          "name": "Florence Bellendir",
-          "jobtitle": "Enterprise Process and AI Innovation Lead",
-          "company": "Mer"
-        }
-      ],
+      "speakers": [],
       "description": "<p>AI promises efficiency, scalability and better customer experiences. But what happens when you put those promises to the test? Mer’s Lemonflow pilot explores EU-hosted AI in real-world EV charging customer service and operations. This talk shares what worked, what didn’t, and what we learned about performance, data, governance, human oversight, ROI and CO₂ impact. It also explores the operational changes needed to succeed and introduces our next test: moving from reactive support to AI-powered proactive monitoring that can identify charging issues before drivers report them.</p>"
     },
     {
@@ -17215,6 +17197,11 @@
           "name": "Sandra Sydow",
           "jobtitle": "President & Cofounder",
           "company": "Planet On Stage (NGO)"
+        },
+        {
+          "name": "Jérôme Vigogne",
+          "jobtitle": "Consultant",
+          "company": "ACT4CHANGE"
         }
       ],
       "description": "<p>We'll share with you key insights on how to improve people's engagement on adopting responsible tech practices. At Planet On Stage, with more than 6 years of experience in running awareness programmes in companies, universities and communities worldwide, we have managed to engage 25k+ people on the difficult topics related to environmental challenges. How did we achieve this? Combining powerful visual storytelling and collective experiences through our unique Digital Impact Pitch format, with Communication with Impact Masterclasses that equip people with the soft skills to inspire change. Join us to discover how to make responsible tech everyone’s business!</p>"
